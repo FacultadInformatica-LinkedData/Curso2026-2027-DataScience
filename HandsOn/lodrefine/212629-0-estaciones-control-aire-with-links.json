@@ -1,0 +1,41 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "CODIGO",
+    "expression": "grel:\"http://www.wikidata.org/entity/Q2807\"",
+    "onError": "set-to-blank",
+    "newColumnName": "MUNICIPIO_WIKIDATA",
+    "columnInsertIndex": 21,
+    "description": "Create column MUNICIPIO_WIKIDATA at index 21 based on column CODIGO using expression grel:\"http://www.wikidata.org/entity/Q2807\""
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "CODIGO",
+    "expression": "grel:\"http://dbpedia.org/resource/Madrid\"",
+    "onError": "set-to-blank",
+    "newColumnName": "MUNICIPIO_DBPEDIA",
+    "columnInsertIndex": 22,
+    "description": "Create column MUNICIPIO_DBPEDIA at index 22 based on column CODIGO using expression grel:\"http://dbpedia.org/resource/Madrid\""
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "CODIGO",
+    "expression": "grel:\"https://sws.geonames.org/3117735/\"",
+    "onError": "set-to-blank",
+    "newColumnName": "MUNICIPIO_GEONAMES",
+    "columnInsertIndex": 23,
+    "description": "Create column MUNICIPIO_GEONAMES at index 23 based on column CODIGO using expression grel:\"https://sws.geonames.org/3117735/\""
+  }
+]

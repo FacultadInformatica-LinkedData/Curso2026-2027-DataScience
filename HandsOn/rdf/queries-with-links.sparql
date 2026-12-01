@@ -1,0 +1,67 @@
+PREFIX aq: <http://airquality.group03.example.org/ontology/airquality#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+
+# 1. Pollutants linked with Wikidata
+SELECT ?pollutant ?name ?wikidata WHERE {
+  ?pollutant a aq:Pollutant ;
+             rdfs:label ?name ;
+             owl:sameAs ?wikidata .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/"))
+}
+
+# 2. Stations located in the municipality that is the same as Madrid in Wikidata
+SELECT ?station ?name WHERE {
+  ?station a aq:Station ;
+           rdfs:label ?name ;
+           aq:locatedInMunicipality ?municipality .
+  ?municipality owl:sameAs wd:Q2807 .
+} ORDER BY ?name
+
+# 3. Stations that measure ozone (Wikidata Q36933)
+SELECT ?station ?name WHERE {
+  ?station a aq:Station ;
+           rdfs:label ?name ;
+           aq:measuresPollutant ?pollutant .
+  ?pollutant owl:sameAs wd:Q36933 .
+} ORDER BY ?name
+
+# 4. Stations that measure PM2.5 (Wikidata Q48035814)
+SELECT ?station ?name WHERE {
+  ?station a aq:Station ;
+           rdfs:label ?name ;
+           aq:measuresPollutant ?pollutant .
+  ?pollutant owl:sameAs wd:Q48035814 .
+} ORDER BY ?name
+
+# 5. Hourly values of carbon monoxide (Wikidata Q2025) at Plaza de España on 30 September 2026
+SELECT ?hour ?value ?flag WHERE {
+  ?m a aq:Measurement ;
+     aq:measuredAtStation ?station ;
+     aq:ofPollutant ?pollutant ;
+     aq:hasDate "2026-09-30"^^xsd:date ;
+     aq:hasHour ?hour ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag ?flag .
+  ?station rdfs:label "Plaza de España" .
+  ?pollutant owl:sameAs wd:Q2025 .
+} ORDER BY ?hour
+
+# 6. Links of the municipality with other datasets (Wikidata, DBpedia and GeoNames)
+SELECT ?municipality ?name ?link WHERE {
+  ?municipality a aq:Municipality ;
+                rdfs:label ?name ;
+                owl:sameAs ?link .
+} ORDER BY ?link
+
+# 7. Maximum valid value (flag V) of each pollutant that has a Wikidata link
+SELECT ?name ?wikidata (MAX(?value) AS ?max) WHERE {
+  ?m aq:ofPollutant ?pollutant ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag "V" .
+  ?pollutant rdfs:label ?name ;
+             owl:sameAs ?wikidata .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/"))
+} GROUP BY ?name ?wikidata ORDER BY DESC(?max)

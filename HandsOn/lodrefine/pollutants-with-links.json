@@ -1,0 +1,28 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NAME",
+    "expression": "grel:if(value==\"CO\",\"http://www.wikidata.org/entity/Q2025\",if(value==\"O3\",\"http://www.wikidata.org/entity/Q36933\",if(value==\"SO2\",\"http://www.wikidata.org/entity/Q5282\",if(value==\"NO2\",\"http://www.wikidata.org/entity/Q207895\",if(value==\"PM2.5\",\"http://www.wikidata.org/entity/Q48035814\",if(value==\"PM10\",\"http://www.wikidata.org/entity/Q48035511\",\"\"))))))",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA",
+    "columnInsertIndex": 3,
+    "description": "Create column WIKIDATA at index 3 based on column NAME"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NAME",
+    "expression": "grel:if(value==\"O3\",\"http://dbpedia.org/resource/Ozone\",if(value==\"SO2\",\"http://dbpedia.org/resource/Sulfur_dioxide\",\"\"))",
+    "onError": "set-to-blank",
+    "newColumnName": "DBPEDIA",
+    "columnInsertIndex": 4,
+    "description": "Create column DBPEDIA at index 4 based on column NAME"
+  }
+]

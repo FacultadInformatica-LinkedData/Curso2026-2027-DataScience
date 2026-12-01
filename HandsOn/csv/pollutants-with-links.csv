@@ -1,0 +1,8 @@
+NAME,LABEL,CODE,WIKIDATA,DBPEDIA
+SO2,SO2,1,http://www.wikidata.org/entity/Q5282,http://dbpedia.org/resource/Sulfur_dioxide
+CO,CO,6,http://www.wikidata.org/entity/Q2025,
+PM2.5,PM2.5,9,http://www.wikidata.org/entity/Q48035814,
+PM10,PM10,10,http://www.wikidata.org/entity/Q48035511,
+O3,O3,14,http://www.wikidata.org/entity/Q36933,http://dbpedia.org/resource/Ozone
+NO2,NO2,,http://www.wikidata.org/entity/Q207895,
+BTX,BTX,,,
