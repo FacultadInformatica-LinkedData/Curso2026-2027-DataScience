@@ -46,7 +46,7 @@ mappings:
 
   PublicToiletMap:
     sources:
-      - ['csv/300103-3-aseos-publicos-operativos-csv-with-links.csv~csv']
+      - ['csv/300103-3-aseos-publicos-operativos-with-links.csv~csv']
     s: http://madridservices.linkeddata.es/resource/PublicToilet/$(slug)
     po:
       - [a, srv:PublicToilet]
@@ -74,7 +74,7 @@ mappings:
 
   LibraryMap:
     sources:
-      - ['csv/201747-1-bibliobuses-bibliotecas-csv-with-links.csv~csv']
+      - ['csv/201747-1-bibliobuses-bibliotecas-with-links.csv~csv']
     s: http://madridservices.linkeddata.es/resource/Library/$(slug)
     po:
       - [a, srv:Library]
