@@ -1,0 +1,34 @@
+prefixes:
+  ex: https://gastronomad.es/group08/ontology#
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+mappings:
+  Distritos:
+    sources:
+      - ['Barrio.csv~csv']
+    s: http://group08.linkeddata.es/resource/distrito/$(CODDIS)
+    po:
+      - [a, ex:Distrito]
+      - [rdfs:label, $(NOMDIS)]
+      - [ex:hasDistrictId, $(CODDIS), xsd:string]
+
+  Barrios:
+    sources:
+      - ['Barrio.csv~csv']
+    s: http://group08.linkeddata.es/resource/barrio/$(COD_BAR)
+    po:
+      - [a, ex:Barrio]
+      - [rdfs:label, $(NOMBRE)]
+      - [ex:hasName, $(NOMBRE), xsd:string]
+      - [ex:hasBarrioId, $(COD_BAR), xsd:string]
+      - [ex:hasBarrioNumber, $(NUM_BAR), xsd:integer]
+      - [ex:hasArea, $(AREA), xsd:double]
+      - p: ex:locatedInDistrito
+        o:
+          - mapping: Distritos
+            condition:
+              function: equal
+              parameters:
+                - [str1, $(CODDIS), s]
+                - [str2, $(CODDIS), o]
