@@ -155,5 +155,18 @@
     "newColumnName": "wikidata_name",
     "columnInsertIndex": 2,
     "description": "Crear la columna wikidata_name en el índice 2 basada en la columna name usando la expresión grel:\"https://www.wikidata.org/entity/\" + cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "name",
+    "expression": "grel:value.toLowercase().unescape(\"html\").replace(/[áàä]/,\"a\").replace(/[éèë]/,\"e\").replace(/[íìï]/,\"i\").replace(/[óòö]/,\"o\").replace(/[úùü]/,\"u\").replace(\"ñ\",\"n\").replace(/[^a-z0-9]+/,\"-\").replace(/^-|-$/,\"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "slug",
+    "columnInsertIndex": 2,
+    "description": "Create column slug at index 2 based on column name using expression grel:value.toLowercase().unescape(\"html\").replace(/[áàä]/,\"a\").replace(/[éèë]/,\"e\").replace(/[íìï]/,\"i\").replace(/[óòö]/,\"o\").replace(/[úùü]/,\"u\").replace(\"ñ\",\"n\").replace(/[^a-z0-9]+/,\"-\").replace(/^-|-$/,\"\")"
   }
 ]

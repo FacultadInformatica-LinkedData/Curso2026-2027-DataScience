@@ -1,0 +1,149 @@
+prefixes:
+  rr: http://www.w3.org/ns/r2rml#
+  rml: http://semweb.mmlab.be/ns/rml#
+  ql: http://semweb.mmlab.be/ns/ql#
+  xsd: http://www.w3.org/2001/XMLSchema#
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  owl: http://www.w3.org/2002/07/owl#
+  schema1: http://schema.org/
+  srv: http://madridservices.linkeddata.es/ontology/services#
+  prop: http://madridservices.linkeddata.es/ontology/services#
+  resFountain: http://madridservices.linkeddata.es/resource/DrinkingFountain/
+  resToilet: http://madridservices.linkeddata.es/resource/PublicToilet/
+  resLibrary: http://madridservices.linkeddata.es/resource/Library/
+  resSports: http://madridservices.linkeddata.es/resource/SportsCenter/
+  resDistrict: http://madridservices.linkeddata.es/resource/District/
+  resCity: http://madridservices.linkeddata.es/resource/City/
+
+mappings:
+  DrinkingFountainMap:
+    sources:
+      - ['csv/300051-26-fuentes-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/DrinkingFountain/$(slug)
+    po:
+      - [a, srv:DrinkingFountain]
+      - [rdfs:label, $(name), xsd:string]
+      - [prop:name, $(name), xsd:string]
+      - [prop:address, $(address), xsd:string]
+      - [prop:latitude, $(latitude), xsd:float]
+      - [prop:longitude, $(longitude), xsd:float]
+      - p: prop:locatedIn
+        o:
+          mapping: CityMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(locatedIn)]
+              - [str2, $(locatedIn)]
+      - p: prop:inDistrict
+        o:
+          mapping: DistrictMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(district)]
+              - [str2, $(district)]
+
+  PublicToiletMap:
+    sources:
+      - ['csv/300103-3-aseos-publicos-operativos-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/PublicToilet/$(slug)
+    po:
+      - [a, srv:PublicToilet]
+      - [rdfs:label, $(name), xsd:string]
+      - [prop:name, $(name), xsd:string]
+      - [prop:address, $(address), xsd:string]
+      - [prop:latitude, $(latitude), xsd:float]
+      - [prop:longitude, $(longitude), xsd:float]
+      - p: prop:locatedIn
+        o:
+          mapping: CityMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(locatedIn)]
+              - [str2, $(locatedIn)]
+      - p: prop:inDistrict
+        o:
+          mapping: DistrictMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(district)]
+              - [str2, $(district)]
+
+  LibraryMap:
+    sources:
+      - ['csv/201747-1-bibliobuses-bibliotecas-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/Library/$(slug)
+    po:
+      - [a, srv:Library]
+      - [rdfs:label, $(name), xsd:string]
+      - [prop:name, $(name), xsd:string]
+      - [prop:address, $(address), xsd:string]
+      - [prop:latitude, $(latitude), xsd:float]
+      - [prop:longitude, $(longitude), xsd:float]
+      - [owl:sameAs, $(wikidata_name)~iri]
+      - p: prop:locatedIn
+        o:
+          mapping: CityMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(locatedIn)]
+              - [str2, $(locatedIn)]
+      - p: prop:inDistrict
+        o:
+          mapping: DistrictMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(district)]
+              - [str2, $(district)]
+
+  SportsCenterMap:
+    sources:
+      - ['csv/200186-0-polideportivos-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/SportsCenter/$(slug)
+    po:
+      - [a, srv:SportsCenter]
+      - [rdfs:label, $(name), xsd:string]
+      - [prop:name, $(name), xsd:string]
+      - [prop:address, $(address), xsd:string]
+      - [prop:latitude, $(latitude), xsd:float]
+      - [prop:longitude, $(longitude), xsd:float]
+      - [owl:sameAs, $(wikidata_name)~iri]
+      - p: prop:locatedIn
+        o:
+          mapping: CityMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(locatedIn)]
+              - [str2, $(locatedIn)]
+      - p: prop:inDistrict
+        o:
+          mapping: DistrictMap
+          condition:
+            function: equal
+            parameters:
+              - [str1, $(district)]
+              - [str2, $(district)]
+
+  DistrictMap:
+    sources:
+      - ['csv/300051-26-fuentes-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/District/$(district)
+    po:
+      - [a, srv:District]
+      - [rdfs:label, $(district), xsd:string]
+      - [owl:sameAs, $(wikidata_district)~iri]
+
+  CityMap:
+    sources:
+      - ['csv/200186-0-polideportivos-with-links.csv~csv']
+    s: http://madridservices.linkeddata.es/resource/City/$(locatedIn)
+    po:
+      - [a, schema1:City]
+      - [rdfs:label, $(locatedIn), xsd:string]
+      - [owl:sameAs, $(wikidata_city)~iri]
