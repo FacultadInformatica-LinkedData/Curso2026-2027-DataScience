@@ -1,0 +1,379 @@
+[
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q132510",
+        "name": "market"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 5
+    },
+    "description": "Reconcile cells in column NOMBRE to type Q132510"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE",
+    "similarValue": "Mercado municipal de Alto de Extremadura",
+    "judgment": "matched",
+    "match": {
+      "id": "Q35669407",
+      "name": "Mercado de Alto de Extremadura",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento Mercado de Alto de Extremadura (Q35669407) para las celdas que contienen \"Mercado municipal de Alto de Extremadura\" en la columna NOMBRE"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE",
+    "similarValue": "Mercado municipal de Argüelles",
+    "judgment": "matched",
+    "match": {
+      "id": "Q35670491",
+      "name": "Mercado de Argüelles, Madrid",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento Mercado de Argüelles, Madrid (Q35670491) para las celdas que contienen \"Mercado municipal de Argüelles\" en la columna NOMBRE"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE",
+    "similarValue": "Mercado municipal de Bami",
+    "judgment": "matched",
+    "match": {
+      "id": "Q35666831",
+      "name": "Mercado de Bami",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento Mercado de Bami (Q35666831) para las celdas que contienen \"Mercado municipal de Bami\" en la columna NOMBRE"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "grel:value.replace(/(?i)^mercado municipal de\\s*/, \"Mercado de \")",
+    "onError": "set-to-blank",
+    "newColumnName": "NOMBRE_LIMPIO",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna NOMBRE_LIMPIO en el índice 2 basada en la columna NOMBRE usando la expresión grel:value.replace(/(?i)^mercado municipal de\\s*/, \"Mercado de \")"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE_LIMPIO",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q132510",
+        "name": "market"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 5
+    },
+    "description": "Reconcile cells in column NOMBRE_LIMPIO to type Q132510"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "NOMBRE",
+    "description": "Eliminar columna NOMBRE"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "NOMBRE_LIMPIO: juicio",
+          "expression": "forNonBlank(cell.recon.judgment, v, v, if(isNonBlank(value), \"(unreconciled)\", \"(blank)\"))",
+          "columnName": "NOMBRE_LIMPIO",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "none",
+                "l": "none"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE_LIMPIO",
+    "similarValue": "Mercado de Puente de Vallecas",
+    "judgment": "matched",
+    "match": {
+      "id": "Q29531627",
+      "name": "Mercado de Puente de Vallecas, Madrid",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento Mercado de Puente de Vallecas, Madrid (Q29531627) para las celdas que contienen \"Mercado de Puente de Vallecas\" en la columna NOMBRE_LIMPIO"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "NOMBRE_LIMPIO: juicio",
+          "expression": "forNonBlank(cell.recon.judgment, v, v, if(isNonBlank(value), \"(unreconciled)\", \"(blank)\"))",
+          "columnName": "NOMBRE_LIMPIO",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "none",
+                "l": "none"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE_LIMPIO",
+    "similarValue": "Mercado de San Fernando (Embajadores)",
+    "judgment": "matched",
+    "match": {
+      "id": "Q6010571",
+      "name": "Mercado de San Fernando",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento Mercado de San Fernando (Q6010571) para las celdas que contienen \"Mercado de San Fernando (Embajadores)\" en la columna NOMBRE_LIMPIO"
+  },
+  {
+    "op": "core/recon-clear-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "NOMBRE_LIMPIO: juicio",
+          "expression": "forNonBlank(cell.recon.judgment, v, v, if(isNonBlank(value), \"(unreconciled)\", \"(blank)\"))",
+          "columnName": "NOMBRE_LIMPIO",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "none",
+                "l": "none"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "NOMBRE_LIMPIO",
+    "similarValue": "Mercado de la Remonta",
+    "description": "Borrar los datos de cotejo de las celdas que contienen \"Mercado de la Remonta\" en la columna NOMBRE_LIMPIO"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "NOMBRE_LIMPIO",
+    "newColumnName": "NOMBRE",
+    "description": "Renombra la columna NOMBRE_LIMPIO a NOMBRE"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_ID",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_ID en el índice 2 basada en la columna NOMBRE usando la expresión cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_URI",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_URI en el índice 2 basada en la columna NOMBRE usando la expresión cell.recon.match.id"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "WIKIDATA_URI",
+    "description": "Eliminar columna WIKIDATA_URI"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "if(cell.recon.match!=null,\"https://www.wikidata.org/wiki/{{id}}\".replace(\"{{id}}\",escape(cell.recon.match.id,\"url\")),null)",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_URI",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_URI en el índice 2 basada en la columna NOMBRE usando la expresión if(cell.recon.match!=null,\"https://www.wikidata.org/wiki/{{id}}\".replace(\"{{id}}\",escape(cell.recon.match.id,\"url\")),null)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "grel:if(isBlank(value), null,\n   \"http://www.wikidata.org/entity/\" + value)",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_URIi",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_URIi en el índice 2 basada en la columna NOMBRE usando la expresión grel:if(isBlank(value), null,\n   \"http://www.wikidata.org/entity/\" + value)"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "WIKIDATA_URIi",
+    "description": "Eliminar columna WIKIDATA_URIi"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "WIKIDATA_URI",
+    "description": "Eliminar columna WIKIDATA_URI"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "if(cell.recon.match!=null,\"https://www.wikidata.org/wiki/{{id}}\".replace(\"{{id}}\",escape(cell.recon.match.id,\"url\")),null)",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_URI",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_URI en el índice 2 basada en la columna NOMBRE usando la expresión if(cell.recon.match!=null,\"https://www.wikidata.org/wiki/{{id}}\".replace(\"{{id}}\",escape(cell.recon.match.id,\"url\")),null)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "WIKIDATA_URI",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "https://www.wikidata.org/wiki/Q35669407"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "https://www.wikidata.org/entity/Q35669407"
+      }
+    ],
+    "description": "Editar celdas en masa en columna WIKIDATA_URI"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "WIKIDATA_URI",
+    "expression": "value.unescape('html')",
+    "onError": "keep-original",
+    "repeat": true,
+    "repeatCount": 10,
+    "description": "Transforma el texto de las celdas en la columna WIKIDATA_URI usando la expresión value.unescape('html')"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOMBRE",
+    "expression": "grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, null)",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_URIi",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna WIKIDATA_URIi en el índice 2 basada en la columna NOMBRE usando la expresión grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, null)"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "WIKIDATA_URI",
+    "description": "Eliminar columna WIKIDATA_URI"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "WIKIDATA_URIi",
+    "newColumnName": "WIKIDATA_URI",
+    "description": "Renombra la columna WIKIDATA_URIi a WIKIDATA_URI"
+  }
+]
