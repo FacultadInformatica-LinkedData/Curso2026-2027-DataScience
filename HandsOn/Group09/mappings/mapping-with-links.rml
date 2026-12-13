@@ -1,0 +1,460 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix map: <http://mapping.example.com/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix mb: <http://bancos.madrid.linkeddata.es/ontology#> .
+@prefix dt: <http://data.bancos.madrid.linkeddata.es/> .
+
+map:map_bench_000 rml:logicalSource map:source_000 ;
+	rdf:type rr:TriplesMap ;
+	rdfs:label "bench" ;
+	rr:predicateObjectMap map:pom_000, map:pom_001, map:pom_002, map:pom_003, map:pom_004, map:pom_005, map:pom_006, map:pom_007, map:pom_008, map:pom_009, map:pom_010, map:pom_011, map:pom_012, map:pom_013, map:pom_014, map:pom_015, map:pom_016, map:pom_017 ;
+	rr:subjectMap map:s_000 .
+
+map:map_city_000 rml:logicalSource map:source_004 ;
+	rdf:type rr:TriplesMap ;
+	rdfs:label "city" ;
+	rr:predicateObjectMap map:pom_031, map:pom_032, map:pom_033 ;
+	rr:subjectMap map:s_004 .
+
+map:map_district_000 rml:logicalSource map:source_003 ;
+	rdf:type rr:TriplesMap ;
+	rdfs:label "district" ;
+	rr:predicateObjectMap map:pom_026, map:pom_027, map:pom_028, map:pom_029, map:pom_030 ;
+	rr:subjectMap map:s_003 .
+
+map:map_neighborhood_000 rml:logicalSource map:source_002 ;
+	rdf:type rr:TriplesMap ;
+	rdfs:label "neighborhood" ;
+	rr:predicateObjectMap map:pom_021, map:pom_022, map:pom_023, map:pom_024, map:pom_025 ;
+	rr:subjectMap map:s_002 .
+
+map:map_street_000 rml:logicalSource map:source_001 ;
+	rdf:type rr:TriplesMap ;
+	rdfs:label "street" ;
+	rr:predicateObjectMap map:pom_018, map:pom_019, map:pom_020 ;
+	rr:subjectMap map:s_001 .
+
+map:om_000 rdf:type rr:ObjectMap ;
+	rr:constant mb:Bench ;
+	rr:termType rr:IRI .
+
+map:om_001 rml:reference "ID" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_002 rml:reference "CODIGO_INTERNO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_003 rml:reference "ESTADO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_004 rml:reference "MODELO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_005 rml:reference "CONTRATO_COD" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_006 rml:reference "FECHA_INSTALACION" ;
+	rdf:type rr:ObjectMap ;
+	rr:datatype xsd:date ;
+	rr:termType rr:Literal .
+
+map:om_007 rml:reference "SISTEMA_COORD" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_008 rml:reference "COORD_GIS_X" ;
+	rdf:type rr:ObjectMap ;
+	rr:datatype xsd:double ;
+	rr:termType rr:Literal .
+
+map:om_009 rml:reference "COORD_GIS_Y" ;
+	rdf:type rr:ObjectMap ;
+	rr:datatype xsd:double ;
+	rr:termType rr:Literal .
+
+map:om_010 rml:reference "LATITUD" ;
+	rdf:type rr:ObjectMap ;
+	rr:datatype xsd:double ;
+	rr:termType rr:Literal .
+
+map:om_011 rml:reference "LONGITUD" ;
+	rdf:type rr:ObjectMap ;
+	rr:datatype xsd:double ;
+	rr:termType rr:Literal .
+
+map:om_012 rml:reference "NUM_VIA" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_013 rml:reference "COD_POSTAL" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_014 rml:reference "DIRECCION_AUX" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_015 rml:reference "NDP" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_016 rdf:type rr:ObjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/street/{TIPO_VIA}-{NOM_VIA}" ;
+	rr:termType rr:IRI .
+
+map:om_017 rdf:type rr:ObjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/neighborhood/{COD_BARRIO}" ;
+	rr:termType rr:IRI .
+
+map:om_018 rdf:type rr:ObjectMap ;
+	rr:constant mb:Street ;
+	rr:termType rr:IRI .
+
+map:om_019 rml:reference "TIPO_VIA" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_020 rml:reference "NOM_VIA" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_021 rdf:type rr:ObjectMap ;
+	rr:constant mb:Neighborhood ;
+	rr:termType rr:IRI .
+
+map:om_022 rml:reference "COD_BARRIO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_023 rml:reference "BARRIO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_024 rdf:type rr:ObjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/district/{COD_DISTRITO}" ;
+	rr:termType rr:IRI .
+
+map:om_025 rml:reference "SAME_AS_WIKIDATA_BARRIO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:IRI .
+
+map:om_026 rdf:type rr:ObjectMap ;
+	rr:constant mb:District ;
+	rr:termType rr:IRI .
+
+map:om_027 rml:reference "COD_DISTRITO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_028 rml:reference "DISTRITO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:Literal .
+
+map:om_029 rdf:type rr:ObjectMap ;
+	rr:constant <http://data.bancos.madrid.linkeddata.es/city/Madrid> ;
+	rr:termType rr:IRI .
+
+map:om_030 rml:reference "SAME_AS_WIKIDATA_DISTRITO" ;
+	rdf:type rr:ObjectMap ;
+	rr:termType rr:IRI .
+
+map:om_031 rdf:type rr:ObjectMap ;
+	rr:constant mb:City ;
+	rr:termType rr:IRI .
+
+map:om_032 rdf:type rr:ObjectMap ;
+	rr:constant "Madrid" ;
+	rr:termType rr:Literal .
+
+map:om_033 rdf:type rr:ObjectMap ;
+	rr:constant "Madrid" ;
+	rr:termType rr:Literal .
+
+map:pm_000 rdf:type rr:PredicateMap ;
+	rr:constant rdf:type .
+
+map:pm_001 rdf:type rr:PredicateMap ;
+	rr:constant mb:benchId .
+
+map:pm_002 rdf:type rr:PredicateMap ;
+	rr:constant mb:internalCode .
+
+map:pm_003 rdf:type rr:PredicateMap ;
+	rr:constant mb:status .
+
+map:pm_004 rdf:type rr:PredicateMap ;
+	rr:constant mb:modelCode .
+
+map:pm_005 rdf:type rr:PredicateMap ;
+	rr:constant mb:contractCode .
+
+map:pm_006 rdf:type rr:PredicateMap ;
+	rr:constant mb:installationDate .
+
+map:pm_007 rdf:type rr:PredicateMap ;
+	rr:constant mb:coordinateSystem .
+
+map:pm_008 rdf:type rr:PredicateMap ;
+	rr:constant mb:gisX .
+
+map:pm_009 rdf:type rr:PredicateMap ;
+	rr:constant mb:gisY .
+
+map:pm_010 rdf:type rr:PredicateMap ;
+	rr:constant mb:latitude .
+
+map:pm_011 rdf:type rr:PredicateMap ;
+	rr:constant mb:longitude .
+
+map:pm_012 rdf:type rr:PredicateMap ;
+	rr:constant mb:streetNumber .
+
+map:pm_013 rdf:type rr:PredicateMap ;
+	rr:constant mb:postalCode .
+
+map:pm_014 rdf:type rr:PredicateMap ;
+	rr:constant mb:auxiliaryAddress .
+
+map:pm_015 rdf:type rr:PredicateMap ;
+	rr:constant mb:ndpCode .
+
+map:pm_016 rdf:type rr:PredicateMap ;
+	rr:constant mb:locatedInStreet .
+
+map:pm_017 rdf:type rr:PredicateMap ;
+	rr:constant mb:locatedInNeighborhood .
+
+map:pm_018 rdf:type rr:PredicateMap ;
+	rr:constant rdf:type .
+
+map:pm_019 rdf:type rr:PredicateMap ;
+	rr:constant mb:streetType .
+
+map:pm_020 rdf:type rr:PredicateMap ;
+	rr:constant mb:streetName .
+
+map:pm_021 rdf:type rr:PredicateMap ;
+	rr:constant rdf:type .
+
+map:pm_022 rdf:type rr:PredicateMap ;
+	rr:constant mb:neighborhoodCode .
+
+map:pm_023 rdf:type rr:PredicateMap ;
+	rr:constant mb:neighborhoodName .
+
+map:pm_024 rdf:type rr:PredicateMap ;
+	rr:constant mb:belongsToDistrict .
+
+map:pm_025 rdf:type rr:PredicateMap ;
+	rr:constant owl:sameAs .
+
+map:pm_026 rdf:type rr:PredicateMap ;
+	rr:constant rdf:type .
+
+map:pm_027 rdf:type rr:PredicateMap ;
+	rr:constant mb:districtCode .
+
+map:pm_028 rdf:type rr:PredicateMap ;
+	rr:constant mb:districtName .
+
+map:pm_029 rdf:type rr:PredicateMap ;
+	rr:constant mb:partOfCity .
+
+map:pm_030 rdf:type rr:PredicateMap ;
+	rr:constant owl:sameAs .
+
+map:pm_031 rdf:type rr:PredicateMap ;
+	rr:constant rdf:type .
+
+map:pm_032 rdf:type rr:PredicateMap ;
+	rr:constant mb:cityName .
+
+map:pm_033 rdf:type rr:PredicateMap ;
+	rr:constant mb:cityName .
+
+map:pom_000 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_000 ;
+	rr:predicateMap map:pm_000 .
+
+map:pom_001 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_001 ;
+	rr:predicateMap map:pm_001 .
+
+map:pom_002 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_002 ;
+	rr:predicateMap map:pm_002 .
+
+map:pom_003 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_003 ;
+	rr:predicateMap map:pm_003 .
+
+map:pom_004 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_004 ;
+	rr:predicateMap map:pm_004 .
+
+map:pom_005 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_005 ;
+	rr:predicateMap map:pm_005 .
+
+map:pom_006 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_006 ;
+	rr:predicateMap map:pm_006 .
+
+map:pom_007 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_007 ;
+	rr:predicateMap map:pm_007 .
+
+map:pom_008 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_008 ;
+	rr:predicateMap map:pm_008 .
+
+map:pom_009 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_009 ;
+	rr:predicateMap map:pm_009 .
+
+map:pom_010 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_010 ;
+	rr:predicateMap map:pm_010 .
+
+map:pom_011 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_011 ;
+	rr:predicateMap map:pm_011 .
+
+map:pom_012 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_012 ;
+	rr:predicateMap map:pm_012 .
+
+map:pom_013 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_013 ;
+	rr:predicateMap map:pm_013 .
+
+map:pom_014 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_014 ;
+	rr:predicateMap map:pm_014 .
+
+map:pom_015 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_015 ;
+	rr:predicateMap map:pm_015 .
+
+map:pom_016 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_016 ;
+	rr:predicateMap map:pm_016 .
+
+map:pom_017 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_017 ;
+	rr:predicateMap map:pm_017 .
+
+map:pom_018 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_018 ;
+	rr:predicateMap map:pm_018 .
+
+map:pom_019 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_019 ;
+	rr:predicateMap map:pm_019 .
+
+map:pom_020 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_020 ;
+	rr:predicateMap map:pm_020 .
+
+map:pom_021 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_021 ;
+	rr:predicateMap map:pm_021 .
+
+map:pom_022 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_022 ;
+	rr:predicateMap map:pm_022 .
+
+map:pom_023 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_023 ;
+	rr:predicateMap map:pm_023 .
+
+map:pom_024 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_024 ;
+	rr:predicateMap map:pm_024 .
+
+map:pom_025 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_025 ;
+	rr:predicateMap map:pm_025 .
+
+map:pom_026 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_026 ;
+	rr:predicateMap map:pm_026 .
+
+map:pom_027 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_027 ;
+	rr:predicateMap map:pm_027 .
+
+map:pom_028 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_028 ;
+	rr:predicateMap map:pm_028 .
+
+map:pom_029 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_029 ;
+	rr:predicateMap map:pm_029 .
+
+map:pom_030 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_030 ;
+	rr:predicateMap map:pm_030 .
+
+map:pom_031 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_031 ;
+	rr:predicateMap map:pm_031 .
+
+map:pom_032 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_032 ;
+	rr:predicateMap map:pm_032 .
+
+map:pom_033 rdf:type rr:PredicateObjectMap ;
+	rr:objectMap map:om_033 ;
+	rr:predicateMap map:pm_033 .
+
+map:rules_000 <http://rdfs.org/ns/void#exampleResource> map:map_bench_000, map:map_city_000, map:map_district_000, map:map_neighborhood_000, map:map_street_000 ;
+	rdf:type <http://rdfs.org/ns/void#Dataset> .
+
+map:s_000 rdf:type rr:SubjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/bench/{ID}" .
+
+map:s_001 rdf:type rr:SubjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/street/{TIPO_VIA}-{NOM_VIA}" .
+
+map:s_002 rdf:type rr:SubjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/neighborhood/{COD_BARRIO}" .
+
+map:s_003 rdf:type rr:SubjectMap ;
+	rr:template "http://data.bancos.madrid.linkeddata.es/district/{COD_DISTRITO}" .
+
+map:s_004 rdf:type rr:SubjectMap ;
+	rr:constant <http://data.bancos.madrid.linkeddata.es/city/Madrid> ;
+	rr:termType rr:IRI .
+
+map:source_000 rml:referenceFormulation ql:CSV ;
+	rml:source "300095-0-mobiliario-bancos-updated-with-links.csv" ;
+	rdf:type rml:LogicalSource .
+
+map:source_001 rml:referenceFormulation ql:CSV ;
+	rml:source "300095-0-mobiliario-bancos-updated-with-links.csv" ;
+	rdf:type rml:LogicalSource .
+
+map:source_002 rml:referenceFormulation ql:CSV ;
+	rml:source "300095-0-mobiliario-bancos-updated-with-links.csv" ;
+	rdf:type rml:LogicalSource .
+
+map:source_003 rml:referenceFormulation ql:CSV ;
+	rml:source "300095-0-mobiliario-bancos-updated-with-links.csv" ;
+	rdf:type rml:LogicalSource .
+
+map:source_004 rml:referenceFormulation ql:CSV ;
+	rml:source "300095-0-mobiliario-bancos-updated-with-links.csv" ;
+	rdf:type rml:LogicalSource .
+

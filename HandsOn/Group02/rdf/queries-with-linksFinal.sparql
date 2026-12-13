@@ -1,0 +1,67 @@
+PREFIX bme: <http://www.bicimadexplorer.es/ontology/bicimad#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# Query 1: Listar todos los distritos de Madrid presentes en BiciMAD junto con su nombre y su enlace owl:sameAs a Wikidata
+SELECT DISTINCT ?district ?districtName ?wikidataLink
+WHERE {
+    ?district rdf:type bme:District ;
+              bme:districtName ?districtName ;
+              owl:sameAs ?wikidataLink .
+}
+ORDER BY ?districtName
+
+
+# Query 2: Listar las estaciones de BiciMAD con su número, nombre, coordenadas, distrito y enlace a Wikidata
+SELECT ?stationNumber ?stationName ?latitude ?longitude ?districtName ?wikidataLink
+WHERE {
+    ?station rdf:type bme:Station ;
+             bme:stationNumber ?stationNumber ;
+             bme:stationName ?stationName ;
+             bme:hasLocation ?location .
+    ?location rdf:type bme:Location ;
+              bme:latitude ?latitude ;
+              bme:longitude ?longitude ;
+              bme:locatedInDistrict ?district .
+    ?district rdf:type bme:District ;
+              bme:districtName ?districtName ;
+              owl:sameAs ?wikidataLink .
+}
+ORDER BY ?districtName ?stationNumber
+
+
+# Query 3: Contar el número de estaciones y el total de anclajes (docks) por distrito, incluyendo su enlace a Wikidata
+SELECT ?districtName ?wikidataLink (COUNT(?station) AS ?totalStations) (SUM(?docks) AS ?totalDocks)
+WHERE {
+    ?station rdf:type bme:Station ;
+             bme:totalDocks ?docks ;
+             bme:hasLocation ?location .
+    ?location bme:locatedInDistrict ?district .
+    ?district rdf:type bme:District ;
+              bme:districtName ?districtName ;
+              owl:sameAs ?wikidataLink .
+}
+GROUP BY ?districtName ?wikidataLink
+ORDER BY DESC(?totalStations)
+
+
+# Query 4: Obtener las estaciones operativas (IN_SERVICE) ubicadas en el distrito Centro (enlazado a Wikidata Q1763376) con su dirección
+SELECT ?stationNumber ?stationName ?streetAddress ?docks ?districtName ?wikidataLink
+WHERE {
+    ?station rdf:type bme:Station ;
+             bme:stationNumber ?stationNumber ;
+             bme:stationName ?stationName ;
+             bme:totalDocks ?docks ;
+             bme:hasAddress ?address ;
+             bme:hasStatus ?status ;
+             bme:hasLocation ?location .
+    ?address bme:streetAddress ?streetAddress .
+    ?status bme:statusCode "IN_SERVICE" .
+    ?location bme:locatedInDistrict ?district .
+    ?district rdf:type bme:District ;
+              bme:districtName ?districtName ;
+              owl:sameAs <http://www.wikidata.org/entity/Q1763376> ;
+              owl:sameAs ?wikidataLink .
+}
+ORDER BY ?stationNumber

@@ -1,0 +1,66 @@
+prefixes:
+  mb: "http://bancos.madrid.linkeddata.es/ontology#"
+  dt: "http://data.bancos.madrid.linkeddata.es/"
+  xsd: "http://www.w3.org/2001/XMLSchema#"
+
+mappings:
+  bench:
+    sources:
+      - [300095-0-mobiliario-bancos-updated.csv~csv]
+    s: dt:bench/$(ID)
+    po:
+      - [a, mb:Bench]
+      - [mb:benchId, $(ID)]
+      - [mb:internalCode, $(CODIGO_INTERNO)]
+      - [mb:status, $(ESTADO)]
+      - [mb:modelCode, $(MODELO)]
+      - [mb:contractCode, $(CONTRATO_COD)]
+      - [mb:installationDate, $(FECHA_INSTALACION), xsd:date]
+      - [mb:coordinateSystem, $(SISTEMA_COORD)]
+      - [mb:gisX, $(COORD_GIS_X), xsd:double]
+      - [mb:gisY, $(COORD_GIS_Y), xsd:double]
+      - [mb:latitude, $(LATITUD), xsd:double]
+      - [mb:longitude, $(LONGITUD), xsd:double]
+      - [mb:streetNumber, $(NUM_VIA)]
+      - [mb:postalCode, $(COD_POSTAL)]
+      - [mb:auxiliaryAddress, $(DIRECCION_AUX)]
+      - [mb:ndpCode, $(NDP)]
+      - [mb:locatedInStreet, dt:street/$(TIPO_VIA)-$(NOM_VIA)~iri]
+      - [mb:locatedInNeighborhood, dt:neighborhood/$(COD_BARRIO)~iri]
+
+  street:
+    sources:
+      - [300095-0-mobiliario-bancos-updated.csv~csv]
+    s: dt:street/$(TIPO_VIA)-$(NOM_VIA)
+    po:
+      - [a, mb:Street]
+      - [mb:streetType, $(TIPO_VIA)]
+      - [mb:streetName, $(NOM_VIA)]
+
+  neighborhood:
+    sources:
+      - [300095-0-mobiliario-bancos-updated.csv~csv]
+    s: dt:neighborhood/$(COD_BARRIO)
+    po:
+      - [a, mb:Neighborhood]
+      - [mb:neighborhoodCode, $(COD_BARRIO)]
+      - [mb:neighborhoodName, $(BARRIO)]
+      - [mb:belongsToDistrict, dt:district/$(COD_DISTRITO)~iri]
+
+  district:
+    sources:
+      - [300095-0-mobiliario-bancos-updated.csv~csv]
+    s: dt:district/$(COD_DISTRITO)
+    po:
+      - [a, mb:District]
+      - [mb:districtCode, $(COD_DISTRITO)]
+      - [mb:districtName, $(DISTRITO)]
+      - [mb:partOfCity, dt:city/Madrid~iri]
+
+  city:
+    sources:
+      - [300095-0-mobiliario-bancos-updated.csv~csv]
+    s: dt:city/Madrid
+    po:
+      - [a, mb:City]
+      - [mb:cityName, "Madrid"]

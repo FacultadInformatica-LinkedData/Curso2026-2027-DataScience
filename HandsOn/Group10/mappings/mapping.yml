@@ -1,0 +1,108 @@
+prefixes:
+  rr: http://www.w3.org/ns/r2rml#
+  rml: http://semweb.mmlab.be/ns/rml#
+  ql: http://semweb.mmlab.be/ns/ql#
+  rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  xsd: http://www.w3.org/2001/XMLSchema#
+  mon: http://www.monumentoscyl.es/ontology/monuments#
+
+mappings:
+  MonumentMap:
+    sources:
+      - [data/monuments.csv~csv]
+    s: http://www.monumentoscyl.es/resource/monument/$(identificador)
+    po:
+      - [a, mon:Monument]
+      - [rdfs:label, $(nombre), es~lang]
+      - [mon:identifier, $(identificador), xsd:integer]
+      - [mon:name, $(nombre), xsd:string]
+      - [mon:streetAddress, $(calle), xsd:string]
+      - [mon:postalCode, $(codigoPostal), xsd:string]
+      - [mon:description, $(Descripcion), es~lang]
+      - [mon:latitude, $(coordenadas_latitud), xsd:decimal]
+      - [mon:longitude, $(coordenadas_longitud), xsd:decimal]
+      - [mon:hasMonumentType, http://www.monumentoscyl.es/resource/monument-type/$(tipoMonumento_slug)~iri]
+      - [mon:hasClassification, http://www.monumentoscyl.es/resource/classification/$(clasificacion_slug)~iri]
+      - [mon:locatedInLocality, http://www.monumentoscyl.es/resource/locality/$(localidad_slug)~iri]
+      - [mon:locatedInMunicipality, http://www.monumentoscyl.es/resource/municipality/$(municipio_slug)~iri]
+      - [mon:locatedInProvince, http://www.monumentoscyl.es/resource/province/$(provincia_slug)~iri]
+
+  MonumentBicMap:
+    sources:
+      - [data/monument_bic.csv~csv]
+    s: http://www.monumentoscyl.es/resource/monument/$(identificador)
+    po:
+      - [mon:bicIdentifier, $(identificadorBienInteresCultural), xsd:string]
+
+  MonumentConstructionMap:
+    sources:
+      - [data/monument_constructions.csv~csv]
+    s: http://www.monumentoscyl.es/resource/monument/$(identificador)
+    po:
+      - [mon:hasConstructionType, http://www.monumentoscyl.es/resource/construction-type/$(slug)~iri]
+
+  MonumentPeriodMap:
+    sources:
+      - [data/monument_periods.csv~csv]
+    s: http://www.monumentoscyl.es/resource/monument/$(identificador)
+    po:
+      - [mon:hasHistoricalPeriod, http://www.monumentoscyl.es/resource/historical-period/$(slug)~iri]
+
+  MonumentTypeMap:
+    sources:
+      - [data/monument_types.csv~csv]
+    s: http://www.monumentoscyl.es/resource/monument-type/$(slug)
+    po:
+      - [a, mon:MonumentType]
+      - [rdfs:label, $(label), es~lang]
+
+  ClassificationMap:
+    sources:
+      - [data/classifications.csv~csv]
+    s: http://www.monumentoscyl.es/resource/classification/$(slug)
+    po:
+      - [a, mon:Classification]
+      - [rdfs:label, $(label), es~lang]
+
+  ConstructionTypeMap:
+    sources:
+      - [data/construction_types.csv~csv]
+    s: http://www.monumentoscyl.es/resource/construction-type/$(slug)
+    po:
+      - [a, mon:ConstructionType]
+      - [rdfs:label, $(label), es~lang]
+
+  HistoricalPeriodMap:
+    sources:
+      - [data/historical_periods.csv~csv]
+    s: http://www.monumentoscyl.es/resource/historical-period/$(slug)
+    po:
+      - [a, mon:HistoricalPeriod]
+      - [rdfs:label, $(label), es~lang]
+
+  ProvinceMap:
+    sources:
+      - [data/provinces.csv~csv]
+    s: http://www.monumentoscyl.es/resource/province/$(slug)
+    po:
+      - [a, mon:Province]
+      - [rdfs:label, $(label), es~lang]
+
+  MunicipalityMap:
+    sources:
+      - [data/municipalities.csv~csv]
+    s: http://www.monumentoscyl.es/resource/municipality/$(municipio_slug)
+    po:
+      - [a, mon:Municipality]
+      - [rdfs:label, $(label), es~lang]
+      - [mon:municipalityOf, http://www.monumentoscyl.es/resource/province/$(provincia_slug)~iri]
+
+  LocalityMap:
+    sources:
+      - [data/localities.csv~csv]
+    s: http://www.monumentoscyl.es/resource/locality/$(localidad_slug)
+    po:
+      - [a, mon:Locality]
+      - [rdfs:label, $(label), es~lang]
+      - [mon:localityOf, http://www.monumentoscyl.es/resource/municipality/$(municipio_slug)~iri]

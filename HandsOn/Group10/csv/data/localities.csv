@@ -1,0 +1,755 @@
+localidad_slug,municipio_slug,label
+Avila,Avila,Ávila
+Burgos,Burgos,Burgos
+Astorga,Astorga,Astorga
+Leon,Leon,León
+Palencia,Palencia,Palencia
+CiudadRodrigo,CiudadRodrigo,Ciudad Rodrigo
+Salamanca,Salamanca,Salamanca
+Segovia,Segovia,Segovia
+Soria,Soria,Soria
+ElBurgoDeOsma,BurgoDeOsmaCiudadDeOsma,El Burgo de Osma
+Valladolid,Valladolid,Valladolid
+Zamora,Zamora,Zamora
+ElRaso,Candeleda,El Raso
+Munogalindo,Munogalindo,Muñogalindo
+OjosAlbos,OjosAlbos,Ojos-Albos
+Sanchorreja,Sanchorreja,Sanchorreja
+BriongosDeCervera,CiruelosDeCervera,Briongos de Cervera
+Albaina,CondadoDeTrevino,Albaina
+Lano,CondadoDeTrevino,Laño
+Humada,Humada,Humada
+Cubillejo,MambrillasDeLara,Cubillejo
+QuintanarDeLaSierra,QuintanarDeLaSierra,Quintanar de la Sierra
+Tardajos,Tardajos,Tardajos
+OrbanejaDelCastillo,ValleDeSedano,Orbaneja del Castillo
+SanMartinDeLosa,ValleDeLosa,San Martín de Losa
+MorlaDeLaValderia,Castrocontrigo,Morla de la Valderia
+SanMartinDeTorres,CebronesDelRio,San Martín de Torres
+Libran,Toreno,Libran
+Corporales,Barjas,Corporales
+VegaDeEspinareda,VegaDeEspinareda,Vega de Espinareda
+Navatejera,Villaquilambre,Navatejera
+MarialbaDeLaRibera,Villaturiel,Maríalba de la Ribera
+LaAlberca,LaAlberca,La Alberca
+SanJulianDeValmuza,DoninosDeSalamanca,San Julian de Valmuza
+NavarredondaDeLaRinconada,NavarredondaDeLaRinconada,Navarredonda de la Rinconada
+Valero,Valero,Valero
+Vilvestre,Vilvestre,Vilvestre
+SantervasDelBurgo,Fuentearmegil,Santervás del Burgo
+Fuentetoba,Golmayo,Fuentetoba
+Ligos,MontejoDeTiermes,Ligos
+RiosecoDeSoria,RiosecoDeSoria,Rioseco de Soria
+SantaMariaDeHuerta,SantaMariaDeHuerta,Santa María de Huerta
+Oteruelos,Soria,Oteruelos
+Ucero,Ucero,Ucero
+Molacillos,Molacillos,Molacillos
+FresnoDeLaCarballeda,Mombuey,Fresno de la Carballeda
+SantaEulaliaDeTabara,MoreruelaDeTabara,Santa Eulalia de Tábara
+SanMartinDelPedroso,Trabazos,San Martín del Pedroso
+SejasDeAliste,RabanoDeAliste,Sejas de Aliste
+Cardenosa,Cardenosa,Cardeñosa
+CuevasDelValle,CuevasDelValle,Cuevas del Valle
+BernuySalinero,Avila,Bernuy-Salinero
+Candeleda,Candeleda,Candeleda
+Niharra,Niharra,Niharra
+Solosancho,Solosancho,Solosancho
+SargentesDeLaLora,SargentesDeLaLora,Sargentes de la Lora
+Valdeande,Valdeande,Valdeande
+PenalbaDeCastro,HuertaDeRey,Peñalba de Castro
+Roa,Roa,Roa
+BanosDeValdearados,BanosDeValdearados,Baños de Valdearados
+Amaya,Sotresgudo,Amaya
+Cacabelos,Cacabelos,Cacabelos
+Villasabariego,Villasabariego,Villasabariego
+Pieros,Cacabelos,Pieros
+Chano,Peranzanes,Chano
+HerreraDePisuerga,HerreraDePisuerga,Herrera de Pisuerga
+QuintanillaDeLaCueza,CervatosDeLaCueza,Quintanilla de la Cueza
+VillarenDeValdivia,PomarDeValdivia,Villarén de Valdivia
+Osorno,OsornoLaMayor,Osorno
+PomarDeValdivia,PomarDeValdivia,Pomar de Valdivia
+OllerosDePisuerga,AguilarDeCampoo,Olleros de Pisuerga
+ElCabaco,ElCabaco,El Cabaco
+Saldeana,Saldeana,Saldeana
+Galisancho,Galisancho,Galisancho
+ElTejado,CalzadaDeDonDiego,El Tejado
+Muelledes,GejueloDelBarro,Muelledes
+AldeaviejaDeTormes,AldeaviejaDeTormes,Aldeavieja de Tormes
+Fuenteguinaldo,Fuenteguinaldo,Fuenteguinaldo
+Zamarra,Zamarra,Zamarra
+YeclaDeYeltes,YeclaDeYeltes,Yecla de Yeltes
+Villaseca,Sepulveda,Villaseca
+Bernardos,Bernardos,Bernardos
+Coca,Coca,Coca
+Aguilafuente,Aguilafuente,Aguilafuente
+DomingoGarcia,DomingoGarcia,Domingo García
+Osma,BurgoDeOsmaCiudadDeOsma,Osma
+CuboDeLaSierra,Almarza,Cubo de la Sierra
+Ambrona,MinoDeMedinaceli,Ambrona
+LasCuevasDeSoria,QuintanaRedonda,Las Cuevas de Soria
+MontejoDeTiermes,MontejoDeTiermes,Montejo de Tiermes
+Almarza,Almarza,Almarza
+Suellacabras,Suellacabras,Suellacabras
+Vilde,BurgoDeOsmaCiudadDeOsma,Vilde
+PadillaDeDuero,Penafiel,Padilla de Duero
+VillalbaDeLosAlcores,VillalbaDeLosAlcores,Villalba de los Alcores
+BecillaDeValderaduey,BecillaDeValderaduey,Becilla de Valderaduey
+AlmenaraDeAdaja,AlmenaraDeAdaja,Almenara de Adaja
+Granucillo,Granucillo,Granucillo
+RosinosDeVidriales,SantibanezDeVidriales,Rosinos de Vidriales
+SanCebrianDeCastro,SanCebrianDeCastro,San Cebrián de Castro
+Villalazan,Villalazan,Villalazán
+ManganesesDeLaPolvorosa,ManganesesDeLaPolvorosa,Manganeses de la Polvorosa
+Arrabalde,Arrabalde,Arrabalde
+Toro,Toro,Toro
+VillardieguaDeLaRibera,VillardieguaDeLaRibera,Villardiegua de la Ribera
+Cueva,MerindadDeSotoscueva,Cueva
+Pradena,Pradena,Prádena
+Muro,Olvega,Muro
+MambrillasDeLara,MambrillasDeLara,Mambrillas de Lara
+VillarDelRio,VillarDelRio,Villar del Río
+Lumbrales,Lumbrales,Lumbrales
+QuintanillaDeLasVinas,MambrillasDeLara,Quintanilla de las Viñas
+RegumielDeLaSierra,RegumielDeLaSierra,Regumiel de la Sierra
+Villacibio,AguilarDeCampoo,Villacibio
+Corvio,AguilarDeCampoo,Corvio
+PorqueraDeLosInfantes,PomarDeValdivia,Porquera de los Infantes
+CerveraDePisuerga,CerveraDePisuerga,Cervera de Pisuerga
+Fuentiduena,Fuentiduena,Fuentidueña
+CamarzanaDeTera,CamarzanaDeTera,Camarzana de Tera
+Riomanzanas,FigueruelaDeArriba,Riomanzanas
+Lubian,Lubian,Lubián
+Bamba,Madridanos,Bamba
+Linarejos,ManzanalDeArriba,Linarejos
+Hortiguela,Hortiguela,Hortigüela
+Sangarcia,Sangarcia,Sangarcía
+Valdeprados,Valdeprados,Valdeprados
+Agreda,Agreda,Ágreda
+Aldealpozo,Aldealpozo,Aldealpozo
+Almazan,Almazan,Almazán
+Somaen,ArcosDeJalon,Somaen
+HinojosaDelCampo,HinojosaDelCampo,Hinojosa del Campo
+Medinaceli,Medinaceli,Medinaceli
+LaRibaDeEscalote,LaRibaDeEscalote,La Riba de Escalote
+QuintanillaDeTresBarrios,SanEstebanDeGormaz,Quintanilla de Tres Barrios
+Trevago,Trevago,Trévago
+FuenteElSol,FuenteElSol,Fuente el Sol
+MedinaDeRioseco,MedinaDeRioseco,Medina de Rioseco
+CarrionDeLosCondes,CarrionDeLosCondes,Carrión de los Condes
+Castromonte,Castromonte,Castromonte
+Ampudia,Ampudia,Ampudia
+MedinaDelCampo,MedinaDelCampo,Medina del Campo
+Penafiel,Penafiel,Peñafiel
+Simancas,Simancas,Simancas
+Fromista,Fromista,Frómista
+MadrigalDeLasAltasTorres,MadrigalDeLasAltasTorres,Madrigal de las Altas Torres
+ElTiemblo,ElTiemblo,El Tiemblo
+Ona,Ona,Oña
+SanJuanDeOrtega,BarriosDeColina,San Juan de Ortega
+SanPedroDeCardena,CastrilloDelVal,San Pedro de Cardeña
+SantoDomingoDeSilos,SantoDomingoDeSilos,Santo Domingo de Silos
+LaVidYBarrios_LaVid,LaVidYBarrios,La Vid
+CarracedoDelMonasterio,Carracedelo,Carracedo del Monasterio
+CarrizoDeLaRibera,Carrizo,Carrizo de la Ribera
+PenalbaDeSantiago,Ponferrada,Peñalba de Santiago
+SanMiguelDeEscalada,Gradefes,San Miguel de Escalada
+AguilarDeCampoo,AguilarDeCampoo,Aguilar de Campoo
+Tordesillas,Tordesillas,Tordesillas
+AlbaDeTormes,AlbaDeTormes,Alba de Tormes
+SantaMariaLaRealDeNieva,SantaMariaLaRealDeNieva,Santa María la Real de Nieva
+SardonDeDuero,SardonDeDuero,Sardón de Duero
+ValbuenaDeDuero,ValbuenaDeDuero,Valbuena de Duero
+GranjaDeMoreruela,GranjaDeMoreruela,Granja de Moreruela
+SanMartinDeCastaneda,Galende,San Martín de Castañeda
+Cuellar,Cuellar,Cuéllar
+CasillasDeBerlanga,Caltojar,Casillas de Berlanga
+Benavente,Benavente,Benavente
+SantaMariaDeMave,AguilarDeCampoo,Santa María de Mave
+SantaMartaDeTera,CamarzanaDeTera,Santa Marta de Tera
+BerlangaDeDuero,BerlangaDeDuero,Berlanga de Duero
+SanIldefonsoOLaGranja,SanIldefonso,San Ildefonso o la Granja
+Riofrio,SanIldefonso,Riofrío
+Garray,Garray,Garray
+Sasamon,Sasamon,Sasamón
+ElBarcoDeAvila,ElBarcoDeAvila,El Barco de Ávila
+Gradefes,Gradefes,Gradefes
+OlmosDeOjeda,OlmosDeOjeda,Olmos de Ojeda
+OlmillosDeSasamon,Sasamon,Olmillos de Sasamon
+OlivaresDeDuero,OlivaresDeDuero,Olivares de Duero
+Vallejo,ValleDeMena,Vallejo
+PueblaDeSanabria,PueblaDeSanabria,Puebla de Sanabria
+SantaMariaDelCampo,SantaMariaDelCampo,Santa María del Campo
+Compludo,Ponferrada,Compludo
+ArenasDeSanPedro,ArenasDeSanPedro,Arenas de San Pedro
+SanEstebanDeGormaz,SanEstebanDeGormaz,San Esteban de Gormaz
+Barriolaza,ValleDeMena,Barriolaza
+RebolledoDeLaTorre,RebolledoDeLaTorre,Rebolledo de la Torre
+SanSalvadorDeCantamuda,LaPernia,San Salvador de Cantamuda
+VillafrancaDelBierzo,VillafrancaDelBierzo,Villafranca del Bierzo
+CervatosDeLaCueza,CervatosDeLaCueza,Cervatos de la Cueza
+AldeaDelObispo,AldeaDelObispo,Aldea del Obispo
+ElArenal,Orejana,El Arenal
+Sahagun,Sahagun,Sahagún
+ArrabalDePortillo,Portillo,Arrabal de Portillo
+ArbasDelPuerto,Villamanin,Arbas del Puerto
+Mombeltran,Mombeltran,Mombeltrán
+Aldearrubia,Aldearrubia,Aldearrubia
+Lerma,Lerma,Lerma
+LasNavasDelMarques,LasNavasDelMarques,Las Navas del Marqués
+VillagarciaDeCampos,VillagarciaDeCampos,Villagarcía de Campos
+Castrojeriz,Castrojeriz,Castrojeriz
+Wamba,Wamba,Wamba
+RevillaDeSantullan,BarrueloDeSantullan,Revilla de Santullán
+Burgohondo,Burgohondo,Burgohondo
+MedinaDePomar,MedinaDePomar,Medina de Pomar
+MoronDeAlmazan,MoronDeAlmazan,Morón de Almazán
+Vallespinoso,AguilarDeCampoo,Vallespinoso
+FuentesDeValdepero,FuentesDeValdepero,Fuentes de Valdepero
+SanRomanDeHornija,SanRomanDeHornija,San Román de Hornija
+Turegano,Turegano,Turégano
+SantoTomasDeLasOllas,Ponferrada,Santo Tomas de las Ollas
+ToralDeLosGuzmanes,ToralDeLosGuzmanes,Toral de los Guzmanes
+SantiagoDeLaPuebla,SantiagoDeLaPuebla,Santiago de la Puebla
+Iscar,Iscar,Íscar
+PozueloDeLaOrden,PozueloDeLaOrden,Pozuelo de la Orden
+Bejar,Bejar,Béjar
+SanCebrianDeMuda,SanCebrianDeMuda,San Cebrián de Mudá
+Lois,Cremenes,Lois
+VillalcazarDeSirga,VillalcazarDeSirga,Villalcázar de Sirga
+EncinasDeEsgueva,EncinasDeEsgueva,Encinas de Esgueva
+Villafranca,CondadoDeCastilnovo,Villafranca
+Penarandilla,Penarandilla,Peñarandilla
+LaHiniesta,LaHiniesta,La Hiniesta
+VillamurielDeCerrato,VillamurielDeCerrato,Villamuriel de Cerrato
+Butrera,MerindadDeSotoscueva,Butrera
+Sarracin,Sarracin,Sarracín
+ZarzuelaDelMonte,ZarzuelaDelMonte,Zarzuela del Monte
+VillanuevaDeJamuz,SantaElenaDeJamuz,Villanueva de Jamuz
+Gormaz,Gormaz,Gormaz
+FresnoElViejo,FresnoElViejo,Fresno el Viejo
+MonzonDeCampos,MonzonDeCampos,Monzón de Campos
+SantibanezDelRio,DoninosDeSalamanca,Santibáñez del Rio
+Villalonso,Villalonso,Villalonso
+Fuensaldana,Fuensaldana,Fuensaldaña
+Villoria,Villoria,Villoria
+AbarcaDeCampos,AbarcaDeCampos,Abarca de Campos
+Arevalo,Arevalo,Arévalo
+ArandaDeDuero,ArandaDeDuero,Aranda de Duero
+Galleguillos,Gajates,Galleguillos
+Matalbaniega,AguilarDeCampoo,Matalbaniega
+Cillamayor,BarrueloDeSantullan,Cillamayor
+MontealegreDeCampos,MontealegreDeCampos,Montealegre de Campos
+Covarrubias,Covarrubias,Covarrubias
+GumielDeIzan,GumielDeIzan,Gumiel de Izán
+Castronuno,Castronuno,Castronuño
+Oncala,Oncala,Oncala
+Uruena,Uruena,Urueña
+BecerrilDelCarpio,AlarDelRey,Becerril del Carpio
+Torrelobaton,Torrelobaton,Torrelobatón
+TudelaDeDuero,TudelaDeDuero,Tudela de Duero
+PenarandaDeDuero,PenarandaDeDuero,Peñaranda de Duero
+AlmenarDeSoria,AlmenarDeSoria,Almenar de Soria
+Vozmediano,Vozmediano,Vozmediano
+VillasanaDeMena,ValleDeMena,Villasana de Mena
+SanAndresDeArroyo,SantibanezDeEcla,San Andrés de Arroyo
+TorrecillaDeLaOrden,TorrecillaDeLaOrden,Torrecilla de la Orden
+VillavegaDeAguilar,AguilarDeCampoo,Villavega de Aguilar
+Pedraza,Pedraza,Pedraza
+BarrioDeSantaMaria,AguilarDeCampoo,Barrio de Santa María
+GrajalDeCampos,GrajalDeCampos,Grajal de Campos
+Borobia,Borobia,Borobia
+Olmedo,Olmedo,Olmedo
+Portillo,Portillo,Portillo
+ElAlmine,MerindadDeValdivielso,El Almiñe
+PumarejoDeTera,MelgarDeTera,Pumarejo de Tera
+SanPantaleonDeLosa,ValleDeLosa,San Pantaleón de Losa
+PisonDeCastrejon,CastrejonDeLaPena,Pison de Castrejón
+SanCebrianDeMazote,SanCebrianDeMazote,San Cebrián de Mazote
+BanosDeCerrato,VentaDeBanos,Baños de Cerrato
+Pozalmuro,Pozalmuro,Pozalmuro
+Ledesma,Ledesma,Ledesma
+ElEspinar,ElEspinar,El Espinar
+TurraDeAlba,PedrosilloDeAlba,Turra de Alba
+Omenaca,Arancon,Omeñaca
+MirandaDelCastanar,MirandaDelCastanar,Miranda del Castañar
+CubilloDeOjeda,CerveraDePisuerga,Cubillo de Ojeda
+Macotera,Macotera,Macotera
+NavaDelRey,NavaDelRey,Nava del Rey
+VillalonDeCampos,VillalonDeCampos,Villalón de Campos
+MurielDeZapardiel,Muriel,Muriel de Zapardiel
+Frias,Frias,Frías
+Villafuerte,Villafuerte,Villafuerte
+VillanuevaDeLaTorre,BarrueloDeSantullan,Villanueva de la Torre
+OlmosDePenafiel,OlmosDePenafiel,Olmos de Peñafiel
+QuintanaDeValdivielso,MerindadDeValdivielso,Quintana de Valdivielso
+TamaraDeCampos,TamaraDeCampos,Támara de Campos
+Mahamud,Mahamud,Mahamud
+Valpuesta,Berberana,Valpuesta
+VelillaDelRioCarrion,VelillaDelRioCarrion,Velilla del Río Carrión
+ValenciaDeDonJuan,ValenciaDeDonJuan,Valencia de Don Juan
+PerazancasDeOjeda,CerveraDePisuerga,Perazancas de Ojeda
+MoarvesDeOjeda,OlmosDeOjeda,Moarves de Ojeda
+Monleon,Monleon,Monleón
+Campillo,SanPedroDeLaNaveAlmendra,Campillo
+LaAdrada,LaAdrada,La Adrada
+Alcazaren,Alcazaren,Alcazarén
+Serrada,Serrada,Serrada
+ValoriaDelAlcor,Ampudia,Valoria del Alcor
+PalenciaDeNegrilla,PalenciaDeNegrilla,Palencia de Negrilla
+CabezasDelVillar,CabezasDelVillar,Cabezas del Villar
+Pedro,MontejoDeTiermes,Pedro
+BonillaDeLaSierra,BonillaDeLaSierra,Bonilla de la Sierra
+EspinosaDeLosMonteros,EspinosaDeLosMonteros,Espinosa de los Monteros
+ParedesDeNava,ParedesDeNava,Paredes de Nava
+Corcos,Corcos,Corcos
+Torrepadierne,Pampliega,Torrepadierne
+MonteagudoDeLasVicarias,MonteagudoDeLasVicarias,Monteagudo de las Vicarías
+PuenteArenas,MerindadDeValdivielso,Puente-Arenas
+Tozalmoro,Arancon,Tozalmoro
+CuencaDeCampos,CuencaDeCampos,Cuenca de Campos
+Grijalba,Grijalba,Grijalba
+MelgarDeFernamental,MelgarDeFernamental,Melgar de Fernamental
+ArenillasDeSanPelayo,BuenavistaDeValdavia,Arenillas de San Pelayo
+Villahoz,Villahoz,Villahoz
+Briviesca,Briviesca,Briviesca
+MoradilloDeSedano,ValleDeSedano,Moradillo de Sedano
+Caleruega,Caleruega,Caleruega
+SantaCruzDeJuarros,IbeasDeJuarros,Santa Cruz de Juarros
+Berzosa,BurgoDeOsmaCiudadDeOsma,Berzosa
+LagunaDeNegrillos,LagunaDeNegrillos,Laguna de Negrillos
+Becedas,Becedas,Becedas
+Pampliega,Pampliega,Pampliega
+CarrascalDelRio,CarrascalDelRio,Carrascal del Río
+Casanova,PenarandaDeDuero,Casanova
+Corullon,Corullon,Corullón
+Pozancos,AguilarDeCampoo,Pozancos
+PuenteDelCongosto,PuenteDelCongosto,Puente del Congosto
+PozaDeLaSal,PozaDeLaSal,Poza de la Sal
+VillamayorDeLosMontes,VillamayorDeLosMontes,Villamayor de los Montes
+Santoyo,Santoyo,Santoyo
+Caltojar,Caltojar,Caltojar
+Sotopalacios,MerindadDeRioUbierna,Sotopalacios
+Fontiveros,Fontiveros,Fontiveros
+NarrosDeSalduena,NarrosDeSalduena,Narros de Saldueña
+Piedrahita,Piedrahita,Piedrahíta
+SanPedroDeLasDuenas,Sahagun,San Pedro de las Dueñas
+Valtajeros,Valtajeros,Valtajeros
+ZoritaDelParamo,ParamoDeBoedo,Zorita del Páramo
+Villavieja,PriaranzaDelBierzo,Villavieja
+RivillaDeBarajas,RivillaDeBarajas,Rivilla de Barajas
+SotilloDeLaRibera,SotilloDeLaRibera,Sotillo de la Ribera
+Aldealsenor,Aldealsenor,Aldealseñor
+Maltranilla,ValleDeMena,Maltranilla
+Matapozuelos,Matapozuelos,Matapozuelos
+Villalpando,Villalpando,Villalpando
+MontemayorDelRio,MontemayorDelRio,Montemayor del Río
+SanEstebanDelValle,SanEstebanDelValle,San Esteban del Valle
+Amusco,Amusco,Amusco
+LasCabanasDeCastilla,OsornoLaMayor,Las Cabañas de Castilla
+LosBalbases,LosBalbases,Los Balbases
+MansillaDeLasMulas,MansillaDeLasMulas,Mansilla de las Mulas
+LasAcenas,Simancas,Las Aceñas
+AguilarDeCampos,AguilarDeCampos,Aguilar de Campos
+TurienzoDeLosCaballeros,SantaColombaDeSomoza,Turienzo de los Caballeros
+SanMiguelDeLasDuenas,Congosto,San Miguel de las Dueñas
+MirandaDeEbro,MirandaDeEbro,Miranda de Ebro
+BecerrilDeCampos,BecerrilDeCampos,Becerril de Campos
+Muda,Muda,Mudá
+RebolledoDeLaInera,PomarDeValdivia,Rebolledo de la Inera
+Villaviciosa,Solosancho,Villaviciosa
+MontesDeValdueza,Ponferrada,Montes de Valdueza
+Balboa,Balboa,Balboa
+Astudillo,Astudillo,Astudillo
+Calabazanos,VillamurielDeCerrato,Calabazanos
+VillanuevaDeCanedo,Topas,Villanueva de Cañedo
+Torrecitores,AvellanosaDeMuno,Torrecitores
+Rueda,Rueda,Rueda
+Cabria,AguilarDeCampoo,Cabria
+Bercial,Bercial,Bercial
+PenaflorDeHornija,PenaflorDeHornija,Peñaflor de Hornija
+AutilloDeCampos,AutilloDeCampos,Autillo de Campos
+MonasterioDeRodilla,MonasterioDeRodilla,Monasterio de Rodilla
+Torremormojon,Torremormojon,Torremormojón
+Mombuey,Mombuey,Mombuey
+SanQuirce,LosAusines,San Quirce
+Puentedey,MerindadDeValdeporres,Puentedey
+HospitalDeOrbigo,HospitalDeOrbigo,Hospital de Órbigo
+Otero,Ponferrada,Otero
+Tabara,Tabara,Tábara
+BoadillaDelCamino,BoadillaDelCamino,Boadilla del Camino
+Sacramenia,Sacramenia,Sacramenia
+Brias,BerlangaDeDuero,Brías
+CocaDeAlba,CocaDeAlba,Coca de Alba
+SantaGadeaDelCid,SantaGadeaDelCid,Santa Gadea del Cid
+SanCebrianDeCampos,SanCebrianDeCampos,San Cebrián de Campos
+Caracena,Caracena,Caracena
+Noviercas,Noviercas,Noviercas
+Sepulveda,Sepulveda,Sepúlveda
+Vizcainos,Vizcainos,Vizcaínos
+AlijaDelInfantado,AlijaDelInfantado,Alija del Infantado
+Valberzoso,Branosera,Valberzoso
+FuentesDeNava,FuentesDeNava,Fuentes de Nava
+Husillos,Husillos,Husillos
+Arcenillas,Arcenillas,Arcenillas
+Sequeros,Sequeros,Sequeros
+Villaveta,Castrojeriz,Villaveta
+Alaejos,Alaejos,Alaejos
+Zarzoso,ElCabaco,Zarzoso
+Trevino,CondadoDeTrevino,Treviño
+HijosaDeBoedo,SantaCruzDeBoedo,Hijosa de Boedo
+Cisneros,Cisneros,Cisneros
+SanVicentejo,CondadoDeTrevino,San Vicentejo
+BayubasDeAbajo_Centro,BayubasDeAbajo,Centro
+Villace,Villamanan,Villace
+CurielDeDuero,CurielDeDuero,Curiel de Duero
+MontenegroDeCameros,MontenegroDeCameros,Montenegro de Cameros
+BelverDeLosMontes,BelverDeLosMontes,Belver de los Montes
+Fermoselle,Fermoselle,Fermoselle
+VillanuevaDelCampo,VillanuevaDelCampo,Villanueva del Campo
+Barriosuso,SantibanezDelVal,Barriosuso
+Sedano,ValleDeSedano,Sedano
+EspejoDeTera,Almarza,Espejo de Tera
+Sotosalbos,Sotosalbos,Sotosalbos
+FuenteElCarnero,Corrales,Fuente el Carnero
+Mironcillo,Mironcillo,Mironcillo
+JaramilloDeLaFuente,JaramilloDeLaFuente,Jaramillo de la Fuente
+CabanillasDelMonte,Torrecaballeros,Cabanillas del Monte
+Olmosalbos,Revillarruz,Olmosalbos
+Medinaceli_Centro,Medinaceli,Centro
+Andaluz,BerlangaDeDuero,Andaluz
+Cebreros,Cebreros,Cebreros
+Villegas,Villegas,Villegas
+Canduela,AguilarDeCampoo,Canduela
+Fuensauco,Renieblas,Fuensauco
+LaPueblaDeArganzon,LaPueblaDeArganzon,La Puebla de Arganzón
+LosLlamosos,QuintanaRedonda,Los Llamosos
+PueblaDeLillo,PueblaDeLillo,Puebla de Lillo
+RoblesDeLaciana,Villablino,Robles de Laciana
+SanFelicesDeLosGallegos,SanFelicesDeLosGallegos,San Felices de los Gallegos
+Ameyugo,Ameyugo,Ameyugo
+Cantonad,ValleDeMena,Cantonad
+Covaleda,Covaleda,Covaleda
+CastellanosDeMoriscos,CastellanosDeMoriscos,Castellanos de Moriscos
+CastrilloDeSolarana,Lerma,Castrillo de Solarana
+SanMartinDelCastanar,SanMartinDelCastanar,San Martín del Castañar
+Salazar,VillarcayoDeMerindadDeCastillaLaVieja,Salazar
+Adanero,Adanero,Adanero
+Villada,Villada,Villada
+Pozaldez,Pozaldez,Pozaldez
+Valdenoceda,MerindadDeValdivielso,Valdenoceda
+Ayllon,Ayllon,Ayllón
+HinojosaDeLaSierra,ElRoyo,Hinojosa de la Sierra
+Bisjueces,VillarcayoDeMerindadDeCastillaLaVieja,Bisjueces
+SieroDeLaReina,BocaDeHuergano,Siero de la Reina
+Fuentepelayo,Fuentepelayo,Fuentepelayo
+Cigales,Cigales,Cigales
+CastroverdeDeCampos,CastroverdeDeCampos,Castroverde de Campos
+Sinovas,ArandaDeDuero,Sinovas
+Haza,Haza,Haza
+VillanuevaDeAzoague,VillanuevaDeAzoague,Villanueva de Azoague
+Neila,Neila,Neila
+SalasDeLosBarrios,Ponferrada,Salas de los Barrios
+Cantalapiedra,Cantalapiedra,Cantalapiedra
+Rodilana,MedinaDelCampo,Rodilana
+SanJuanDelOlmo,SanJuanDelOlmo,San Juan del Olmo
+Virtus,ValleDeValdebezana,Virtus
+QuintanaDelMarco,QuintanaDelMarco,Quintana del Marco
+MotaDelMarques,MotaDelMarques,Mota del Marqués
+MazueloDeMuno,Estepar,Mazuelo de Muño
+PelayosDelArroyo,PelayosDelArroyo,Pelayos del Arroyo
+Trescasas,Trescasas,Trescasas
+Villacastin,Villacastin,Villacastín
+CorunaDelConde,CorunaDelConde,Coruña del Conde
+Presencio,Presencio,Presencio
+LezanaDeMena,ValleDeMena,Lezana de Mena
+VegasDeMatute,VegasDeMatute,Vegas de Matute
+Quisicedo,MerindadDeSotoscueva,Quisicedo
+QuintanatelloDeOjeda,OlmosDeOjeda,Quintanatello de Ojeda
+CastillejoDeRobledo,CastillejoDeRobledo,Castillejo de Robledo
+OlmoDeLaGuarena,VallesaDeLaGuarena,Olmo de la Guareña
+PosadaDeValdeon,PosadaDeValdeon,Posada de Valdeón
+Samboal,Samboal,Samboal
+CasasecaDeLasChanas,CasasecaDeLasChanas,Casaseca de las Chanas
+ArenillasDeMuno,Estepar,Arenillas de Muño
+SantaMariaDeOrdas,SantaMariaDeOrdas,Santa María de Ordás
+CogecesDeIscar,CogecesDeIscar,Cogeces de Íscar
+HornillosDeEresma,HornillosDeEresma,Hornillos de Eresma
+Chavaler,Garray,Chavaler
+Frechilla,Frechilla,Frechilla
+Paradinas,SantaMariaLaRealDeNieva,Paradinas
+Tera,Almarza,Tera
+Cerbon,Cerbon,Cerbón
+PalaciosDeGoda,PalaciosDeGoda,Palacios de Goda
+Guzman,PedrosaDeDuero,Guzmán
+MartinMunozDeLasPosadas,MartinMunozDeLasPosadas,Martín Muñoz de las Posadas
+Perorrubio,Sepulveda,Perorrubio
+Cavia,Cavia,Cavia
+Castrovido,SalasDeLosInfantes,Castrovido
+Zumel,ValleDeSantibanez,Zumel
+Villalcon,Villalcon,Villalcón
+MoralDeHornuez,MoralDeHornuez,Moral de Hornuez
+ValoriaLaBuena,ValoriaLaBuena,Valoria la Buena
+VillaverdeDeMedina,VillaverdeDeMedina,Villaverde de Medina
+SantaColombaDeLasCarabias,SanCristobalDeEntrevinas,Santa Colomba de las Carabias
+RabanalDelCamino,SantaColombaDeSomoza,Rabanal del Camino
+VilloriaDeOrbigo,VillarejoDeOrbigo,Villoria de Órbigo
+Oron,MirandaDeEbro,Oron
+LastrasDeLaTorre,ValleDeLosa,Lastras de la Torre
+HuergasDeGordon,LaPolaDeGordon,Huergas de Gordón
+Sabero,Sabero,Sabero
+Castroponce,Castroponce,Castroponce
+Mayorga,Mayorga,Mayorga
+Villabragima,Villabragima,Villabrágima
+Villatoro,Villatoro,Villatoro
+Villaute,Villadiego,Villaute
+GrijalbaDeVidriales,Granucillo,Grijalba de Vidriales
+Lomana,ValleDeTobalina,Lomana
+CevicoNavero,CevicoNavero,Cevico Navero
+FuenteElSauz,FuenteElSauz,Fuente el Saúz
+Torme,VillarcayoDeMerindadDeCastillaLaVieja,Torme
+ValdesazDeLosOteros,PajaresDeLosOteros,Valdesaz de los Oteros
+SantaColombaDeLaVega,SotoDeLaVega,Santa Colomba de la Vega
+LaCuesta,Turegano,La Cuesta
+Escalada,ValleDeSedano,Escalada
+SanMiguelDelPino,SanMiguelDelPino,San Miguel del Pino
+Abajas,Abajas,Abajas
+Encio,Encio,Encío
+NavasDeBureba,NavasDeBureba,Navas de Bureba
+Horna,VillarcayoDeMerindadDeCastillaLaVieja,Horna
+Fuentesauco,Fuentesauco,Fuentesaúco
+VillamorDeLosEscuderos,VillamorDeLosEscuderos,Villamor de los Escuderos
+MelqueDeCercos,MelqueDeCercos,Melque de Cercos
+Solarana,Solarana,Solarana
+BanuelosDelRudron,TubillaDelAgua,Bañuelos del Rudrón
+LaMataDeMonteagudo,Valderrueda,La Mata de Monteagudo
+AlmenaraDeTormes,AlmenaraDeTormes,Almenara de Tormes
+Ceguilla,AldealenguaDePedraza,Ceguilla
+Mucientes,Mucientes,Mucientes
+RioDeLosa,ValleDeLosa,Rio de Losa
+SanLlorente,ValleDeLosa,San Llorente
+SantaCruzDeAndino,VillarcayoDeMerindadDeCastillaLaVieja,Santa Cruz de Andino
+Duruelo,Duruelo,Duruelo
+SantiagoDeAravalle,PuertoCastilla,Santiago de Aravalle
+SanJuanDeLaEncinilla,SanJuanDeLaEncinilla,San Juan de la Encinilla
+Aldeavieja,SantaMariaDelCubillo,Aldeavieja
+RioQuintanilla,AguasCandidas,Río-Quintanilla
+AguilarDeBureba,AguilarDeBureba,Aguilar de Bureba
+EscobadosDeAbajo,LosAltos,Escobados de Abajo
+LosBarriosDeBureba,LosBarriosDeBureba,Los Barrios de Bureba
+Valdazo,Briviesca,Valdazo
+CeladaDelCamino,CeladaDelCamino,Celada del Camino
+Fuentespina,Fuentespina,Fuentespina
+EspinosillaSanBartolome,LasHormazas,Espinosilla San Bartolomé
+LaraDeLosInfantes,JurisdiccionDeLara,Lara de los Infantes
+SanZadornil,JurisdiccionDeSanZadornil,San Zadornil
+BarcenillasDelRivero,MerindadDeMontija,Barcenillas del Rivero
+PadillaDeAbajo,PadillaDeAbajo,Padilla de Abajo
+PinedaDeLaSierra,PinedaDeLaSierra,Pineda de la Sierra
+SotoDeBureba,Quintanaelez,Soto de Bureba
+SantaMariaRibarredonda,SantaMariaRibarredonda,Santa María Ribarredonda
+Torrepadre,Torrepadre,Torrepadre
+OlmosDeLaPicaza,Villadiego,Olmos de la Picaza
+Villamoron,Villegas,Villamoron
+MinonDeSantibanez,ValleDeSantibanez,Miñón de Santibáñez
+SantibanezZarzaguda,ValleDeSantibanez,Santibáñez-Zarzaguda
+VillacomparadaDeRueda,VillarcayoDeMerindadDeCastillaLaVieja,Villacomparada de Rueda
+VillanuevaRioUbierna,MerindadDeRioUbierna,Villanueva Río Ubierna
+Ardon,Ardon,Ardón
+Canedo,Arganza,Canedo
+BocaDeHuergano,BocaDeHuergano,Boca de Huérgano
+GrisuelaDelParamo,BustilloDelParamo,Grisuela del Páramo
+Suarbol,Candin,Suarbol
+Villarmun,Gradefes,Villarmún
+VillanuevaDeValdueza,Ponferrada,Villanueva de Valdueza
+CallejoDeOrdas,SantaMariaDeOrdas,Callejo de Ordás
+SanMartinDeValdetuejar,Valderrueda,San Martín de Valdetuejar
+FresnoDeLaValduerna,VillamontanDeLaValduerna,Fresno de la Valduerna
+Gama,AguilarDeCampoo,Gama
+ValoriaDeAguilar,AguilarDeCampoo,Valoria de Aguilar
+Antiguedad,Antiguedad,Antigüedad
+AutillaDelPino,AutillaDelPino,Autilla del Pino
+BaquerinDeCampos,BaquerinDeCampos,Baquerín de Campos
+BoadaDeCampos,BoadaDeCampos,Boada de Campos
+TraspenaDeLaPena,CastrejonDeLaPena,Traspeña de la Peña
+CordovillaLaReal,CordovillaLaReal,Cordovilla la Real
+Guardo,Guardo,Guardo
+HermedesDeCerrato,HermedesDeCerrato,Hérmedes de Cerrato
+HerreraDeValdecanas,HerreraDeValdecanas,Herrera de Valdecañas
+Cezura,PomarDeValdivia,Cezura
+VillaescusaDeLasTorres,PomarDeValdivia,Villaescusa de las Torres
+Valdeolmillos,Valdeolmillos,Valdeolmillos
+Villaumbrales,Villaumbrales,Villaumbrales
+Cantalpino,Cantalpino,Cantalpino
+Forfoleda,Forfoleda,Forfoleda
+EstacionFerrocarril,LaFuenteDeSanEsteban,Estación Ferrocarril
+PenarandaDeBracamonte,PenarandaDeBracamonte,Peñaranda de Bracamonte
+Salmoral,Salmoral,Salmoral
+SanPelayoDeGuarena,SanPelayoDeGuarena,San Pelayo de Guareña
+LosSantos,LosSantos,Los Santos
+Sobradillo,Sobradillo,Sobradillo
+Torresmenudas,Torresmenudas,Torresmenudas
+ValdefuentesDeSangusin,ValdefuentesDeSangusin,Valdefuentes de Sangusín
+VillaverdeDeGuarena,VillaverdeDeGuarena,Villaverde de Guareña
+Basardilla,Basardilla,Basardilla
+Cantalejo,Cantalejo,Cantalejo
+CastillejoDeMesleon,CastillejoDeMesleon,Castillejo de Mesleón
+CillerueloDeSanMames,CillerueloDeSanMames,Cilleruelo de San Mamés
+Grajera,Grajera,Grajera
+LastrasDelPozo,LastrasDelPozo,Lastras del Pozo
+LaLosa,LaLosa,La Losa
+Maderuelo,Maderuelo,Maderuelo
+Navafria,Navafria,Navafría
+NavaresDeLasCuevas,NavaresDeLasCuevas,Navares de las Cuevas
+NavasDeSanAntonio,NavasDeSanAntonio,Navas de San Antonio
+Pinarejos,Pinarejos,Pinarejos
+Rapariegos,Rapariegos,Rapariegos
+Rebollo,Rebollo,Rebollo
+Villoslada,SantaMariaLaRealDeNieva,Villoslada
+Requijada,SantiusteDePedraza,Requijada
+SantoDomingoDePiron,SantoDomingoDePiron,Santo Domingo de Pirón
+Pecharroman,Valtiendas,Pecharroman
+Abanco,BerlangaDeDuero,Abanco
+Valdenarros,BurgoDeOsmaCiudadDeOsma,Valdenarros
+Deza,Deza,Deza
+Beltejar,Medinaceli,Beltejar
+Narros,Narros,Narros
+AldeamayorDeSanMartin,AldeamayorDeSanMartin,Aldeamayor de San Martín
+Benafarces,Benafarces,Benafarces
+PalazueloDeVedija,PalazueloDeVedija,Palazuelo de Vedija
+PedrosaDelRey,PedrosaDelRey,Pedrosa del Rey
+Alcanices,Alcanices,Alcañices
+Fuentelapena,Fuentelapena,Fuentelapeña
+CastillejoDeDosCasas,AldeaDelObispo,Castillejo de Dos Casas
+Villasayas,Villasayas,Villasayas
+CastrilloDeDuero,CastrilloDeDuero,Castrillo de Duero
+CedilloDeLaTorre,CedilloDeLaTorre,Cedillo de la Torre
+MenesesDeCampos,MenesesDeCampos,Meneses de Campos
+Villamediana,Villamediana,Villamediana
+Alcuetas,Villabraz,Alcuetas
+Saldana,Saldana,Saldaña
+ColladoHermoso,ColladoHermoso,Collado Hermoso
+Valdevacas,ValdevacasYGuijar,Valdevacas
+Tiedra,Tiedra,Tiedra
+CarbajalesDeAlba,CarbajalesDeAlba,Carbajales de Alba
+CastilloDeAlba,Losacino,Castillo de Alba
+SanRomanDelValle,Villabrazaro,San Román del Valle
+LasBatuecas,LaAlberca,Las Batuecas
+Duenas,Duenas,Dueñas
+CarboneroElMayor,CarboneroElMayor,Carbonero el Mayor
+Fuentelcesped,Fuentelcesped,Fuentelcésped
+Yanguas,Yanguas,Yanguas
+Ponferrada,Ponferrada,Ponferrada
+SanLeonardoDeYague,SanLeonardoDeYague,San Leonardo de Yagüe
+CabezonBarrioViejo,CabezonDePisuerga,Cabezón.Barrio Viejo
+Palenzuela,Palenzuela,Palenzuela
+VillaresDeLaReina,VillaresDeLaReina,Villares de la Reina
+Almaluez,Almaluez,Almaluez
+Mojados,Mojados,Mojados
+MolinosDeDuero,MolinosDeDuero,Molinos de Duero
+VillafrancaMontesDeOca,VillafrancaMontesDeOca,Villafranca Montes de Oca
+Olvega,Olvega,Ólvega
+Cantaracillo,Cantaracillo,Cantaracillo
+Hontalbilla,Hontalbilla,Hontalbilla
+SantervasDeCampos,SantervasDeCampos,Santervás de Campos
+LangaDeDuero,LangaDeDuero,Langa de Duero
+SanPedroManrique,SanPedroManrique,San Pedro Manrique
+Nieva,Nieva,Nieva
+Vinuesa,Vinuesa,Vinuesa
+Torquemada,Torquemada,Torquemada
+DurueloDeLaSierra,DurueloDeLaSierra,Duruelo de la Sierra
+Barca,Barca,Barca
+Rello,Rello,Rello
+AlcubillaDelMarques,BurgoDeOsmaCiudadDeOsma,Alcubilla del Marqués
+Villarramiel,Villarramiel,Villarramiel
+AldeadavilaDeLaRibera,AldeadavilaDeLaRibera,Aldeadávila de la Ribera
+PuenteCastro,Leon,Puente Castro
+RejasDeSanEsteban,SanEstebanDeGormaz,Rejas de San Esteban
+PedrosaDeLaVega,PedrosaDeLaVega,Pedrosa de la Vega
+VillarDeLaYegua,VillarDeLaYegua,Villar de la Yegua
+Atapuerca,Atapuerca,Atapuerca
+AldeanuevaDeSantaCruz,AldeanuevaDeSantaCruz,Aldeanueva de Santa Cruz
+Cameno,Briviesca,Cameno
+Hinestrosa,Castrojeriz,Hinestrosa
+HoyalesDeRoa,HoyalesDeRoa,Hoyales de Roa
+Isar,Isar,Isar
+Tagarrosa,MelgarDeFernamental,Tagarrosa
+Paralacuesta,MerindadDeCuestaUrria,Paralacuesta
+Villalazara,MerindadDeMontija,Villalázara
+PoblacionDeValdivielso,MerindadDeValdivielso,Población de Valdivielso
+Vizmalo,RevillaVallejera,Vizmalo
+HoyuelosDeLaSierra,SalasDeLosInfantes,Hoyuelos de la Sierra
+Cozuela,ValleDeMena,Cozuela
+Concejero,ValleDeMena,Concejero
+Gijano,ValleDeMena,Gijano
+Ovilla,ValleDeMena,Ovilla
+Sopenano,ValleDeMena,Sopeñano
+Vallejuelo,ValleDeMena,Vallejuelo
+VillanuevaDeMena,ValleDeMena,Villanueva de Mena
+Gabanes,ValleDeTobalina,Gabanes
+QuintanaMartinGalindez,ValleDeTobalina,Quintana Martín Galindez
+Villanono,Villadiego,Villanoño
+Bocos,VillarcayoDeMerindadDeCastillaLaVieja,Bocos
+Rioseras,ValleDeLasNavas,Rioseras
+GredillaDeSedano,ValleDeSedano,Gredilla de Sedano
+LaPolaDeGordon_LaVid,LaPolaDeGordon,La Vid
+OteroDeCurueno,Valdepielago,Otero de Curueño
+ElCuboDeDonSancho,ElCuboDeDonSancho,El Cubo de Don Sancho
+OteroDeHerreros,OteroDeHerreros,Otero de Herreros
+Medianas,ValleDeMena,Medianas
+VillanuevaLaLastra,VillarcayoDeMerindadDeCastillaLaVieja,Villanueva la Lastra
+Chamartin,Chamartin,Chamartín
+LaCuenca,Golmayo,La Cuenca
+VillalarDeLosComuneros,VillalarDeLosComuneros,Villalar de los Comuneros
+PurasDeVillafranca,Belorado,Puras de Villafranca
+SantaCruzDeLosCuerragos,ManzanalDeArriba,Santa Cruz de los Cuerragos
+Penacaballera,Penacaballera,Peñacaballera
+Cinera,LaPolaDeGordon,Ciñera
+QuintanillaDeLaBerzosa,AguilarDeCampoo,Quintanilla de la Berzosa
+RenedoDeLaInera,AguilarDeCampoo,Renedo de la Inera
+QuintanillaDeCorvio,AguilarDeCampoo,Quintanilla de Corvio
+FresnoDeRioTiron,FresnoDeRioTiron,Fresno de Río Tirón
+Valdelateja,ValleDeSedano,Valdelateja
+NarrosDelCastillo,NarrosDelCastillo,Narros del Castillo
+FloresDeAvila,FloresDeAvila,Flores de Ávila
+Orellan,Borrenes,Orellán
+HornillosDeCerrato,HornillosDeCerrato,Hornillos de Cerrato
+Blascomillan,Blascomillan,Blascomillán
+TriguerosDelValle,TriguerosDelValle,Trigueros del Valle
+LaSeca,LaSeca,La Seca
+Fabero,Fabero,Fabero
+SosasDeLaciana,Villablino,Sosas de Laciana
+Rioscuro,Villablino,Rioscuro
+Cantiveros,Cantiveros,Cantiveros
+Canales,Canales,Canales
+FuentesDeAno,FuentesDeAno,Fuentes de Año
+VillaverdeDeSandoval,MansillaMayor,Villaverde de Sandoval
+RibasDeCampos,RibasDeCampos,Ribas de Campos
+ParamoDelSil,ParamoDelSil,Páramo del Sil
+Villamayor,Villamayor,Villamayor
+ElHoyoDePinares,ElHoyoDePinares,El Hoyo de Pinares
+Navasfrias,Navasfrias,Navasfrías
+Mellanes,Rabanales,Mellanes
+Almanza,Almanza,Almanza
+Cea,Cea,Cea
+OteroDeSanabria,PalaciosDeSanabria,Otero de Sanabria
+Magana,Magana,Magaña
+Calatanazor,Calatanazor,Calatañazor
+SaludesDeCastroponce,PozueloDelParamo,Saludes de Castroponce
+Lordemanos,CimanesDeLaVega,Lordemanos
+AzaresDelParamo,ValdefuentesDelParamo,Azares del Páramo
+GrajalDeRibera,LaAntigua,Grajal de Ribera
+RiegoDeLaVega,RiegoDeLaVega,Riego de la Vega
+SanCristobalDeEntrevinas,SanCristobalDeEntrevinas,San Cristóbal de Entreviñas
+ValcabadoDelParamo,RoperuelosDelParamo,Valcabado del Páramo
+SanFelixDeLaVega,RiegoDeLaVega,San Felix de la Vega
+LaBaneza,LaBaneza,La Bañeza
+Vallecillo,Vallecillo,Vallecillo
+GordalizaDelPino,GordalizaDelPino,Gordaliza del Pino
+Joara,Sahagun,Joara
+CeladaDeCea,Sahagun,Celada de Cea
+ValdescapaDeCea,VillazanzoDeValderaduey,Valdescapa de Cea
+Valdavida,Villaselan,Valdavida
+Villaselan,Villaselan,Villaselán
+Cistierna,Cistierna,Cistierna
+Yugueros,LaErcina,Yugueros

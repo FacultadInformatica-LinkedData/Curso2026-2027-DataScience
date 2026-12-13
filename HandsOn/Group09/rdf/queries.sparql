@@ -1,0 +1,61 @@
+PREFIX mb:  <http://bancos.madrid.linkeddata.es/ontology#>
+
+#Aparecen los bancos con datos relevantes
+
+SELECT ?bench ?benchId ?modelCode ?status ?postalCode ?installationDate
+WHERE {
+	?bench a mb:Bench ;
+	mb:benchId ?benchId ;
+	mb:status ?status .
+	OPTIONAL { ?bench mb:modelCode ?modelCode }
+	OPTIONAL { ?bench mb:postalCode ?postalCode }
+	OPTIONAL { ?bench mb:installationDate ?installationDate }
+}
+LIMIT 20
+
+
+#Cuenta el número de modelos distintos de banco que hay
+
+SELECT ?contractCode ?modelCode (COUNT(?bench) AS ?count)
+WHERE {
+	?bench a mb:Bench .
+	OPTIONAL { ?bench mb:contractCode ?contractCode }
+	OPTIONAL { ?bench mb:modelCode ?modelCode }
+}
+GROUP BY ?contractCode ?modelCode
+ORDER BY DESC(?count)
+
+
+#Cuenta cuantos bancos hay en cada calle
+
+SELECT ?neighborhood ?street (COUNT(?bench) AS ?benchCount)
+WHERE {
+	?bench a mb:Bench .
+	OPTIONAL { ?bench mb:locatedInNeighborhood ?neighborhood }
+	OPTIONAL { ?bench mb:locatedInStreet ?street }
+}
+GROUP BY ?neighborhood ?street
+ORDER BY DESC(?benchCount)
+LIMIT 25
+
+
+#Aparecen los bancos que pertenecen al barrio 152 (pueblo nuevo)
+
+SELECT ?bench ?benchId ?neighborhood
+WHERE {
+	?bench a mb:Bench ;
+	mb:benchId ?benchId ;
+	mb:locatedInNeighborhood <http://data.bancos.madrid.linkeddata.es/neighborhood/152> .
+	OPTIONAL { ?bench mb:locatedInNeighborhood ?neighborhood }
+}
+
+#Aparecen los barrios que pertenecen al distrito 15 (Ciudad Lineal)
+
+SELECT DISTINCT ?neighborhood ?neighborhoodName ?district
+WHERE {
+	?neighborhood a mb:Neighborhood ;
+	mb:belongsToDistrict <http://data.bancos.madrid.linkeddata.es/district/15> .
+  	OPTIONAL { ?neighborhood mb:neighborhoodName ?neighborhoodName }
+	OPTIONAL { ?neighborhood mb:belongsToDistrict ?district }
+}
+ORDER BY ?neighborhood

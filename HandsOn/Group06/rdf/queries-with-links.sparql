@@ -1,0 +1,104 @@
+PREFIX ns1: <http://madrid-recarga.linkeddata.es/group06/ontology#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Consulta 1 (Buscador por operador en la aplicación):
+# Recupera los puntos de recarga junto con el nombre de su operador y el enlace
+
+SELECT ?puntoRecarga ?nombrePunto ?nombreOperador ?wikidataOperador
+WHERE {
+  ?puntoRecarga a ns1:PuntoRecarga ;
+                rdfs:label ?nombrePunto ;
+                ns1:gestionadoPor ?operador .
+  ?operador a ns1:Operador ;
+            ns1:nombreOperador ?nombreOperador ;
+            owl:sameAs ?wikidataOperador .
+}
+ORDER BY ?nombreOperador ?nombrePunto
+
+
+# Consulta 2 (Vista de detalle de estación y filtrado por barrio):
+# Obtiene la ubicación, tipo de emplazamiento, características técnicas de los conectores
+# y el enlace Wikidata del barrio para contextualizar la zona en la app
+
+SELECT ?nombrePunto ?caracteristicas ?emplazamiento ?nombreBarrio ?wikidataBarrio
+WHERE {
+  ?puntoRecarga a ns1:PuntoRecarga ;
+                rdfs:label ?nombrePunto ;
+                ns1:caracteristicas ?caracteristicas ;
+                ns1:tieneUbicacion ?ubicacion .
+  ?ubicacion a ns1:Ubicacion ;
+             ns1:emplazamiento ?emplazamiento ;
+             ns1:ubicadoEnBarrio ?barrio .
+  ?barrio a ns1:Barrio ;
+          ns1:nombreBarrio ?nombreBarrio ;
+          owl:sameAs ?wikidataBarrio .
+}
+ORDER BY ?nombreBarrio
+
+
+# Consulta 3 (Mapa interactivo de estaciones de alta capacidad):
+# Recupera puntos de recarga con más de 2 equipos, sus coordenadas espaciales
+# (puntoX, puntoY) para pintarlos en el mapa de la aplicación y los enlaces
+
+SELECT ?nombrePunto ?numEquipo ?puntoX ?puntoY ?nombreBarrio ?wikidataBarrio ?nombreDistrito ?wikidataDistrito
+WHERE {
+  ?puntoRecarga a ns1:PuntoRecarga ;
+                rdfs:label ?nombrePunto ;
+                ns1:numeroEquipo ?numEquipo ;
+                ns1:tieneUbicacion ?ubicacion .
+  FILTER(?numEquipo > 2)
+  
+  ?ubicacion a ns1:Ubicacion ;
+             ns1:puntoX ?puntoX ;
+             ns1:puntoY ?puntoY ;
+             ns1:ubicadoEnBarrio ?barrio .
+             
+  ?barrio a ns1:Barrio ;
+          ns1:nombreBarrio ?nombreBarrio ;
+          owl:sameAs ?wikidataBarrio ;
+          ns1:ubicadoEnDistrito ?distrito .
+          
+  ?distrito a ns1:Distrito ;
+            ns1:nombreDistrito ?nombreDistrito ;
+            owl:sameAs ?wikidataDistrito .
+}
+ORDER BY DESC(?numEquipo)
+
+
+# Consulta 4 (Panel estadístico por distrito):
+# Calcula el total de estaciones y equipos disponibles por distrito para los
+# gráficos de resumen de la app, incluyendo el enlace owl:sameAs del distrito.
+
+SELECT ?nombreDistrito ?wikidataDistrito (COUNT(?puntoRecarga) AS ?totalPuntos) (SUM(?numEquipo) AS ?totalEquipos)
+WHERE {
+  ?puntoRecarga a ns1:PuntoRecarga ;
+                ns1:numeroEquipo ?numEquipo ;
+                ns1:tieneUbicacion ?ubicacion .
+  ?ubicacion a ns1:Ubicacion ;
+             ns1:ubicadoEnBarrio ?barrio .
+  ?barrio a ns1:Barrio ;
+          ns1:ubicadoEnDistrito ?distrito .
+  ?distrito a ns1:Distrito ;
+            ns1:nombreDistrito ?nombreDistrito ;
+            owl:sameAs ?wikidataDistrito .
+}
+GROUP BY ?nombreDistrito ?wikidataDistrito
+ORDER BY DESC(?totalEquipos)
+
+
+# Consulta 5 (Ranking de operadores enlazados en la aplicación):
+# Agrupa los puntos de recarga y el total de cargadores por cada operador que
+# dispone de enlace owl:sameAs a Wikidata para mostrar su cuota de red en la app.
+
+SELECT ?nombreOperador ?wikidataOperador (COUNT(?puntoRecarga) AS ?totalEstaciones) (SUM(?numEquipo) AS ?totalCargadores)
+WHERE {
+  ?puntoRecarga a ns1:PuntoRecarga ;
+                ns1:numeroEquipo ?numEquipo ;
+                ns1:gestionadoPor ?operador .
+  ?operador a ns1:Operador ;
+            ns1:nombreOperador ?nombreOperador ;
+            owl:sameAs ?wikidataOperador .
+}
+GROUP BY ?nombreOperador ?wikidataOperador
+ORDER BY DESC(?totalEstaciones)

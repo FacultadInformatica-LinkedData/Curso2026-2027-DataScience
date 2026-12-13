@@ -1,0 +1,155 @@
+
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix ex: <https://gastronomad.es/group08/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix map: <http://mapping.example.com/> .
+
+<#Mercados>
+
+    rml:logicalSource [
+        rml:source "mercados-updated.csv";
+        rml:referenceFormulation ql:CSV
+    ];
+
+    rr:subjectMap [
+        rr:template "http://group08.linkeddata.es/resource/mercado/{PK}";
+        rr:termType rr:IRI;
+        rr:class ex:Mercado
+    ];
+
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label;
+        rr:objectMap [
+            rml:reference "NOMBRE";
+        ]
+    ];
+
+    # nombre del mercado
+    rr:predicateObjectMap [
+        rr:predicate ex:hasName;
+        rr:objectMap [
+            rml:reference "NOMBRE";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # id del mercado
+    rr:predicateObjectMap [
+        rr:predicate ex:hasMarketId;
+        rr:objectMap [
+            rml:reference "PK";
+            rr:datatype xsd:integer
+        ]
+    ];
+
+    # descripcion del mercado
+    rr:predicateObjectMap [
+        rr:predicate ex:hasDescription;
+        rr:objectMap [
+            rml:reference "DESCRIPCION";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # apertura
+    rr:predicateObjectMap [
+        rr:predicate ex:hasOpeningHours;
+        rr:objectMap [
+            rml:reference "HORARIO";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # transporte
+    rr:predicateObjectMap [
+        rr:predicate ex:hasTransportInfo;
+        rr:objectMap [
+            rml:reference "TRANSPORTE";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # accesibilidad
+    rr:predicateObjectMap [
+        rr:predicate ex:hasAccessibilityCode;
+        rr:objectMap [
+            rml:reference "ACCESIBILIDAD_COD";
+            rr:datatype xsd:integer
+        ]
+    ];
+
+    # URL mercado
+    rr:predicateObjectMap [
+        rr:predicate ex:hasContentURL;
+        rr:objectMap [
+            rml:reference "CONTENT-URL";
+            rr:datatype xsd:anyURI
+        ]
+    ];
+
+    # nombre de la via
+    rr:predicateObjectMap [
+        rr:predicate ex:hasStreetName;
+        rr:objectMap [
+            rml:reference "NOMBRE-VIA";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # codigo postal
+    rr:predicateObjectMap [
+        rr:predicate ex:hasPostalCode;
+        rr:objectMap [
+            rml:reference "CODIGO POSTAL";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # latitud
+    rr:predicateObjectMap [
+        rr:predicate ex:hasLatitude;
+        rr:objectMap [
+            rml:reference "LATITUD";
+            rr:datatype xsd:decimal
+        ]
+    ];
+
+    # longitud
+    rr:predicateObjectMap [
+        rr:predicate ex:hasLongitude;
+        rr:objectMap [
+            rml:reference "LONGITUD";
+            rr:datatype xsd:decimal
+        ]
+    ];
+
+    # telefono
+    rr:predicateObjectMap [
+        rr:predicate ex:hasPhone;
+        rr:objectMap [
+            rml:reference "TELEFONO";
+            rr:datatype xsd:string
+        ]
+    ];
+
+    # relacion del mercado con su barrio mediante JOIN
+    rr:predicateObjectMap [
+        rr:predicate ex:locatedInBarrio;
+        rr:objectMap [
+            rr:parentTriplesMap map:map_Barrios_000;
+
+            rr:joinCondition [
+                rr:child "COD-DISTRITO";
+                rr:parent "CODDIS"
+            ];
+
+            rr:joinCondition [
+                rr:child "COD-BARRIO";
+                rr:parent "NUM_BAR"
+            ]
+        ]
+    ].

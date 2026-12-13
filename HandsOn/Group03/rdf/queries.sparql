@@ -1,0 +1,43 @@
+PREFIX aq: <http://airquality.group03.example.org/ontology/airquality#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# 1. Stations and their type
+SELECT ?station ?name ?type WHERE {
+  ?station a aq:Station ;
+           rdfs:label ?name ;
+           aq:hasStationType ?type .
+}
+
+# 2. Number of individuals of each class
+SELECT ?class (COUNT(?x) AS ?total) WHERE {
+  ?x a ?class .
+} GROUP BY ?class
+
+# 3. Pollutants measured by each station
+SELECT ?name (GROUP_CONCAT(?pollutantName; separator=", ") AS ?pollutants) WHERE {
+  ?station a aq:Station ;
+           rdfs:label ?name ;
+           aq:measuresPollutant ?pollutant .
+  ?pollutant rdfs:label ?pollutantName .
+} GROUP BY ?name ORDER BY ?name
+
+# 4. Hourly CO values of Plaza de España on 30 September 2026
+SELECT ?hour ?value ?flag WHERE {
+  ?m aq:measuredAtStation ?station ;
+     aq:ofPollutant ?pollutant ;
+     aq:hasDate "2026-09-30"^^xsd:date ;
+     aq:hasHour ?hour ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag ?flag .
+  ?station rdfs:label "Plaza de España" .
+  ?pollutant rdfs:label "CO" .
+} ORDER BY ?hour
+
+# 5. Maximum value of each pollutant (only flag V)
+SELECT ?name (MAX(?value) AS ?max) WHERE {
+  ?m aq:ofPollutant ?pollutant ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag "V" .
+  ?pollutant rdfs:label ?name .
+} GROUP BY ?name ORDER BY DESC(?max)

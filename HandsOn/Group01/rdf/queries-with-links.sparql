@@ -1,0 +1,109 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX srv: <http://madridservices.linkeddata.es/ontology/services#>
+PREFIX prop: <http://madridservices.linkeddata.es/ontology/properties#>
+PREFIX schema1: <http://schema.org/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+
+# 1. Cuántas instancias de cada clase tienen enlace owl:sameAs con Wikidata
+SELECT ?tipo (COUNT(DISTINCT ?s) AS ?enlazados)
+WHERE {
+  ?s a ?tipo ;
+     owl:sameAs ?externo .
+  FILTER (STRSTARTS(STR(?externo), "http://www.wikidata.org/entity/Q"))
+}
+GROUP BY ?tipo
+ORDER BY ?tipo
+
+# 2. Distritos con su entidad de Wikidata y número de servicios de cada tipo que hay en ellos
+SELECT ?distrito ?distritoWikidata ?tipo (COUNT(?s) AS ?servicios)
+WHERE {
+  ?d a srv:District ;
+     rdfs:label ?distrito ;
+     owl:sameAs ?distritoWikidata .
+  ?s prop:district ?d ;
+     a ?tipo .
+}
+GROUP BY ?distrito ?distritoWikidata ?tipo
+ORDER BY ?distrito ?tipo
+
+# 3. Bibliotecas enlazadas con Wikidata, con el distrito y su enlace (ficha de biblioteca en la app)
+SELECT ?nombre ?direccion ?bibliotecaWikidata ?distrito ?distritoWikidata
+WHERE {
+  ?b a srv:Library ;
+     prop:name ?nombre ;
+     prop:address ?direccion ;
+     owl:sameAs ?bibliotecaWikidata ;
+     prop:district ?d .
+  ?d rdfs:label ?distrito ;
+     owl:sameAs ?distritoWikidata .
+}
+ORDER BY ?distrito ?nombre
+
+# 4. Polideportivos enlazados con Wikidata, con coordenadas para pintarlos en el mapa
+SELECT ?nombre ?direccion ?lat ?lon ?polideportivoWikidata
+WHERE {
+  ?p a srv:SportsCenter ;
+     prop:name ?nombre ;
+     prop:address ?direccion ;
+     prop:latitude ?lat ;
+     prop:longitude ?lon ;
+     owl:sameAs ?polideportivoWikidata .
+}
+ORDER BY ?nombre
+
+# 5. Todos los servicios del distrito Centro, buscándolo por su URI de Wikidata (wd:Q1763376)
+SELECT ?tipo ?nombre ?direccion ?lat ?lon
+WHERE {
+  ?d owl:sameAs wd:Q1763376 .
+  ?s prop:district ?d ;
+     a ?tipo ;
+     prop:name ?nombre ;
+     prop:address ?direccion ;
+     prop:latitude ?lat ;
+     prop:longitude ?lon .
+}
+ORDER BY ?tipo ?nombre
+
+# 6. Fuentes y aseos del distrito de Arganzuela (wd:Q2000929), para la vista "qué tengo cerca"
+SELECT ?tipo ?nombre ?direccion ?lat ?lon
+WHERE {
+  VALUES ?tipo { srv:DrinkingFountain srv:PublicToilet }
+  ?d owl:sameAs wd:Q2000929 .
+  ?s a ?tipo ;
+     prop:district ?d ;
+     prop:name ?nombre ;
+     prop:address ?direccion ;
+     prop:latitude ?lat ;
+     prop:longitude ?lon .
+}
+ORDER BY ?tipo ?nombre
+
+# 7. Número de servicios de cada tipo en la ciudad equivalente a wd:Q2807 (Madrid)
+SELECT ?ciudad ?tipo (COUNT(?s) AS ?total)
+WHERE {
+  ?c a schema1:City ;
+     rdfs:label ?ciudad ;
+     owl:sameAs wd:Q2807 .
+  ?s prop:locatedIn ?c ;
+     a ?tipo .
+}
+GROUP BY ?ciudad ?tipo
+ORDER BY ?tipo
+
+# 8. Aseos que están en el mismo distrito que una biblioteca enlazada (para "biblioteca + aseo cercano")
+SELECT ?biblioteca ?bibliotecaWikidata ?distrito (COUNT(?aseo) AS ?aseosEnElDistrito)
+WHERE {
+  ?b a srv:Library ;
+     prop:name ?biblioteca ;
+     owl:sameAs ?bibliotecaWikidata ;
+     prop:district ?d .
+  ?d rdfs:label ?distrito ;
+     owl:sameAs ?distritoWikidata .
+  ?aseo a srv:PublicToilet ;
+        prop:district ?d .
+}
+GROUP BY ?biblioteca ?bibliotecaWikidata ?distrito
+ORDER BY DESC(?aseosEnElDistrito) ?biblioteca

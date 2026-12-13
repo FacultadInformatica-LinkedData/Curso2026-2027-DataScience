@@ -1,0 +1,39 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX mb:  <http://bancos.madrid.linkeddata.es/ontology#>
+PREFIX dt:  <http://data.bancos.madrid.linkeddata.es/>
+
+# Aparecen todos los barrios con sus respectivos links de wikidata
+
+SELECT DISTINCT ?neighborhood ?neighborhoodName ?wikidataBarrio
+WHERE {
+	?neighborhood a mb:Neighborhood ;
+	mb:neighborhoodName ?neighborhoodName ;
+	owl:sameAs ?wikidataBarrio ;
+}
+ORDER BY ?neighborhood
+
+# Aparecen todos los distritos con sus respectivos links de wikidata
+
+SELECT DISTINCT ?district ?districtName ?wikidataDistrito
+WHERE {
+	?district a mb:District ;
+	mb:districtName ?districtName ;
+	owl:sameAs ?wikidataDistrito ;
+}
+ORDER BY ?district
+
+# Aparecen los bancos del barrio Q71753 (Pueblo Nuevo) junto a más información relevante
+
+SELECT ?bench ?benchId ?neighborhood ?neighborhoodName ?modelCode ?status ?street ?streetNumber
+WHERE {
+  ?bench a mb:Bench ;
+         mb:benchId ?benchId ;
+         mb:locatedInNeighborhood ?neighborhood .
+  ?neighborhood owl:sameAs <https://wikidata.org/entity/Q71753> .
+  OPTIONAL { ?neighborhood mb:neighborhoodName ?neighborhoodName }
+  OPTIONAL { ?bench mb:modelCode ?modelCode }
+  OPTIONAL { ?bench mb:status ?status }
+  OPTIONAL { ?bench mb:locatedInStreet ?street }
+  OPTIONAL { ?bench mb:streetNumber ?streetNumber }
+}
+ORDER BY ?benchId

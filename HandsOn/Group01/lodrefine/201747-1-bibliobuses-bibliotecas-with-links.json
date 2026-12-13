@@ -1,0 +1,119 @@
+[
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "locatedIn",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q2074737",
+        "name": "municipality of Spain"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column locatedIn to type Q2074737"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "district",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q3032114",
+        "name": "district of Madrid"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column district to type Q3032114"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "name",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q7075",
+        "name": "library"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column name to type Q7075"
+  },
+  {
+    "op": "core/recon-match-best-candidates",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "name",
+    "description": "Match each cell to its best recon candidate in column name"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "name",
+    "expression": "grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_name",
+    "columnInsertIndex": 2,
+    "description": "Create column wikidata_name at index 2 based on column name using expression grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "district",
+    "expression": "grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_district",
+    "columnInsertIndex": 5,
+    "description": "Create column wikidata_district at index 5 based on column district using expression grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "locatedIn",
+    "expression": "grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_city",
+    "columnInsertIndex": 7,
+    "description": "Create column wikidata_city at index 7 based on column locatedIn using expression grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)"
+  }
+]

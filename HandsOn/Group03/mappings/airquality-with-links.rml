@@ -1,0 +1,1137 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#>.
+@prefix rml: <http://semweb.mmlab.be/ns/rml#>.
+@prefix ql: <http://semweb.mmlab.be/ns/ql#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix aq: <http://airquality.group03.example.org/ontology/airquality#>.
+@base <http://airquality.group03.example.org/mapping#>.
+
+# Stations
+
+<#Station> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/212629-0-estaciones-control-aire-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}";
+    rr:class aq:Station
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rml:reference "ESTACION" ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasStationCode;
+    rr:objectMap [ rml:reference "CODIGO"; rr:datatype xsd:string ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasAddress;
+    rr:objectMap [ rml:reference "DIRECCION"; rr:datatype xsd:string ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasAltitude;
+    rr:objectMap [ rml:reference "ALTITUD"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasStartDate;
+    rr:objectMap [ rml:reference "FECHA_ALTA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasLatitude;
+    rr:objectMap [ rml:reference "LATITUD"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasLongitude;
+    rr:objectMap [ rml:reference "LONGITUD"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasStationType;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/StationType/{COD_TIPO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:locatedInMunicipality;
+    rr:objectMap [ rr:constant <http://airquality.group03.example.org/resource/Municipality/28079>; rr:termType rr:IRI ]
+  ].
+
+# Station types
+
+<#StationType> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/station-types.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/StationType/{COD_TIPO}";
+    rr:class aq:StationType
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rml:reference "LABEL" ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasTypeCode;
+    rr:objectMap [ rml:reference "COD_TIPO"; rr:datatype xsd:string ]
+  ].
+
+# Municipality (all the stations are in Madrid, 28079)
+
+<#Municipality> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/212629-0-estaciones-control-aire-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:constant <http://airquality.group03.example.org/resource/Municipality/28079>;
+    rr:class aq:Municipality
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:object "Madrid"
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasMunicipalityCode;
+    rr:object "28079"
+  ];
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs;
+    rr:objectMap [ rml:reference "MUNICIPIO_WIKIDATA"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs;
+    rr:objectMap [ rml:reference "MUNICIPIO_DBPEDIA"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs;
+    rr:objectMap [ rml:reference "MUNICIPIO_GEONAMES"; rr:termType rr:IRI ]
+  ].
+
+# Pollutants
+
+<#Pollutant> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/pollutants-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Pollutant/{NAME}";
+    rr:class aq:Pollutant
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rml:reference "LABEL" ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasMagnitudeCode;
+    rr:objectMap [ rml:reference "CODE"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs;
+    rr:objectMap [ rml:reference "WIKIDATA"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs;
+    rr:objectMap [ rml:reference "DBPEDIA"; rr:termType rr:IRI ]
+  ].
+
+# Pollutants measured by each station
+
+<#StationPollutant> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/estaciones-contaminantes.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuresPollutant;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Pollutant/{CONTAMINANTE}"; rr:termType rr:IRI ]
+  ].
+
+# Measurements, one triples map for each hour of the row (H01 to H24)
+
+<#Measurement_H01> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H01";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H01"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "1"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H01"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V01"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H02> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H02";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H02"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "2"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H02"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V02"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H03> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H03";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H03"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "3"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H03"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V03"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H04> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H04";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H04"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "4"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H04"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V04"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H05> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H05";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H05"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "5"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H05"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V05"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H06> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H06";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H06"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "6"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H06"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V06"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H07> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H07";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H07"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "7"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H07"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V07"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H08> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H08";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H08"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "8"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H08"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V08"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H09> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H09";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H09"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "9"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H09"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V09"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H10> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H10";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H10"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "10"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H10"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V10"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H11> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H11";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H11"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "11"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H11"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V11"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H12> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H12";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H12"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "12"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H12"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V12"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H13> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H13";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H13"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "13"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H13"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V13"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H14> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H14";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H14"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "14"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H14"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V14"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H15> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H15";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H15"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "15"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H15"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V15"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H16> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H16";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H16"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "16"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H16"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V16"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H17> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H17";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H17"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "17"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H17"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V17"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H18> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H18";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H18"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "18"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H18"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V18"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H19> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H19";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H19"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "19"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H19"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V19"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H20> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H20";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H20"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "20"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H20"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V20"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H21> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H21";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H21"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "21"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H21"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V21"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H22> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H22";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H22"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "22"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H22"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V22"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H23> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H23";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H23"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "23"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H23"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V23"; rr:datatype xsd:string ]
+  ].
+
+<#Measurement_H24> a rr:TriplesMap;
+  rml:logicalSource [
+    rml:source "csv/201200-1-calidad-aire-horario-updated-sample-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ];
+  rr:subjectMap [
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H24";
+    rr:class aq:Measurement
+  ];
+  rr:predicateObjectMap [
+    rr:predicate rdfs:label;
+    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H24"; rr:termType rr:Literal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:measuredAtStation;
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:ofPollutant;
+    rr:objectMap [
+      rr:parentTriplesMap <#Pollutant>;
+      rr:joinCondition [ rr:child "MAGNITUD"; rr:parent "CODE" ]
+    ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasDate;
+    rr:objectMap [ rml:reference "FECHA"; rr:datatype xsd:date ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasHour;
+    rr:objectMap [ rr:constant "24"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValue;
+    rr:objectMap [ rml:reference "H24"; rr:datatype xsd:decimal ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasValidityFlag;
+    rr:objectMap [ rml:reference "V24"; rr:datatype xsd:string ]
+  ].

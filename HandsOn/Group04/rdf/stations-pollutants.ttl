@@ -1,0 +1,188 @@
+@prefix ab: <http://smartcity.linkeddata.es/valencia-air-quality/ontology/AireBarrio#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/avda-francia> a ab:MonitoringStation ;
+    rdfs:label "Avda. Francia"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/12> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Avda. Francia"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/bulevard-sud> a ab:MonitoringStation ;
+    rdfs:label "Bulevard Sud"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/9> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NH3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Bulevard Sud"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/conselleria-meteo> a ab:MonitoringStation ;
+    rdfs:label "Conselleria Meteo"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/7> ;
+    ab:stationName "Conselleria Meteo"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/moli-del-sol> a ab:MonitoringStation ;
+    rdfs:label "Moli del Sol"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/4> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM1>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Moli del Sol"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/nazaret-meteo> a ab:MonitoringStation ;
+    rdfs:label "Nazaret Meteo"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/11> ;
+    ab:stationName "Nazaret Meteo"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/pista-silla> a ab:MonitoringStation ;
+    rdfs:label "Pista Silla"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/2> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C6H6>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C7H8>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C8H10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Pista Silla"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/politecnico> a ab:MonitoringStation ;
+    rdfs:label "Politecnico"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/13> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Politecnico"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/puerto-llit-antic-turia> a ab:MonitoringStation ;
+    rdfs:label "Puerto llit antic Turia"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/11> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Puerto llit antic Turia"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/puerto-moll-trans-ponent> a ab:MonitoringStation ;
+    rdfs:label "Puerto Moll Trans. Ponent"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/11> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Puerto Moll Trans. Ponent"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/valencia-centro> a ab:MonitoringStation ;
+    rdfs:label "Valencia Centro"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/1> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5> ;
+    ab:stationName "Valencia Centro"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/valencia-olivereta> a ab:MonitoringStation ;
+    rdfs:label "Valencia Olivereta"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/7> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5> ;
+    ab:stationName "Valencia Olivereta"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/viveros> a ab:MonitoringStation ;
+    rdfs:label "Viveros"^^xsd:string ;
+    ab:belongsToDistrict <http://smartcity.linkeddata.es/valencia-air-quality/resource/District/5> ;
+    ab:measuresPollutant <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3>,
+        <http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> ;
+    ab:stationName "Viveros"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C6H6> a ab:Pollutant ;
+    rdfs:label "C6H6"^^xsd:string ;
+    ab:pollutantCode "C6H6"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C7H8> a ab:Pollutant ;
+    rdfs:label "C7H8"^^xsd:string ;
+    ab:pollutantCode "C7H8"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/C8H10> a ab:Pollutant ;
+    rdfs:label "C8H10"^^xsd:string ;
+    ab:pollutantCode "C8H10"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NH3> a ab:Pollutant ;
+    rdfs:label "NH3"^^xsd:string ;
+    ab:pollutantCode "NH3"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM1> a ab:Pollutant ;
+    rdfs:label "PM1"^^xsd:string ;
+    ab:pollutantCode "PM1"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/CO> a ab:Pollutant ;
+    rdfs:label "CO"^^xsd:string ;
+    ab:pollutantCode "CO"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/O3> a ab:Pollutant ;
+    rdfs:label "O3"^^xsd:string ;
+    ab:pollutantCode "O3"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM10> a ab:Pollutant ;
+    rdfs:label "PM10"^^xsd:string ;
+    ab:pollutantCode "PM10"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/PM2.5> a ab:Pollutant ;
+    rdfs:label "PM2.5"^^xsd:string ;
+    ab:pollutantCode "PM2.5"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/SO2> a ab:Pollutant ;
+    rdfs:label "SO2"^^xsd:string ;
+    ab:pollutantCode "SO2"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO> a ab:Pollutant ;
+    rdfs:label "NO"^^xsd:string ;
+    ab:pollutantCode "NO"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NO2> a ab:Pollutant ;
+    rdfs:label "NO2"^^xsd:string ;
+    ab:pollutantCode "NO2"^^xsd:string .
+
+<http://smartcity.linkeddata.es/valencia-air-quality/resource/Pollutant/NOx> a ab:Pollutant ;
+    rdfs:label "NOx"^^xsd:string ;
+    ab:pollutantCode "NOx"^^xsd:string .
+

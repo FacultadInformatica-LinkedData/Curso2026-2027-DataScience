@@ -1,0 +1,83 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX mon: <http://www.monumentoscyl.es/ontology/monuments#>
+
+# Q1 (Verificación de enlaces): número de recursos enlazados con Wikidata por clase
+SELECT ?class (COUNT(DISTINCT ?resource) AS ?enlazados)
+WHERE {
+  VALUES ?class { mon:Province mon:Municipality mon:Locality }
+  ?resource a ?class ;
+            owl:sameAs ?external .
+  FILTER(STRSTARTS(STR(?external), "http://www.wikidata.org/entity/"))
+}
+GROUP BY ?class
+ORDER BY DESC(?enlazados)
+
+# Q2 (Listado principal): monumentos con su municipio y el enlace del municipio en Wikidata
+SELECT ?monument ?name ?municipalityName ?wikidataMunicipality
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:locatedInMunicipality ?municipality .
+  ?municipality rdfs:label ?municipalityName ;
+                owl:sameAs ?wikidataMunicipality .
+}
+ORDER BY ?name
+LIMIT 25
+
+# Q3 (Búsqueda y filtros): monumentos de la provincia de León de la Edad Media, con el enlace de su provincia
+SELECT ?monument ?name ?municipalityName ?wikidataProvince
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:locatedInProvince ?province ;
+            mon:locatedInMunicipality ?municipality ;
+            mon:hasHistoricalPeriod <http://www.monumentoscyl.es/resource/historical-period/EdadMedia> .
+  ?province rdfs:label "León"@es ;
+            owl:sameAs ?wikidataProvince .
+  ?municipality rdfs:label ?municipalityName .
+}
+ORDER BY ?name
+LIMIT 50
+
+# Q4 (Ficha informativa): detalle de la Catedral de Salamanca con su localidad, municipio y provincia enlazados a Wikidata
+SELECT ?name ?address ?localityName ?wikidataLocality ?municipalityName ?wikidataMunicipality ?provinceName ?wikidataProvince
+WHERE {
+  <http://www.monumentoscyl.es/resource/monument/23784> a mon:Monument ;
+      mon:name ?name ;
+      mon:locatedInMunicipality ?municipality ;
+      mon:locatedInProvince ?province .
+  OPTIONAL { <http://www.monumentoscyl.es/resource/monument/23784> mon:streetAddress ?address . }
+  OPTIONAL {
+    <http://www.monumentoscyl.es/resource/monument/23784> mon:locatedInLocality ?locality .
+    ?locality rdfs:label ?localityName .
+    OPTIONAL { ?locality owl:sameAs ?wikidataLocality . }
+  }
+  ?municipality rdfs:label ?municipalityName ;
+                owl:sameAs ?wikidataMunicipality .
+  ?province rdfs:label ?provinceName ;
+            owl:sameAs ?wikidataProvince .
+}
+
+# Q5 (Mapa): monumentos con coordenadas y la entidad de Wikidata de su municipio
+SELECT ?monument ?name ?lat ?lon ?wikidataMunicipality
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:latitude ?lat ;
+            mon:longitude ?lon ;
+            mon:locatedInMunicipality ?municipality .
+  ?municipality owl:sameAs ?wikidataMunicipality .
+}
+LIMIT 50
+
+# Q6 (Autoevaluación): municipios que no han podido enlazarse con Wikidata
+SELECT ?municipality ?label
+WHERE {
+  ?municipality a mon:Municipality ;
+                rdfs:label ?label .
+  FILTER NOT EXISTS { ?municipality owl:sameAs ?external }
+}
+ORDER BY ?label

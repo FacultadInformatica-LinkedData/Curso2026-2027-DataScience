@@ -1,0 +1,591 @@
+municipio_slug,provincia_slug,label,wikidata
+Avila,Avila,Ávila,http://www.wikidata.org/entity/Q15688
+Burgos,Burgos,Burgos,http://www.wikidata.org/entity/Q9580
+Astorga,Leon,Astorga,http://www.wikidata.org/entity/Q465078
+Leon,Leon,León,http://www.wikidata.org/entity/Q15699
+Palencia,Palencia,Palencia,http://www.wikidata.org/entity/Q8378
+CiudadRodrigo,Salamanca,Ciudad Rodrigo,http://www.wikidata.org/entity/Q820476
+Salamanca,Salamanca,Salamanca,http://www.wikidata.org/entity/Q15695
+Segovia,Segovia,Segovia,http://www.wikidata.org/entity/Q15684
+Soria,Soria,Soria,http://www.wikidata.org/entity/Q12155
+BurgoDeOsmaCiudadDeOsma,Soria,Burgo de Osma-Ciudad de Osma,
+Valladolid,Valladolid,Valladolid,http://www.wikidata.org/entity/Q8356
+Zamora,Zamora,Zamora,http://www.wikidata.org/entity/Q15696
+Candeleda,Avila,Candeleda,http://www.wikidata.org/entity/Q1442696
+Munogalindo,Avila,Muñogalindo,http://www.wikidata.org/entity/Q944466
+OjosAlbos,Avila,Ojos-Albos,http://www.wikidata.org/entity/Q1614718
+Sanchorreja,Avila,Sanchorreja,http://www.wikidata.org/entity/Q1630617
+CiruelosDeCervera,Burgos,Ciruelos de Cervera,http://www.wikidata.org/entity/Q1643918
+CondadoDeTrevino,Burgos,Condado de Treviño,http://www.wikidata.org/entity/Q946251
+Humada,Burgos,Humada,http://www.wikidata.org/entity/Q1656658
+MambrillasDeLara,Burgos,Mambrillas de Lara,http://www.wikidata.org/entity/Q1644733
+QuintanarDeLaSierra,Burgos,Quintanar de la Sierra,http://www.wikidata.org/entity/Q920872
+Tardajos,Burgos,Tardajos,http://www.wikidata.org/entity/Q940805
+ValleDeSedano,Burgos,Valle de Sedano,http://www.wikidata.org/entity/Q746624
+ValleDeLosa,Burgos,Valle de Losa,http://www.wikidata.org/entity/Q1642733
+Castrocontrigo,Leon,Castrocontrigo,http://www.wikidata.org/entity/Q1442747
+CebronesDelRio,Leon,Cebrones del Río,http://www.wikidata.org/entity/Q137129
+Toreno,Leon,Toreno,http://www.wikidata.org/entity/Q44913
+Barjas,Leon,Barjas,http://www.wikidata.org/entity/Q1605971
+VegaDeEspinareda,Leon,Vega de Espinareda,http://www.wikidata.org/entity/Q1605960
+Villaquilambre,Leon,Villaquilambre,http://www.wikidata.org/entity/Q932612
+Villaturiel,Leon,Villaturiel,http://www.wikidata.org/entity/Q1607183
+LaAlberca,Salamanca,La Alberca,http://www.wikidata.org/entity/Q1012961
+DoninosDeSalamanca,Salamanca,Doñinos de Salamanca,http://www.wikidata.org/entity/Q1640688
+NavarredondaDeLaRinconada,Salamanca,Navarredonda de la Rinconada,http://www.wikidata.org/entity/Q1648383
+Valero,Salamanca,Valero,http://www.wikidata.org/entity/Q1983339
+Vilvestre,Salamanca,Vilvestre,http://www.wikidata.org/entity/Q908671
+Fuentearmegil,Soria,Fuentearmegil,http://www.wikidata.org/entity/Q832389
+Golmayo,Soria,Golmayo,http://www.wikidata.org/entity/Q837678
+MontejoDeTiermes,Soria,Montejo de Tiermes,http://www.wikidata.org/entity/Q837348
+RiosecoDeSoria,Soria,Rioseco de Soria,http://www.wikidata.org/entity/Q837702
+SantaMariaDeHuerta,Soria,Santa María de Huerta,http://www.wikidata.org/entity/Q836523
+Ucero,Soria,Ucero,http://www.wikidata.org/entity/Q835085
+Molacillos,Zamora,Molacillos,http://www.wikidata.org/entity/Q1765299
+Mombuey,Zamora,Mombuey,http://www.wikidata.org/entity/Q1765192
+MoreruelaDeTabara,Zamora,Moreruela de Tábara,http://www.wikidata.org/entity/Q613317
+Trabazos,Zamora,Trabazos,http://www.wikidata.org/entity/Q936798
+RabanoDeAliste,Zamora,Rábano de Aliste,http://www.wikidata.org/entity/Q1922156
+Cardenosa,Avila,Cardeñosa,http://www.wikidata.org/entity/Q285411
+CuevasDelValle,Avila,Cuevas del Valle,http://www.wikidata.org/entity/Q1607095
+Niharra,Avila,Niharra,http://www.wikidata.org/entity/Q1632453
+Solosancho,Avila,Solosancho,http://www.wikidata.org/entity/Q1610933
+SargentesDeLaLora,Burgos,Sargentes de la Lora,http://www.wikidata.org/entity/Q302600
+Valdeande,Burgos,Valdeande,http://www.wikidata.org/entity/Q1621503
+HuertaDeRey,Burgos,Huerta de Rey,http://www.wikidata.org/entity/Q1645211
+Roa,Burgos,Roa,http://www.wikidata.org/entity/Q430454
+BanosDeValdearados,Burgos,Baños de Valdearados,http://www.wikidata.org/entity/Q929461
+Sotresgudo,Burgos,Sotresgudo,http://www.wikidata.org/entity/Q1641152
+Cacabelos,Leon,Cacabelos,http://www.wikidata.org/entity/Q695202
+Villasabariego,Leon,Villasabariego,http://www.wikidata.org/entity/Q1617639
+Peranzanes,Leon,Peranzanes,http://www.wikidata.org/entity/Q1615372
+HerreraDePisuerga,Palencia,Herrera de Pisuerga,http://www.wikidata.org/entity/Q567563
+CervatosDeLaCueza,Palencia,Cervatos de la Cueza,http://www.wikidata.org/entity/Q1915073
+PomarDeValdivia,Palencia,Pomar de Valdivia,http://www.wikidata.org/entity/Q1907342
+OsornoLaMayor,Palencia,Osorno la Mayor,http://www.wikidata.org/entity/Q1657059
+AguilarDeCampoo,Palencia,Aguilar de Campoo,http://www.wikidata.org/entity/Q398349
+ElCabaco,Salamanca,El Cabaco,http://www.wikidata.org/entity/Q1640774
+Saldeana,Salamanca,Saldeana,http://www.wikidata.org/entity/Q1904304
+Galisancho,Salamanca,Galisancho,http://www.wikidata.org/entity/Q1650167
+CalzadaDeDonDiego,Salamanca,Calzada de Don Diego,http://www.wikidata.org/entity/Q1648516
+GejueloDelBarro,Salamanca,Gejuelo del Barro,http://www.wikidata.org/entity/Q1648239
+AldeaviejaDeTormes,Salamanca,Aldeavieja de Tormes,http://www.wikidata.org/entity/Q1648549
+Fuenteguinaldo,Salamanca,Fuenteguinaldo,http://www.wikidata.org/entity/Q1640604
+Zamarra,Salamanca,Zamarra,http://www.wikidata.org/entity/Q1766933
+YeclaDeYeltes,Salamanca,Yecla de Yeltes,http://www.wikidata.org/entity/Q1648275
+Sepulveda,Segovia,Sepúlveda,http://www.wikidata.org/entity/Q1246441
+Bernardos,Segovia,Bernardos,http://www.wikidata.org/entity/Q1904470
+Coca,Segovia,Coca,http://www.wikidata.org/entity/Q649612
+Aguilafuente,Segovia,Aguilafuente,http://www.wikidata.org/entity/Q1627434
+DomingoGarcia,Segovia,Domingo García,http://www.wikidata.org/entity/Q1919296
+Almarza,Soria,Almarza,http://www.wikidata.org/entity/Q828668
+MinoDeMedinaceli,Soria,Miño de Medinaceli,http://www.wikidata.org/entity/Q830548
+QuintanaRedonda,Soria,Quintana Redonda,http://www.wikidata.org/entity/Q834281
+Suellacabras,Soria,Suellacabras,http://www.wikidata.org/entity/Q486017
+Penafiel,Valladolid,Peñafiel,http://www.wikidata.org/entity/Q667682
+VillalbaDeLosAlcores,Valladolid,Villalba de los Alcores,http://www.wikidata.org/entity/Q1907118
+BecillaDeValderaduey,Valladolid,Becilla de Valderaduey,http://www.wikidata.org/entity/Q1920674
+AlmenaraDeAdaja,Valladolid,Almenara de Adaja,http://www.wikidata.org/entity/Q376067
+Granucillo,Zamora,Granucillo,http://www.wikidata.org/entity/Q1646399
+SantibanezDeVidriales,Zamora,Santibáñez de Vidriales,http://www.wikidata.org/entity/Q1653139
+SanCebrianDeCastro,Zamora,San Cebrián de Castro,http://www.wikidata.org/entity/Q1766853
+Villalazan,Zamora,Villalazán,http://www.wikidata.org/entity/Q673625
+ManganesesDeLaPolvorosa,Zamora,Manganeses de la Polvorosa,http://www.wikidata.org/entity/Q1652096
+Arrabalde,Zamora,Arrabalde,http://www.wikidata.org/entity/Q1650448
+Toro,Zamora,Toro,http://www.wikidata.org/entity/Q836948
+VillardieguaDeLaRibera,Zamora,Villardiegua de la Ribera,http://www.wikidata.org/entity/Q266627
+MerindadDeSotoscueva,Burgos,Merindad de Sotoscueva,http://www.wikidata.org/entity/Q1643782
+Pradena,Segovia,Prádena,http://www.wikidata.org/entity/Q1918796
+Olvega,Soria,Ólvega,http://www.wikidata.org/entity/Q623685
+VillarDelRio,Soria,Villar del Río,http://www.wikidata.org/entity/Q834010
+Lumbrales,Salamanca,Lumbrales,http://www.wikidata.org/entity/Q1639439
+RegumielDeLaSierra,Burgos,Regumiel de la Sierra,http://www.wikidata.org/entity/Q1642738
+CerveraDePisuerga,Palencia,Cervera de Pisuerga,http://www.wikidata.org/entity/Q1771120
+Fuentiduena,Segovia,Fuentidueña,http://www.wikidata.org/entity/Q1919353
+CamarzanaDeTera,Zamora,Camarzana de Tera,http://www.wikidata.org/entity/Q597421
+FigueruelaDeArriba,Zamora,Figueruela de Arriba,http://www.wikidata.org/entity/Q968655
+Lubian,Zamora,Lubián,http://www.wikidata.org/entity/Q1646337
+Madridanos,Zamora,Madridanos,http://www.wikidata.org/entity/Q1652345
+ManzanalDeArriba,Zamora,Manzanal de Arriba,http://www.wikidata.org/entity/Q1777979
+Hortiguela,Burgos,Hortigüela,http://www.wikidata.org/entity/Q1643581
+Sangarcia,Segovia,Sangarcía,http://www.wikidata.org/entity/Q1938456
+Valdeprados,Segovia,Valdeprados,http://www.wikidata.org/entity/Q1917009
+Agreda,Soria,Ágreda,http://www.wikidata.org/entity/Q39856
+Aldealpozo,Soria,Aldealpozo,http://www.wikidata.org/entity/Q829635
+Almazan,Soria,Almazán,http://www.wikidata.org/entity/Q5202
+ArcosDeJalon,Soria,Arcos de Jalón,http://www.wikidata.org/entity/Q830147
+HinojosaDelCampo,Soria,Hinojosa del Campo,http://www.wikidata.org/entity/Q985573
+Medinaceli,Soria,Medinaceli,http://www.wikidata.org/entity/Q484628
+LaRibaDeEscalote,Soria,La Riba de Escalote,http://www.wikidata.org/entity/Q837301
+SanEstebanDeGormaz,Soria,San Esteban de Gormaz,http://www.wikidata.org/entity/Q487352
+Trevago,Soria,Trévago,http://www.wikidata.org/entity/Q577629
+FuenteElSol,Valladolid,Fuente el Sol,http://www.wikidata.org/entity/Q1907228
+MedinaDeRioseco,Valladolid,Medina de Rioseco,http://www.wikidata.org/entity/Q1648251
+CarrionDeLosCondes,Palencia,Carrión de los Condes,http://www.wikidata.org/entity/Q986557
+Castromonte,Valladolid,Castromonte,http://www.wikidata.org/entity/Q1907214
+Ampudia,Palencia,Ampudia,http://www.wikidata.org/entity/Q1657195
+MedinaDelCampo,Valladolid,Medina del Campo,http://www.wikidata.org/entity/Q693913
+Simancas,Valladolid,Simancas,http://www.wikidata.org/entity/Q986572
+Fromista,Palencia,Frómista,http://www.wikidata.org/entity/Q988834
+MadrigalDeLasAltasTorres,Avila,Madrigal de las Altas Torres,http://www.wikidata.org/entity/Q1406727
+ElTiemblo,Avila,El Tiemblo,http://www.wikidata.org/entity/Q842675
+Ona,Burgos,Oña,http://www.wikidata.org/entity/Q1609760
+BarriosDeColina,Burgos,Barrios de Colina,http://www.wikidata.org/entity/Q1448007
+CastrilloDelVal,Burgos,Castrillo del Val,http://www.wikidata.org/entity/Q1643787
+SantoDomingoDeSilos,Burgos,Santo Domingo de Silos,http://www.wikidata.org/entity/Q1766072
+LaVidYBarrios,Burgos,La Vid y Barrios,http://www.wikidata.org/entity/Q1643567
+Carracedelo,Leon,Carracedelo,http://www.wikidata.org/entity/Q1442707
+Carrizo,Leon,Carrizo,
+Ponferrada,Leon,Ponferrada,http://www.wikidata.org/entity/Q12164
+Gradefes,Leon,Gradefes,http://www.wikidata.org/entity/Q769912
+Tordesillas,Valladolid,Tordesillas,http://www.wikidata.org/entity/Q286004
+AlbaDeTormes,Salamanca,Alba de Tormes,http://www.wikidata.org/entity/Q946344
+SantaMariaLaRealDeNieva,Segovia,Santa María la Real de Nieva,http://www.wikidata.org/entity/Q139988
+SardonDeDuero,Valladolid,Sardón de Duero,http://www.wikidata.org/entity/Q1907352
+ValbuenaDeDuero,Valladolid,Valbuena de Duero,http://www.wikidata.org/entity/Q749388
+GranjaDeMoreruela,Zamora,Granja de Moreruela,http://www.wikidata.org/entity/Q1778045
+Galende,Zamora,Galende,http://www.wikidata.org/entity/Q1646379
+Cuellar,Segovia,Cuéllar,http://www.wikidata.org/entity/Q1631311
+Caltojar,Soria,Caltojar,http://www.wikidata.org/entity/Q177501
+Benavente,Zamora,Benavente,http://www.wikidata.org/entity/Q951778
+BerlangaDeDuero,Soria,Berlanga de Duero,http://www.wikidata.org/entity/Q178684
+SanIldefonso,Segovia,San Ildefonso,
+Garray,Soria,Garray,http://www.wikidata.org/entity/Q1049602
+Sasamon,Burgos,Sasamón,http://www.wikidata.org/entity/Q1628353
+ElBarcoDeAvila,Avila,El Barco de Ávila,http://www.wikidata.org/entity/Q1381880
+OlmosDeOjeda,Palencia,Olmos de Ojeda,http://www.wikidata.org/entity/Q1919129
+OlivaresDeDuero,Valladolid,Olivares de Duero,http://www.wikidata.org/entity/Q1908289
+ValleDeMena,Burgos,Valle de Mena,http://www.wikidata.org/entity/Q1614774
+PueblaDeSanabria,Zamora,Puebla de Sanabria,http://www.wikidata.org/entity/Q1646385
+SantaMariaDelCampo,Burgos,Santa María del Campo,http://www.wikidata.org/entity/Q1641301
+ArenasDeSanPedro,Avila,Arenas de San Pedro,http://www.wikidata.org/entity/Q641669
+RebolledoDeLaTorre,Burgos,Rebolledo de la Torre,http://www.wikidata.org/entity/Q1656757
+LaPernia,Palencia,La Pernía,http://www.wikidata.org/entity/Q1918857
+VillafrancaDelBierzo,Leon,Villafranca del Bierzo,http://www.wikidata.org/entity/Q848300
+AldeaDelObispo,Salamanca,Aldea del Obispo,http://www.wikidata.org/entity/Q427514
+Orejana,Segovia,Orejana,http://www.wikidata.org/entity/Q1919759
+Sahagun,Leon,Sahagún,http://www.wikidata.org/entity/Q821860
+Portillo,Valladolid,Portillo,http://www.wikidata.org/entity/Q1919648
+Villamanin,Leon,Villamanín,http://www.wikidata.org/entity/Q977246
+Mombeltran,Avila,Mombeltrán,http://www.wikidata.org/entity/Q1445660
+Aldearrubia,Salamanca,Aldearrubia,http://www.wikidata.org/entity/Q1110050
+Lerma,Burgos,Lerma,http://www.wikidata.org/entity/Q1614795
+LasNavasDelMarques,Avila,Las Navas del Marqués,http://www.wikidata.org/entity/Q1752883
+VillagarciaDeCampos,Valladolid,Villagarcía de Campos,http://www.wikidata.org/entity/Q1929323
+Castrojeriz,Burgos,Castrojeriz,http://www.wikidata.org/entity/Q255845
+Wamba,Valladolid,Wamba,http://www.wikidata.org/entity/Q644732
+BarrueloDeSantullan,Palencia,Barruelo de Santullán,http://www.wikidata.org/entity/Q1776891
+Burgohondo,Avila,Burgohondo,http://www.wikidata.org/entity/Q1601831
+MedinaDePomar,Burgos,Medina de Pomar,http://www.wikidata.org/entity/Q1614754
+MoronDeAlmazan,Soria,Morón de Almazán,http://www.wikidata.org/entity/Q836955
+FuentesDeValdepero,Palencia,Fuentes de Valdepero,http://www.wikidata.org/entity/Q1923930
+SanRomanDeHornija,Valladolid,San Román de Hornija,http://www.wikidata.org/entity/Q1907267
+Turegano,Segovia,Turégano,http://www.wikidata.org/entity/Q1916641
+ToralDeLosGuzmanes,Leon,Toral de los Guzmanes,http://www.wikidata.org/entity/Q1640206
+SantiagoDeLaPuebla,Salamanca,Santiago de la Puebla,http://www.wikidata.org/entity/Q1650219
+Iscar,Valladolid,Íscar,http://www.wikidata.org/entity/Q1657029
+PozueloDeLaOrden,Valladolid,Pozuelo de la Orden,http://www.wikidata.org/entity/Q1907568
+Bejar,Salamanca,Béjar,http://www.wikidata.org/entity/Q695375
+SanCebrianDeMuda,Palencia,San Cebrián de Mudá,http://www.wikidata.org/entity/Q1995261
+Cremenes,Leon,Crémenes,http://www.wikidata.org/entity/Q137713
+VillalcazarDeSirga,Palencia,Villalcázar de Sirga,http://www.wikidata.org/entity/Q1010261
+EncinasDeEsgueva,Valladolid,Encinas de Esgueva,http://www.wikidata.org/entity/Q1907397
+CondadoDeCastilnovo,Segovia,Condado de Castilnovo,http://www.wikidata.org/entity/Q1917457
+Penarandilla,Salamanca,Peñarandilla,http://www.wikidata.org/entity/Q1983970
+LaHiniesta,Zamora,La Hiniesta,http://www.wikidata.org/entity/Q1765234
+VillamurielDeCerrato,Palencia,Villamuriel de Cerrato,http://www.wikidata.org/entity/Q936806
+Sarracin,Burgos,Sarracín,http://www.wikidata.org/entity/Q1641316
+ZarzuelaDelMonte,Segovia,Zarzuela del Monte,http://www.wikidata.org/entity/Q1916987
+SantaElenaDeJamuz,Leon,Santa Elena de Jamuz,http://www.wikidata.org/entity/Q68564
+Gormaz,Soria,Gormaz,http://www.wikidata.org/entity/Q835268
+FresnoElViejo,Valladolid,Fresno el Viejo,http://www.wikidata.org/entity/Q735777
+MonzonDeCampos,Palencia,Monzón de Campos,http://www.wikidata.org/entity/Q1919373
+Villalonso,Zamora,Villalonso,http://www.wikidata.org/entity/Q1646319
+Fuensaldana,Valladolid,Fuensaldaña,http://www.wikidata.org/entity/Q1651705
+Villoria,Salamanca,Villoria,http://www.wikidata.org/entity/Q2000602
+AbarcaDeCampos,Palencia,Abarca de Campos,http://www.wikidata.org/entity/Q1649176
+Arevalo,Avila,Arévalo,http://www.wikidata.org/entity/Q476793
+ArandaDeDuero,Burgos,Aranda de Duero,http://www.wikidata.org/entity/Q495380
+Gajates,Salamanca,Gajates,http://www.wikidata.org/entity/Q1994181
+MontealegreDeCampos,Valladolid,Montealegre de Campos,http://www.wikidata.org/entity/Q964867
+Covarrubias,Burgos,Covarrubias,http://www.wikidata.org/entity/Q1109944
+GumielDeIzan,Burgos,Gumiel de Izán,http://www.wikidata.org/entity/Q1628693
+Castronuno,Valladolid,Castronuño,http://www.wikidata.org/entity/Q762915
+Oncala,Soria,Oncala,http://www.wikidata.org/entity/Q832001
+Uruena,Valladolid,Urueña,http://www.wikidata.org/entity/Q609581
+AlarDelRey,Palencia,Alar del Rey,http://www.wikidata.org/entity/Q572336
+Torrelobaton,Valladolid,Torrelobatón,http://www.wikidata.org/entity/Q1651719
+TudelaDeDuero,Valladolid,Tudela de Duero,http://www.wikidata.org/entity/Q1651692
+PenarandaDeDuero,Burgos,Peñaranda de Duero,http://www.wikidata.org/entity/Q953384
+AlmenarDeSoria,Soria,Almenar de Soria,http://www.wikidata.org/entity/Q830229
+Vozmediano,Soria,Vozmediano,http://www.wikidata.org/entity/Q985530
+SantibanezDeEcla,Palencia,Santibáñez de Ecla,http://www.wikidata.org/entity/Q1906868
+TorrecillaDeLaOrden,Valladolid,Torrecilla de la Orden,http://www.wikidata.org/entity/Q1907298
+Pedraza,Segovia,Pedraza,http://www.wikidata.org/entity/Q1013497
+GrajalDeCampos,Leon,Grajal de Campos,http://www.wikidata.org/entity/Q137698
+Borobia,Soria,Borobia,http://www.wikidata.org/entity/Q831935
+Olmedo,Valladolid,Olmedo,http://www.wikidata.org/entity/Q1764548
+MerindadDeValdivielso,Burgos,Merindad de Valdivielso,http://www.wikidata.org/entity/Q1645203
+MelgarDeTera,Zamora,Melgar de Tera,http://www.wikidata.org/entity/Q1652313
+CastrejonDeLaPena,Palencia,Castrejón de la Peña,http://www.wikidata.org/entity/Q1929204
+SanCebrianDeMazote,Valladolid,San Cebrián de Mazote,http://www.wikidata.org/entity/Q1919492
+VentaDeBanos,Palencia,Venta de Baños,http://www.wikidata.org/entity/Q1657213
+Pozalmuro,Soria,Pozalmuro,http://www.wikidata.org/entity/Q831210
+Ledesma,Salamanca,Ledesma,http://www.wikidata.org/entity/Q965028
+ElEspinar,Segovia,El Espinar,http://www.wikidata.org/entity/Q986735
+PedrosilloDeAlba,Salamanca,Pedrosillo de Alba,http://www.wikidata.org/entity/Q1985323
+Arancon,Soria,Arancón,http://www.wikidata.org/entity/Q36805
+MirandaDelCastanar,Salamanca,Miranda del Castañar,http://www.wikidata.org/entity/Q1769783
+Macotera,Salamanca,Macotera,http://www.wikidata.org/entity/Q570936
+NavaDelRey,Valladolid,Nava del Rey,http://www.wikidata.org/entity/Q1640915
+VillalonDeCampos,Valladolid,Villalón de Campos,http://www.wikidata.org/entity/Q1657074
+Muriel,Valladolid,Muriel,
+Frias,Burgos,Frías,http://www.wikidata.org/entity/Q1657230
+Villafuerte,Valladolid,Villafuerte,http://www.wikidata.org/entity/Q2046740
+OlmosDePenafiel,Valladolid,Olmos de Peñafiel,http://www.wikidata.org/entity/Q1651715
+TamaraDeCampos,Palencia,Támara de Campos,http://www.wikidata.org/entity/Q1918493
+Mahamud,Burgos,Mahamud,http://www.wikidata.org/entity/Q1643651
+Berberana,Burgos,Berberana,http://www.wikidata.org/entity/Q1448025
+VelillaDelRioCarrion,Palencia,Velilla del Río Carrión,http://www.wikidata.org/entity/Q986559
+ValenciaDeDonJuan,Leon,Valencia de Don Juan,http://www.wikidata.org/entity/Q385017
+Monleon,Salamanca,Monleón,http://www.wikidata.org/entity/Q1768753
+SanPedroDeLaNaveAlmendra,Zamora,San Pedro de la Nave-Almendra,http://www.wikidata.org/entity/Q1766489
+LaAdrada,Avila,La Adrada,http://www.wikidata.org/entity/Q1606366
+Alcazaren,Valladolid,Alcazarén,http://www.wikidata.org/entity/Q1776827
+Serrada,Valladolid,Serrada,http://www.wikidata.org/entity/Q1281509
+PalenciaDeNegrilla,Salamanca,Palencia de Negrilla,http://www.wikidata.org/entity/Q1768209
+CabezasDelVillar,Avila,Cabezas del Villar,http://www.wikidata.org/entity/Q1620309
+BonillaDeLaSierra,Avila,Bonilla de la Sierra,http://www.wikidata.org/entity/Q1606930
+EspinosaDeLosMonteros,Burgos,Espinosa de los Monteros,http://www.wikidata.org/entity/Q507149
+ParedesDeNava,Palencia,Paredes de Nava,http://www.wikidata.org/entity/Q919652
+Corcos,Valladolid,Corcos,
+Pampliega,Burgos,Pampliega,http://www.wikidata.org/entity/Q1656665
+MonteagudoDeLasVicarias,Soria,Monteagudo de las Vicarías,http://www.wikidata.org/entity/Q837210
+CuencaDeCampos,Valladolid,Cuenca de Campos,http://www.wikidata.org/entity/Q1919543
+Grijalba,Burgos,Grijalba,http://www.wikidata.org/entity/Q1650272
+MelgarDeFernamental,Burgos,Melgar de Fernamental,http://www.wikidata.org/entity/Q1643731
+BuenavistaDeValdavia,Palencia,Buenavista de Valdavia,http://www.wikidata.org/entity/Q1923852
+Villahoz,Burgos,Villahoz,http://www.wikidata.org/entity/Q961807
+Briviesca,Burgos,Briviesca,http://www.wikidata.org/entity/Q1391501
+Caleruega,Burgos,Caleruega,http://www.wikidata.org/entity/Q848172
+IbeasDeJuarros,Burgos,Ibeas de Juarros,http://www.wikidata.org/entity/Q1607309
+LagunaDeNegrillos,Leon,Laguna de Negrillos,http://www.wikidata.org/entity/Q1615442
+Becedas,Avila,Becedas,http://www.wikidata.org/entity/Q512237
+CarrascalDelRio,Segovia,Carrascal del Río,http://www.wikidata.org/entity/Q1776916
+Corullon,Leon,Corullón,http://www.wikidata.org/entity/Q1442729
+PuenteDelCongosto,Salamanca,Puente del Congosto,http://www.wikidata.org/entity/Q1990601
+PozaDeLaSal,Burgos,Poza de la Sal,http://www.wikidata.org/entity/Q1642806
+VillamayorDeLosMontes,Burgos,Villamayor de los Montes,http://www.wikidata.org/entity/Q1642587
+Santoyo,Palencia,Santoyo,http://www.wikidata.org/entity/Q1918060
+MerindadDeRioUbierna,Burgos,Merindad de Río Ubierna,http://www.wikidata.org/entity/Q1630721
+Fontiveros,Avila,Fontiveros,http://www.wikidata.org/entity/Q1442826
+NarrosDeSalduena,Avila,Narros de Saldueña,http://www.wikidata.org/entity/Q1632446
+Piedrahita,Avila,Piedrahíta,http://www.wikidata.org/entity/Q764491
+Valtajeros,Soria,Valtajeros,http://www.wikidata.org/entity/Q831099
+ParamoDeBoedo,Palencia,Páramo de Boedo,http://www.wikidata.org/entity/Q1918847
+PriaranzaDelBierzo,Leon,Priaranza del Bierzo,http://www.wikidata.org/entity/Q604909
+RivillaDeBarajas,Avila,Rivilla de Barajas,http://www.wikidata.org/entity/Q1606758
+SotilloDeLaRibera,Burgos,Sotillo de la Ribera,http://www.wikidata.org/entity/Q1628395
+Aldealsenor,Soria,Aldealseñor,http://www.wikidata.org/entity/Q829730
+Matapozuelos,Valladolid,Matapozuelos,http://www.wikidata.org/entity/Q1651689
+Villalpando,Zamora,Villalpando,http://www.wikidata.org/entity/Q1646362
+MontemayorDelRio,Salamanca,Montemayor del Río,http://www.wikidata.org/entity/Q1910888
+SanEstebanDelValle,Avila,San Esteban del Valle,http://www.wikidata.org/entity/Q523673
+Amusco,Palencia,Amusco,http://www.wikidata.org/entity/Q1778135
+LosBalbases,Burgos,Los Balbases,http://www.wikidata.org/entity/Q1628772
+MansillaDeLasMulas,Leon,Mansilla de las Mulas,http://www.wikidata.org/entity/Q748894
+AguilarDeCampos,Valladolid,Aguilar de Campos,http://www.wikidata.org/entity/Q1776875
+SantaColombaDeSomoza,Leon,Santa Colomba de Somoza,http://www.wikidata.org/entity/Q141080
+Congosto,Leon,Congosto,http://www.wikidata.org/entity/Q44901
+MirandaDeEbro,Burgos,Miranda de Ebro,http://www.wikidata.org/entity/Q11994
+BecerrilDeCampos,Palencia,Becerril de Campos,http://www.wikidata.org/entity/Q1906940
+Muda,Palencia,Mudá,http://www.wikidata.org/entity/Q1915062
+Balboa,Leon,Balboa,http://www.wikidata.org/entity/Q1650484
+Astudillo,Palencia,Astudillo,http://www.wikidata.org/entity/Q1849424
+Topas,Salamanca,Topas,http://www.wikidata.org/entity/Q706558
+AvellanosaDeMuno,Burgos,Avellanosa de Muñó,http://www.wikidata.org/entity/Q610874
+Rueda,Valladolid,Rueda,http://www.wikidata.org/entity/Q987366
+Bercial,Segovia,Bercial,http://www.wikidata.org/entity/Q1904737
+PenaflorDeHornija,Valladolid,Peñaflor de Hornija,http://www.wikidata.org/entity/Q1919463
+AutilloDeCampos,Palencia,Autillo de Campos,http://www.wikidata.org/entity/Q1778113
+MonasterioDeRodilla,Burgos,Monasterio de Rodilla,http://www.wikidata.org/entity/Q1765206
+Torremormojon,Palencia,Torremormojón,http://www.wikidata.org/entity/Q1906728
+LosAusines,Burgos,Los Ausines,http://www.wikidata.org/entity/Q1643808
+MerindadDeValdeporres,Burgos,Merindad de Valdeporres,http://www.wikidata.org/entity/Q590929
+HospitalDeOrbigo,Leon,Hospital de Órbigo,http://www.wikidata.org/entity/Q848293
+Tabara,Zamora,Tábara,http://www.wikidata.org/entity/Q1752406
+BoadillaDelCamino,Palencia,Boadilla del Camino,http://www.wikidata.org/entity/Q592699
+Sacramenia,Segovia,Sacramenia,http://www.wikidata.org/entity/Q1939060
+CocaDeAlba,Salamanca,Coca de Alba,http://www.wikidata.org/entity/Q1651744
+SantaGadeaDelCid,Burgos,Santa Gadea del Cid,http://www.wikidata.org/entity/Q1641214
+SanCebrianDeCampos,Palencia,San Cebrián de Campos,http://www.wikidata.org/entity/Q1020397
+Caracena,Soria,Caracena,http://www.wikidata.org/entity/Q835840
+Noviercas,Soria,Noviercas,http://www.wikidata.org/entity/Q834322
+Vizcainos,Burgos,Vizcaínos,http://www.wikidata.org/entity/Q1628762
+AlijaDelInfantado,Leon,Alija del Infantado,http://www.wikidata.org/entity/Q26604
+Branosera,Palencia,Brañosera,http://www.wikidata.org/entity/Q1923970
+FuentesDeNava,Palencia,Fuentes de Nava,http://www.wikidata.org/entity/Q936286
+Husillos,Palencia,Husillos,http://www.wikidata.org/entity/Q1918753
+Arcenillas,Zamora,Arcenillas,http://www.wikidata.org/entity/Q1650433
+Sequeros,Salamanca,Sequeros,http://www.wikidata.org/entity/Q1766219
+Alaejos,Valladolid,Alaejos,http://www.wikidata.org/entity/Q1757669
+SantaCruzDeBoedo,Palencia,Santa Cruz de Boedo,http://www.wikidata.org/entity/Q1906821
+Cisneros,Palencia,Cisneros,http://www.wikidata.org/entity/Q1923902
+BayubasDeAbajo,Soria,Bayubas de Abajo,http://www.wikidata.org/entity/Q832324
+Villamanan,Leon,Villamañán,http://www.wikidata.org/entity/Q1607256
+CurielDeDuero,Valladolid,Curiel de Duero,http://www.wikidata.org/entity/Q593991
+MontenegroDeCameros,Soria,Montenegro de Cameros,http://www.wikidata.org/entity/Q834963
+BelverDeLosMontes,Zamora,Belver de los Montes,http://www.wikidata.org/entity/Q766254
+Fermoselle,Zamora,Fermoselle,http://www.wikidata.org/entity/Q744993
+VillanuevaDelCampo,Zamora,Villanueva del Campo,http://www.wikidata.org/entity/Q1752414
+SantibanezDelVal,Burgos,Santibáñez del Val,http://www.wikidata.org/entity/Q1607408
+Sotosalbos,Segovia,Sotosalbos,http://www.wikidata.org/entity/Q1938445
+Corrales,Zamora,Corrales,
+Mironcillo,Avila,Mironcillo,http://www.wikidata.org/entity/Q1632344
+JaramilloDeLaFuente,Burgos,Jaramillo de la Fuente,http://www.wikidata.org/entity/Q1637080
+Torrecaballeros,Segovia,Torrecaballeros,http://www.wikidata.org/entity/Q1917243
+Revillarruz,Burgos,Revillarruz,http://www.wikidata.org/entity/Q1642576
+Cebreros,Avila,Cebreros,http://www.wikidata.org/entity/Q642073
+Villegas,Burgos,Villegas,http://www.wikidata.org/entity/Q1642446
+Renieblas,Soria,Renieblas,http://www.wikidata.org/entity/Q836868
+LaPueblaDeArganzon,Burgos,La Puebla de Arganzón,http://www.wikidata.org/entity/Q1634743
+PueblaDeLillo,Leon,Puebla de Lillo,http://www.wikidata.org/entity/Q1615418
+Villablino,Leon,Villablino,http://www.wikidata.org/entity/Q1605938
+SanFelicesDeLosGallegos,Salamanca,San Felices de los Gallegos,http://www.wikidata.org/entity/Q1766223
+Ameyugo,Burgos,Ameyugo,http://www.wikidata.org/entity/Q1614781
+Covaleda,Soria,Covaleda,http://www.wikidata.org/entity/Q829758
+CastellanosDeMoriscos,Salamanca,Castellanos de Moriscos,http://www.wikidata.org/entity/Q1628745
+SanMartinDelCastanar,Salamanca,San Martín del Castañar,http://www.wikidata.org/entity/Q1643355
+VillarcayoDeMerindadDeCastillaLaVieja,Burgos,Villarcayo de Merindad de Castilla la Vieja,http://www.wikidata.org/entity/Q370934
+Adanero,Avila,Adanero,http://www.wikidata.org/entity/Q1404668
+Villada,Palencia,Villada,http://www.wikidata.org/entity/Q191770
+Pozaldez,Valladolid,Pozaldez,http://www.wikidata.org/entity/Q1907379
+Ayllon,Segovia,Ayllón,http://www.wikidata.org/entity/Q1769718
+ElRoyo,Soria,El Royo,http://www.wikidata.org/entity/Q56222
+BocaDeHuergano,Leon,Boca de Huérgano,http://www.wikidata.org/entity/Q26592
+Fuentepelayo,Segovia,Fuentepelayo,http://www.wikidata.org/entity/Q936624
+Cigales,Valladolid,Cigales,http://www.wikidata.org/entity/Q1769167
+CastroverdeDeCampos,Zamora,Castroverde de Campos,http://www.wikidata.org/entity/Q1778086
+Haza,Burgos,Haza,http://www.wikidata.org/entity/Q1986422
+VillanuevaDeAzoague,Zamora,Villanueva de Azoague,http://www.wikidata.org/entity/Q1775549
+Neila,Burgos,Neila,http://www.wikidata.org/entity/Q1635241
+Cantalapiedra,Salamanca,Cantalapiedra,http://www.wikidata.org/entity/Q1628716
+SanJuanDelOlmo,Avila,San Juan del Olmo,http://www.wikidata.org/entity/Q1630396
+ValleDeValdebezana,Burgos,Valle de Valdebezana,http://www.wikidata.org/entity/Q923993
+QuintanaDelMarco,Leon,Quintana del Marco,http://www.wikidata.org/entity/Q137134
+MotaDelMarques,Valladolid,Mota del Marqués,http://www.wikidata.org/entity/Q1929288
+Estepar,Burgos,Estépar,http://www.wikidata.org/entity/Q1650246
+PelayosDelArroyo,Segovia,Pelayos del Arroyo,http://www.wikidata.org/entity/Q1919653
+Trescasas,Segovia,Trescasas,http://www.wikidata.org/entity/Q1938334
+Villacastin,Segovia,Villacastín,http://www.wikidata.org/entity/Q1766562
+CorunaDelConde,Burgos,Coruña del Conde,http://www.wikidata.org/entity/Q1613822
+Presencio,Burgos,Presencio,http://www.wikidata.org/entity/Q1643670
+VegasDeMatute,Segovia,Vegas de Matute,http://www.wikidata.org/entity/Q1916649
+CastillejoDeRobledo,Soria,Castillejo de Robledo,http://www.wikidata.org/entity/Q831405
+VallesaDeLaGuarena,Zamora,Vallesa de la Guareña,http://www.wikidata.org/entity/Q1766957
+PosadaDeValdeon,Leon,Posada de Valdeón,http://www.wikidata.org/entity/Q1635220
+Samboal,Segovia,Samboal,http://www.wikidata.org/entity/Q605824
+CasasecaDeLasChanas,Zamora,Casaseca de las Chanas,http://www.wikidata.org/entity/Q1765357
+SantaMariaDeOrdas,Leon,Santa María de Ordás,http://www.wikidata.org/entity/Q137163
+CogecesDeIscar,Valladolid,Cogeces de Íscar,http://www.wikidata.org/entity/Q1921021
+HornillosDeEresma,Valladolid,Hornillos de Eresma,http://www.wikidata.org/entity/Q1907007
+Frechilla,Palencia,Frechilla,http://www.wikidata.org/entity/Q1923948
+Cerbon,Soria,Cerbón,http://www.wikidata.org/entity/Q829793
+PalaciosDeGoda,Avila,Palacios de Goda,http://www.wikidata.org/entity/Q1631156
+PedrosaDeDuero,Burgos,Pedrosa de Duero,http://www.wikidata.org/entity/Q1630628
+MartinMunozDeLasPosadas,Segovia,Martín Muñoz de las Posadas,http://www.wikidata.org/entity/Q1939184
+Cavia,Burgos,Cavia,http://www.wikidata.org/entity/Q1990937
+SalasDeLosInfantes,Burgos,Salas de los Infantes,http://www.wikidata.org/entity/Q378299
+ValleDeSantibanez,Burgos,Valle de Santibáñez,http://www.wikidata.org/entity/Q1656698
+Villalcon,Palencia,Villalcón,http://www.wikidata.org/entity/Q1906503
+MoralDeHornuez,Segovia,Moral de Hornuez,http://www.wikidata.org/entity/Q1939194
+ValoriaLaBuena,Valladolid,Valoria la Buena,http://www.wikidata.org/entity/Q1907435
+VillaverdeDeMedina,Valladolid,Villaverde de Medina,http://www.wikidata.org/entity/Q1766702
+SanCristobalDeEntrevinas,Zamora,San Cristóbal de Entreviñas,http://www.wikidata.org/entity/Q1653158
+VillarejoDeOrbigo,Leon,Villarejo de Órbigo,http://www.wikidata.org/entity/Q1615462
+LaPolaDeGordon,Leon,La Pola de Gordón,http://www.wikidata.org/entity/Q1605928
+Sabero,Leon,Sabero,http://www.wikidata.org/entity/Q1615381
+Castroponce,Valladolid,Castroponce,http://www.wikidata.org/entity/Q1921084
+Mayorga,Valladolid,Mayorga,http://www.wikidata.org/entity/Q1915094
+Villabragima,Valladolid,Villabrágima,http://www.wikidata.org/entity/Q1767017
+Villatoro,Avila,Villatoro,http://www.wikidata.org/entity/Q1630428
+Villadiego,Burgos,Villadiego,http://www.wikidata.org/entity/Q1630718
+ValleDeTobalina,Burgos,Valle de Tobalina,http://www.wikidata.org/entity/Q1630657
+CevicoNavero,Palencia,Cevico Navero,http://www.wikidata.org/entity/Q1919414
+FuenteElSauz,Avila,Fuente el Saúz,http://www.wikidata.org/entity/Q1632710
+PajaresDeLosOteros,Leon,Pajares de los Oteros,http://www.wikidata.org/entity/Q138214
+SotoDeLaVega,Leon,Soto de la Vega,http://www.wikidata.org/entity/Q734200
+SanMiguelDelPino,Valladolid,San Miguel del Pino,http://www.wikidata.org/entity/Q1907148
+Abajas,Burgos,Abajas,http://www.wikidata.org/entity/Q664319
+Encio,Burgos,Encío,http://www.wikidata.org/entity/Q1607299
+NavasDeBureba,Burgos,Navas de Bureba,http://www.wikidata.org/entity/Q1635320
+Fuentesauco,Zamora,Fuentesaúco,http://www.wikidata.org/entity/Q1765240
+VillamorDeLosEscuderos,Zamora,Villamor de los Escuderos,http://www.wikidata.org/entity/Q1769022
+MelqueDeCercos,Segovia,Melque de Cercos,http://www.wikidata.org/entity/Q508457
+Solarana,Burgos,Solarana,http://www.wikidata.org/entity/Q627922
+TubillaDelAgua,Burgos,Tubilla del Agua,http://www.wikidata.org/entity/Q593383
+Valderrueda,Leon,Valderrueda,http://www.wikidata.org/entity/Q1615406
+AlmenaraDeTormes,Salamanca,Almenara de Tormes,http://www.wikidata.org/entity/Q681076
+AldealenguaDePedraza,Segovia,Aldealengua de Pedraza,http://www.wikidata.org/entity/Q1905359
+Mucientes,Valladolid,Mucientes,http://www.wikidata.org/entity/Q1919532
+Duruelo,Segovia,Duruelo,http://www.wikidata.org/entity/Q534473
+PuertoCastilla,Avila,Puerto Castilla,http://www.wikidata.org/entity/Q1449893
+SanJuanDeLaEncinilla,Avila,San Juan de la Encinilla,http://www.wikidata.org/entity/Q1630457
+SantaMariaDelCubillo,Avila,Santa María del Cubillo,http://www.wikidata.org/entity/Q1628879
+AguasCandidas,Burgos,Aguas Cándidas,http://www.wikidata.org/entity/Q1448064
+AguilarDeBureba,Burgos,Aguilar de Bureba,http://www.wikidata.org/entity/Q1447903
+LosAltos,Burgos,Los Altos,http://www.wikidata.org/entity/Q1778599
+LosBarriosDeBureba,Burgos,Los Barrios de Bureba,http://www.wikidata.org/entity/Q1643815
+CeladaDelCamino,Burgos,Celada del Camino,http://www.wikidata.org/entity/Q975881
+Fuentespina,Burgos,Fuentespina,http://www.wikidata.org/entity/Q1633201
+LasHormazas,Burgos,Las Hormazas,http://www.wikidata.org/entity/Q1751517
+JurisdiccionDeLara,Burgos,Jurisdicción de Lara,http://www.wikidata.org/entity/Q1607149
+JurisdiccionDeSanZadornil,Burgos,Jurisdicción de San Zadornil,http://www.wikidata.org/entity/Q1633291
+MerindadDeMontija,Burgos,Merindad de Montija,http://www.wikidata.org/entity/Q1631248
+PadillaDeAbajo,Burgos,Padilla de Abajo,http://www.wikidata.org/entity/Q1656674
+PinedaDeLaSierra,Burgos,Pineda de la Sierra,http://www.wikidata.org/entity/Q1751249
+Quintanaelez,Burgos,Quintanaélez,http://www.wikidata.org/entity/Q1642682
+SantaMariaRibarredonda,Burgos,Santa María Ribarredonda,http://www.wikidata.org/entity/Q1656711
+Torrepadre,Burgos,Torrepadre,http://www.wikidata.org/entity/Q1628381
+Ardon,Leon,Ardón,http://www.wikidata.org/entity/Q26437
+Arganza,Leon,Arganza,http://www.wikidata.org/entity/Q1607162
+BustilloDelParamo,Leon,Bustillo del Páramo,http://www.wikidata.org/entity/Q26594
+Candin,Leon,Candín,
+VillamontanDeLaValduerna,Leon,Villamontán de la Valduerna,http://www.wikidata.org/entity/Q1617611
+Antiguedad,Palencia,Antigüedad,http://www.wikidata.org/entity/Q1922085
+AutillaDelPino,Palencia,Autilla del Pino,http://www.wikidata.org/entity/Q1778052
+BaquerinDeCampos,Palencia,Baquerín de Campos,http://www.wikidata.org/entity/Q1778120
+BoadaDeCampos,Palencia,Boada de Campos,http://www.wikidata.org/entity/Q775826
+CordovillaLaReal,Palencia,Cordovilla la Real,http://www.wikidata.org/entity/Q1923964
+Guardo,Palencia,Guardo,http://www.wikidata.org/entity/Q1771104
+HermedesDeCerrato,Palencia,Hérmedes de Cerrato,http://www.wikidata.org/entity/Q1918894
+HerreraDeValdecanas,Palencia,Herrera de Valdecañas,http://www.wikidata.org/entity/Q1919384
+Valdeolmillos,Palencia,Valdeolmillos,http://www.wikidata.org/entity/Q1905926
+Villaumbrales,Palencia,Villaumbrales,http://www.wikidata.org/entity/Q1922113
+Cantalpino,Salamanca,Cantalpino,http://www.wikidata.org/entity/Q1640807
+Forfoleda,Salamanca,Forfoleda,http://www.wikidata.org/entity/Q976425
+LaFuenteDeSanEsteban,Salamanca,La Fuente de San Esteban,http://www.wikidata.org/entity/Q1637591
+PenarandaDeBracamonte,Salamanca,Peñaranda de Bracamonte,http://www.wikidata.org/entity/Q679766
+Salmoral,Salamanca,Salmoral,http://www.wikidata.org/entity/Q1766739
+SanPelayoDeGuarena,Salamanca,San Pelayo de Guareña,http://www.wikidata.org/entity/Q958357
+LosSantos,Salamanca,Los Santos,http://www.wikidata.org/entity/Q523428
+Sobradillo,Salamanca,Sobradillo,http://www.wikidata.org/entity/Q1905498
+Torresmenudas,Salamanca,Torresmenudas,http://www.wikidata.org/entity/Q1648697
+ValdefuentesDeSangusin,Salamanca,Valdefuentes de Sangusín,http://www.wikidata.org/entity/Q1995271
+VillaverdeDeGuarena,Salamanca,Villaverde de Guareña,http://www.wikidata.org/entity/Q691260
+Basardilla,Segovia,Basardilla,http://www.wikidata.org/entity/Q1906443
+Cantalejo,Segovia,Cantalejo,http://www.wikidata.org/entity/Q1650171
+CastillejoDeMesleon,Segovia,Castillejo de Mesleón,http://www.wikidata.org/entity/Q1917630
+CillerueloDeSanMames,Segovia,Cilleruelo de San Mamés,http://www.wikidata.org/entity/Q1917639
+Grajera,Segovia,Grajera,http://www.wikidata.org/entity/Q1917687
+LastrasDelPozo,Segovia,Lastras del Pozo,http://www.wikidata.org/entity/Q1919746
+LaLosa,Segovia,La Losa,http://www.wikidata.org/entity/Q2249245
+Maderuelo,Segovia,Maderuelo,http://www.wikidata.org/entity/Q1948893
+Navafria,Segovia,Navafría,http://www.wikidata.org/entity/Q2249220
+NavaresDeLasCuevas,Segovia,Navares de las Cuevas,http://www.wikidata.org/entity/Q1807318
+NavasDeSanAntonio,Segovia,Navas de San Antonio,http://www.wikidata.org/entity/Q1949247
+Pinarejos,Segovia,Pinarejos,http://www.wikidata.org/entity/Q1948946
+Rapariegos,Segovia,Rapariegos,http://www.wikidata.org/entity/Q1939001
+Rebollo,Segovia,Rebollo,http://www.wikidata.org/entity/Q2314255
+SantiusteDePedraza,Segovia,Santiuste de Pedraza,http://www.wikidata.org/entity/Q1938358
+SantoDomingoDePiron,Segovia,Santo Domingo de Pirón,http://www.wikidata.org/entity/Q1919684
+Valtiendas,Segovia,Valtiendas,http://www.wikidata.org/entity/Q1919269
+Deza,Soria,Deza,http://www.wikidata.org/entity/Q837203
+Narros,Soria,Narros,http://www.wikidata.org/entity/Q833477
+AldeamayorDeSanMartin,Valladolid,Aldeamayor de San Martín,http://www.wikidata.org/entity/Q1651731
+Benafarces,Valladolid,Benafarces,http://www.wikidata.org/entity/Q609403
+PalazueloDeVedija,Valladolid,Palazuelo de Vedija,http://www.wikidata.org/entity/Q1919479
+PedrosaDelRey,Valladolid,Pedrosa del Rey,http://www.wikidata.org/entity/Q1921056
+Alcanices,Zamora,Alcañices,http://www.wikidata.org/entity/Q1625868
+Fuentelapena,Zamora,Fuentelapeña,http://www.wikidata.org/entity/Q1769064
+Villasayas,Soria,Villasayas,http://www.wikidata.org/entity/Q831346
+CastrilloDeDuero,Valladolid,Castrillo de Duero,http://www.wikidata.org/entity/Q1983245
+CedilloDeLaTorre,Segovia,Cedillo de la Torre,http://www.wikidata.org/entity/Q1939112
+MenesesDeCampos,Palencia,Meneses de Campos,http://www.wikidata.org/entity/Q1918535
+Villamediana,Palencia,Villamediana,http://www.wikidata.org/entity/Q521159
+Villabraz,Leon,Villabraz,http://www.wikidata.org/entity/Q1640104
+Saldana,Palencia,Saldaña,http://www.wikidata.org/entity/Q773408
+ColladoHermoso,Segovia,Collado Hermoso,http://www.wikidata.org/entity/Q1939220
+ValdevacasYGuijar,Segovia,Valdevacas y Guijar,http://www.wikidata.org/entity/Q538030
+Tiedra,Valladolid,Tiedra,http://www.wikidata.org/entity/Q1916434
+CarbajalesDeAlba,Zamora,Carbajales de Alba,http://www.wikidata.org/entity/Q1650438
+Losacino,Zamora,Losacino,http://www.wikidata.org/entity/Q931686
+Villabrazaro,Zamora,Villabrázaro,http://www.wikidata.org/entity/Q1769082
+Duenas,Palencia,Dueñas,http://www.wikidata.org/entity/Q1657014
+CarboneroElMayor,Segovia,Carbonero el Mayor,http://www.wikidata.org/entity/Q1776836
+Fuentelcesped,Burgos,Fuentelcésped,http://www.wikidata.org/entity/Q1631194
+Yanguas,Soria,Yanguas,http://www.wikidata.org/entity/Q486029
+SanLeonardoDeYague,Soria,San Leonardo de Yagüe,http://www.wikidata.org/entity/Q833629
+CabezonDePisuerga,Valladolid,Cabezón de Pisuerga,http://www.wikidata.org/entity/Q1650608
+Palenzuela,Palencia,Palenzuela,http://www.wikidata.org/entity/Q687315
+VillaresDeLaReina,Salamanca,Villares de la Reina,http://www.wikidata.org/entity/Q1640099
+Almaluez,Soria,Almaluez,http://www.wikidata.org/entity/Q377360
+Mojados,Valladolid,Mojados,http://www.wikidata.org/entity/Q1651697
+MolinosDeDuero,Soria,Molinos de Duero,http://www.wikidata.org/entity/Q985457
+VillafrancaMontesDeOca,Burgos,Villafranca Montes de Oca,http://www.wikidata.org/entity/Q959000
+Cantaracillo,Salamanca,Cantaracillo,http://www.wikidata.org/entity/Q1640695
+Hontalbilla,Segovia,Hontalbilla,http://www.wikidata.org/entity/Q1939207
+SantervasDeCampos,Valladolid,Santervás de Campos,http://www.wikidata.org/entity/Q930641
+LangaDeDuero,Soria,Langa de Duero,http://www.wikidata.org/entity/Q835092
+SanPedroManrique,Soria,San Pedro Manrique,http://www.wikidata.org/entity/Q836559
+Nieva,Segovia,Nieva,http://www.wikidata.org/entity/Q977966
+Vinuesa,Soria,Vinuesa,http://www.wikidata.org/entity/Q830571
+Torquemada,Palencia,Torquemada,http://www.wikidata.org/entity/Q603164
+DurueloDeLaSierra,Soria,Duruelo de la Sierra,http://www.wikidata.org/entity/Q832246
+Barca,Soria,Barca,http://www.wikidata.org/entity/Q837930
+Rello,Soria,Rello,http://www.wikidata.org/entity/Q1046930
+Villarramiel,Palencia,Villarramiel,http://www.wikidata.org/entity/Q1769037
+AldeadavilaDeLaRibera,Salamanca,Aldeadávila de la Ribera,http://www.wikidata.org/entity/Q1625925
+PedrosaDeLaVega,Palencia,Pedrosa de la Vega,http://www.wikidata.org/entity/Q1918886
+VillarDeLaYegua,Salamanca,Villar de la Yegua,http://www.wikidata.org/entity/Q1905266
+Atapuerca,Burgos,Atapuerca,http://www.wikidata.org/entity/Q753459
+AldeanuevaDeSantaCruz,Avila,Aldeanueva de Santa Cruz,http://www.wikidata.org/entity/Q1606518
+HoyalesDeRoa,Burgos,Hoyales de Roa,http://www.wikidata.org/entity/Q1633415
+Isar,Burgos,Isar,http://www.wikidata.org/entity/Q2001258
+MerindadDeCuestaUrria,Burgos,Merindad de Cuesta-Urria,http://www.wikidata.org/entity/Q1643813
+RevillaVallejera,Burgos,Revilla Vallejera,http://www.wikidata.org/entity/Q1751238
+ValleDeLasNavas,Burgos,Valle de las Navas,http://www.wikidata.org/entity/Q1656684
+Valdepielago,Leon,Valdepiélago,http://www.wikidata.org/entity/Q594945
+ElCuboDeDonSancho,Salamanca,El Cubo de Don Sancho,http://www.wikidata.org/entity/Q255252
+OteroDeHerreros,Segovia,Otero de Herreros,http://www.wikidata.org/entity/Q1919693
+Chamartin,Avila,Chamartín,http://www.wikidata.org/entity/Q1983222
+VillalarDeLosComuneros,Valladolid,Villalar de los Comuneros,http://www.wikidata.org/entity/Q1908262
+Belorado,Burgos,Belorado,http://www.wikidata.org/entity/Q536682
+Penacaballera,Salamanca,Peñacaballera,http://www.wikidata.org/entity/Q1990929
+FresnoDeRioTiron,Burgos,Fresno de Río Tirón,http://www.wikidata.org/entity/Q1751509
+NarrosDelCastillo,Avila,Narros del Castillo,http://www.wikidata.org/entity/Q1632650
+FloresDeAvila,Avila,Flores de Ávila,http://www.wikidata.org/entity/Q1618199
+Borrenes,Leon,Borrenes,http://www.wikidata.org/entity/Q1605911
+HornillosDeCerrato,Palencia,Hornillos de Cerrato,http://www.wikidata.org/entity/Q1918521
+Blascomillan,Avila,Blascomillán,http://www.wikidata.org/entity/Q1620327
+TriguerosDelValle,Valladolid,Trigueros del Valle,http://www.wikidata.org/entity/Q1907256
+LaSeca,Valladolid,La Seca,http://www.wikidata.org/entity/Q1771162
+Fabero,Leon,Fabero,http://www.wikidata.org/entity/Q1442838
+Cantiveros,Avila,Cantiveros,http://www.wikidata.org/entity/Q1620339
+Canales,Avila,Canales,http://www.wikidata.org/entity/Q739619
+FuentesDeAno,Avila,Fuentes de Año,http://www.wikidata.org/entity/Q1632373
+MansillaMayor,Leon,Mansilla Mayor,http://www.wikidata.org/entity/Q141177
+RibasDeCampos,Palencia,Ribas de Campos,http://www.wikidata.org/entity/Q1918820
+ParamoDelSil,Leon,Páramo del Sil,http://www.wikidata.org/entity/Q44852
+Villamayor,Salamanca,Villamayor,http://www.wikidata.org/entity/Q1767871
+ElHoyoDePinares,Avila,El Hoyo de Pinares,http://www.wikidata.org/entity/Q1606989
+Navasfrias,Salamanca,Navasfrías,http://www.wikidata.org/entity/Q1646357
+Rabanales,Zamora,Rabanales,http://www.wikidata.org/entity/Q973119
+Almanza,Leon,Almanza,http://www.wikidata.org/entity/Q26449
+Cea,Leon,Cea,http://www.wikidata.org/entity/Q137151
+PalaciosDeSanabria,Zamora,Palacios de Sanabria,http://www.wikidata.org/entity/Q1769120
+Magana,Soria,Magaña,http://www.wikidata.org/entity/Q653876
+Calatanazor,Soria,Calatañazor,http://www.wikidata.org/entity/Q829810
+PozueloDelParamo,Leon,Pozuelo del Páramo,http://www.wikidata.org/entity/Q138262
+CimanesDeLaVega,Leon,Cimanes de la Vega,http://www.wikidata.org/entity/Q137123
+ValdefuentesDelParamo,Leon,Valdefuentes del Páramo,http://www.wikidata.org/entity/Q1635346
+LaAntigua,Leon,La Antigua,http://www.wikidata.org/entity/Q26447
+RiegoDeLaVega,Leon,Riego de la Vega,http://www.wikidata.org/entity/Q956251
+RoperuelosDelParamo,Leon,Roperuelos del Páramo,http://www.wikidata.org/entity/Q141278
+LaBaneza,Leon,La Bañeza,http://www.wikidata.org/entity/Q1442670
+Vallecillo,Leon,Vallecillo,http://www.wikidata.org/entity/Q1650257
+GordalizaDelPino,Leon,Gordaliza del Pino,http://www.wikidata.org/entity/Q138253
+VillazanzoDeValderaduey,Leon,Villazanzo de Valderaduey,http://www.wikidata.org/entity/Q1640158
+Villaselan,Leon,Villaselán,http://www.wikidata.org/entity/Q1640186
+Cistierna,Leon,Cistierna,http://www.wikidata.org/entity/Q1605993
+LaErcina,Leon,La Ercina,http://www.wikidata.org/entity/Q58341

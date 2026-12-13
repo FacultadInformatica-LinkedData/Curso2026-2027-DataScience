@@ -1,0 +1,2 @@
+A partir del csv relacion-monumentos-updated.csv, hemos tenido que dividirlo en 11 csv diferentes para poder hacer la práctica 4.
+Si no lo haciamos, daba error al pasarlo al rdf. Estos nuevos csv están en la carpeta llamada "data"

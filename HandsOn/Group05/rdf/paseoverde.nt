@@ -1,0 +1,1115 @@
+<https://example.org/paseoverde/resource/AreaCanina/4996525> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5982087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5981460> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996559> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965331> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5980782> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5992258> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996536> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996540> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Distrito/20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/50215260> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996578> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5984224> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5982306> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963656> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6081387> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5999142> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5978133> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6012426> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/6009920> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5983593> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/5984659> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5964859> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995661> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5203827> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/7872635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/11040844> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6004533> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5214758> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5985975> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5982718> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/8799996> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/10966289> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/5965967> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3570070> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6003192> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996537> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6005852> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996986> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/11040880> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6126515> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5981149> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5992721> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6451784> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/3570072> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5003458> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996519> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5978380> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997999> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4998041> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5978254> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5964911> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5991635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6011090> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5994901> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5968415> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10966231> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5987836> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5987787> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5978923> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5968930> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5989658> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6004232> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5987416> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6011769> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5183029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5983153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5997450> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996530> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5987289> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5969105> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995455> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5996421> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5979033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5982998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5981891> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Distrito/17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/50221073> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5107681> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5996408> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10706071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/6293496> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6004296> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5003417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/50195641> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/4997993> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965953> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10703881> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5989182> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6011067> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996493> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5986854> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996484> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/12006175> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5977653> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5966337> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997212> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4998023> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5963981> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996523> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/7243273> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996676> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4991255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5991419> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5000253> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996586> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996522> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996556> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5003499> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4997032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/8781349> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5992569> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5918577> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5993103> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10289409> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5214741> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/50347224> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6006849> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5978304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6028007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5996759> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5986948> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5997775> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5993604> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5993167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3575532> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/50265055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5962985> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996533> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Distrito/21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/6070995> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4998010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5996070> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995523> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996495> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5981830> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6011700> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/3580434> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996643> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996498> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6076087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5996843> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/4996591> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5991581> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/5981878> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5986900> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996497> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996526> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Distrito/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/3570074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5978156> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5214761> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Distrito/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/5995181> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6009972> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6006578> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995076> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10965194> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996597> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965783> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5984172> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6372574> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5990633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5993155> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/6030568> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996521> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5983597> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963115> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996528> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3575536> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6457169> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3580441> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6010463> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5986841> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/7642234> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/5003407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5986764> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5005553> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965543> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5985750> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3580437> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5963461> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3570073> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3569404> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5979865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5994445> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5984552> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997995> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5979417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6011574> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5965719> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3580438> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5964601> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6064773> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/7872575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3575539> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3580436> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6003963> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Parque/5979932> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996524> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/3580439> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5991690> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5964328> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963151> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995330> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5985083> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5237097> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996516> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4997996> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6024739> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5983453> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5967788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/8799654> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6448176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/3575535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5984392> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6010975> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6067949> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5998633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3580432> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5991086> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/8775338> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/10554813> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5979823> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963709> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6028009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963936> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4998011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5964519> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6451513> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5966334> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5003681> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5987347> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6457128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5997538> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5983786> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5995399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997300> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5985636> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5990397> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997994> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/7163446> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6009708> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997902> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6007791> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5984737> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996549> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5211510> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/10966448> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5979527> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996531> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5994520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996529> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5896013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6010393> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6002643> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996500> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5003208> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965246> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5005554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5148516> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/10984411> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996551> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/7767308> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4991235> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6010978> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4997171> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5981170> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996514> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6000510> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5986186> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5962990> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3569403> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5992502> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5997754> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5986859> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5982119> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5998367> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/5003319> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Distrito/14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/Distrito/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/5003496> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5966148> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996553> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5997881> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5977882> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6010395> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6457255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10984428> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6009741> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5977748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6010361> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5983595> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5996223> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996546> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4997200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/5003497> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5965620> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5978478> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5963489> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/4996547> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4997227> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6010175> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3569057> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5995933> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6028228> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5994605> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/7872577> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5981476> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/8799966> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/5995881> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5965200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5981072> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5983740> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5991699> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Distrito/18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Distrito> .
+<https://example.org/paseoverde/resource/AreaCanina/8779927> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/AreaCanina/4996550> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/6007525> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/6002086> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5984464> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/5993732> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/AreaCanina/3580440> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#AreaCanina> .
+<https://example.org/paseoverde/resource/Parque/7923966> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/paseoverde/ontology/PaseoVerde#Parque> .
+<https://example.org/paseoverde/resource/Parque/10703881> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Arroyo Pozuelo"@es .
+<https://example.org/paseoverde/resource/Parque/6028228> <http://www.w3.org/2000/01/rdf-schema#label> "Vivero Estufas de El Retiro"@es .
+<https://example.org/paseoverde/resource/Parque/6024739> <http://www.w3.org/2000/01/rdf-schema#label> "Rosaleda de Madrid. Parque del Oeste"@es .
+<https://example.org/paseoverde/resource/Parque/5978923> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín del Bulevar de Peña Gorbea"@es .
+<https://example.org/paseoverde/resource/Parque/6372574> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Madrid Río"@es .
+<https://example.org/paseoverde/resource/Parque/6010175> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de Sabatini"@es .
+<https://example.org/paseoverde/resource/Parque/6012426> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Emir Mohamed I"@es .
+<https://example.org/paseoverde/resource/Parque/5963656> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Roma"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996528> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996528 — BUTARQUE"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997212> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997212 — GUINDALERA"@es .
+<https://example.org/paseoverde/resource/Distrito/21> <http://www.w3.org/2000/01/rdf-schema#label> "BARAJAS"@es .
+<https://example.org/paseoverde/resource/Parque/6457255> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cuña Verde de Vicálvaro. Zona C"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997902> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997902 — PEÑAGRANDE"@es .
+<https://example.org/paseoverde/resource/Parque/5995455> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Malmoe"@es .
+<https://example.org/paseoverde/resource/Parque/5991635> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cerro Águila"@es .
+<https://example.org/paseoverde/resource/Parque/5987289> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Duque de Ahumada"@es .
+<https://example.org/paseoverde/resource/Parque/5965719> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Avenida de Brasil"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5211510> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5211510 — VALDEACEDERAS"@es .
+<https://example.org/paseoverde/resource/Parque/5995330> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cerro Peñabel"@es .
+<https://example.org/paseoverde/resource/Parque/5966148> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Agustín Rodríguez Sahagún y Parque de los Pinos"@es .
+<https://example.org/paseoverde/resource/Parque/5966334> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Peñuelas"@es .
+<https://example.org/paseoverde/resource/Parque/5997754> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Nudo Norte de Begoña"@es .
+<https://example.org/paseoverde/resource/Parque/5962990> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Concejal Alejandro Muñoz Revenga"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003407> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003407 — RIOS ROSAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/7872575> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 7872575 — VALVERDE"@es .
+<https://example.org/paseoverde/resource/Parque/5991419> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Emperatriz María de Austria"@es .
+<https://example.org/paseoverde/resource/Parque/6011090> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de las Vistillas"@es .
+<https://example.org/paseoverde/resource/Parque/5987787> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Lineal del Manzanares (Usera - Pte de Vallecas)"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8799654> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8799654 — ENSANCHE DE VALLECAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580440> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580440 — ARCOS"@es .
+<https://example.org/paseoverde/resource/Parque/5980782> <http://www.w3.org/2000/01/rdf-schema#label> "Parque del Espinillo"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997171> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997171 — GUINDALERA"@es .
+<https://example.org/paseoverde/resource/Parque/5995523> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Salvador de Madariaga"@es .
+<https://example.org/paseoverde/resource/Parque/5982087> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Dehesa de la Villa"@es .
+<https://example.org/paseoverde/resource/Parque/5981170> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Darwin"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996986> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996986 — PACIFICO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996562> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996562 — PALOMERAS BAJAS"@es .
+<https://example.org/paseoverde/resource/Parque/6002643> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Supermanzana"@es .
+<https://example.org/paseoverde/resource/Parque/6451784> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Valdebernardo Este"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996521> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996521 — VALDEBERNARDO"@es .
+<https://example.org/paseoverde/resource/Parque/5977882> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Azorín"@es .
+<https://example.org/paseoverde/resource/Parque/5994605> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Arriaga"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996597> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996597 — IMPERIAL"@es .
+<https://example.org/paseoverde/resource/Parque/6007525> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Pinar del Rey"@es .
+<https://example.org/paseoverde/resource/Parque/5992569> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Ana Tutor"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996520> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996520 — VALDEBERNARDO"@es .
+<https://example.org/paseoverde/resource/Parque/5986186> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Aluche - Poblados"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003458> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003458 — EMBAJADORES"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996559> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996559 — ENTREVIAS"@es .
+<https://example.org/paseoverde/resource/Parque/5995076> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Almudena"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996537> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996537 — OPAÑEL"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3575539> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3575539 — PINAR DEL REY"@es .
+<https://example.org/paseoverde/resource/Parque/6009708> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de las Avenidas"@es .
+<https://example.org/paseoverde/resource/Parque/7642234> <http://www.w3.org/2000/01/rdf-schema#label> "Quinta de Torre Arias"@es .
+<https://example.org/paseoverde/resource/Parque/50215260> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Princesa Leonor"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997032> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997032 — NIÑO JESUS"@es .
+<https://example.org/paseoverde/resource/Parque/5996421> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Isabel Clara Eugenia"@es .
+<https://example.org/paseoverde/resource/Parque/6070995> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines Gregorio Ordóñez"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996578> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996578 — PUERTA BONITA"@es .
+<https://example.org/paseoverde/resource/Parque/5963115> <http://www.w3.org/2000/01/rdf-schema#label> "Parque San José de Calasanz"@es .
+<https://example.org/paseoverde/resource/Parque/5992721> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Arroyo de los Pinos"@es .
+<https://example.org/paseoverde/resource/Parque/6010463> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines del Descubrimiento"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997227> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997227 — HISPANOAMERICA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996497> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996497 — SAN FERMIN"@es .
+<https://example.org/paseoverde/resource/Parque/5984552> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Maceta"@es .
+<https://example.org/paseoverde/resource/Parque/5994445> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Jazmín"@es .
+<https://example.org/paseoverde/resource/Distrito/5> <http://www.w3.org/2000/01/rdf-schema#label> "CHAMARTIN"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5183029> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5183029 — LA PAZ"@es .
+<https://example.org/paseoverde/resource/Parque/5990633> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Pan Bendito"@es .
+<https://example.org/paseoverde/resource/Parque/5987836> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Juan Carlos I"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5237097> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5237097 — VALDEFUENTES"@es .
+<https://example.org/paseoverde/resource/Parque/5965543> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines del Mundial. Castellana"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5214741> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5214741 — ALUCHE"@es .
+<https://example.org/paseoverde/resource/Parque/6011574> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines del Arquitecto Ribera"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4998010> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4998010 — LUCERO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/7872635> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 7872635 — PEÑAGRANDE"@es .
+<https://example.org/paseoverde/resource/Parque/5983740> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Martalá-Dionisio Ridruejo"@es .
+<https://example.org/paseoverde/resource/Parque/6064773> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Begoña"@es .
+<https://example.org/paseoverde/resource/Parque/5992258> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Juan XXIII"@es .
+<https://example.org/paseoverde/resource/Parque/6030568> <http://www.w3.org/2000/01/rdf-schema#label> "Quinta de la Fuente del Berro"@es .
+<https://example.org/paseoverde/resource/Parque/6002086> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Santa Ana"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580439> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580439 — CANILLEJAS"@es .
+<https://example.org/paseoverde/resource/Parque/5997775> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Urpisa"@es .
+<https://example.org/paseoverde/resource/Parque/10965194> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Orlando Zapata Tamayo"@es .
+<https://example.org/paseoverde/resource/Parque/5995881> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Fuencarral"@es .
+<https://example.org/paseoverde/resource/Parque/5977653> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Campo de la Paloma"@es .
+<https://example.org/paseoverde/resource/Distrito/8> <http://www.w3.org/2000/01/rdf-schema#label> "FUENCARRAL-EL PARDO"@es .
+<https://example.org/paseoverde/resource/Parque/6010361> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines San Francisco el Grande"@es .
+<https://example.org/paseoverde/resource/Parque/5997881> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Vallecas Villa"@es .
+<https://example.org/paseoverde/resource/Parque/5968415> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Alfonso XIII"@es .
+<https://example.org/paseoverde/resource/Parque/5996843> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín de la Colonia Congosto"@es .
+<https://example.org/paseoverde/resource/Parque/5996408> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Fuentechica"@es .
+<https://example.org/paseoverde/resource/Parque/5966337> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Ventilla"@es .
+<https://example.org/paseoverde/resource/Distrito/18> <http://www.w3.org/2000/01/rdf-schema#label> "VILLA DE VALLECAS"@es .
+<https://example.org/paseoverde/resource/Parque/5965246> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de San Fernando"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996484> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996484 — VALLEHERMOSO"@es .
+<https://example.org/paseoverde/resource/Parque/5991690> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Paseo Marcelino Camacho"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580437> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580437 — ARCOS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3570072> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3570072 — VENTAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996554> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996554 — NUMANCIA"@es .
+<https://example.org/paseoverde/resource/Parque/10289409> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Alfredo Kraus"@es .
+<https://example.org/paseoverde/resource/Parque/5978133> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cerro del Tío Pío"@es .
+<https://example.org/paseoverde/resource/Parque/5983597> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Olof Palme"@es .
+<https://example.org/paseoverde/resource/Parque/6067949> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza de la Villa de París"@es .
+<https://example.org/paseoverde/resource/Parque/5998633> <http://www.w3.org/2000/01/rdf-schema#label> "Parque del Pueblo del Pardo"@es .
+<https://example.org/paseoverde/resource/Distrito/17> <http://www.w3.org/2000/01/rdf-schema#label> "VILLAVERDE"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003499> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003499 — VALDEACEDERAS"@es .
+<https://example.org/paseoverde/resource/Parque/5979417> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Ciudad de los Ángeles"@es .
+<https://example.org/paseoverde/resource/Parque/5978304> <http://www.w3.org/2000/01/rdf-schema#label> "Parque La Viña"@es .
+<https://example.org/paseoverde/resource/Parque/5983595> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Pradolongo"@es .
+<https://example.org/paseoverde/resource/Parque/5987347> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Rafael Finat"@es .
+<https://example.org/paseoverde/resource/Parque/5964328> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín del Maestro Padilla"@es .
+<https://example.org/paseoverde/resource/Distrito/20> <http://www.w3.org/2000/01/rdf-schema#label> "SAN BLAS-CANILLEJAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996495> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996495 — VISTA ALEGRE"@es .
+<https://example.org/paseoverde/resource/Parque/5991581> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Eugenia de Montijo"@es .
+<https://example.org/paseoverde/resource/Parque/6010975> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza de Oriente, Lepanto y Cabo Noval"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996498> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996498 — ORCASITAS"@es .
+<https://example.org/paseoverde/resource/Parque/5965620> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de Perón"@es .
+<https://example.org/paseoverde/resource/Distrito/7> <http://www.w3.org/2000/01/rdf-schema#label> "CHAMBERI"@es .
+<https://example.org/paseoverde/resource/Parque/6004232> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Villa Rosa-Paco Caño"@es .
+<https://example.org/paseoverde/resource/Parque/5986900> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Vicalvarada"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003497> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003497 — CASTILLEJOS"@es .
+<https://example.org/paseoverde/resource/Parque/5981460> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Dehesa Boyal"@es .
+<https://example.org/paseoverde/resource/Parque/5997450> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Santa Eugenia"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996524> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996524 — VALDEBERNARDO"@es .
+<https://example.org/paseoverde/resource/Parque/6081387> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Botánico de Pradolongo"@es .
+<https://example.org/paseoverde/resource/Parque/5963461> <http://www.w3.org/2000/01/rdf-schema#label> "Parque del Museo del Prado"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4991235> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4991235 — REJAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996531> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996531 — ANGELES"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996546> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996546 — CASCO HISTORICO DE VALLECAS"@es .
+<https://example.org/paseoverde/resource/Parque/5978156> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Soto de Entrevías"@es .
+<https://example.org/paseoverde/resource/Parque/6000510> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Peñagrande"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003496> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003496 — CUATRO CAMINOS"@es .
+<https://example.org/paseoverde/resource/Parque/12006175> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Montaña Templo de Debod"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5148516> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5148516 — PACIFICO"@es .
+<https://example.org/paseoverde/resource/Parque/5969105> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Berlín"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8781349> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8781349 — PUEBLO NUEVO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997300> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997300 — ALUCHE"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996591> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996591 — DELICIAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5005553> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5005553 — ALMENARA"@es .
+<https://example.org/paseoverde/resource/Parque/10966231> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Ramírez de Prado"@es .
+<https://example.org/paseoverde/resource/Parque/5982119> <http://www.w3.org/2000/01/rdf-schema#label> "Parque del Oeste"@es .
+<https://example.org/paseoverde/resource/Parque/5993155> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Arroyo Fresno - Tomás y Valiente"@es .
+<https://example.org/paseoverde/resource/Parque/5993732> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza de España"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997995> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997995 — VALDEZARZA"@es .
+<https://example.org/paseoverde/resource/Parque/6457128> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Alcalde Jesús Pérez Quijano"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996556> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996556 — PORTAZGO"@es .
+<https://example.org/paseoverde/resource/Parque/5984392> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Caramuel"@es .
+<https://example.org/paseoverde/resource/Distrito/14> <http://www.w3.org/2000/01/rdf-schema#label> "MORATALAZ"@es .
+<https://example.org/paseoverde/resource/Parque/5987416> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Casa de Campo"@es .
+<https://example.org/paseoverde/resource/Parque/5984464> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Cuña Verde de Latina"@es .
+<https://example.org/paseoverde/resource/Distrito/1> <http://www.w3.org/2000/01/rdf-schema#label> "CENTRO"@es .
+<https://example.org/paseoverde/resource/Parque/5962985> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Anunciación"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996551> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996551 — FONTARRON"@es .
+<https://example.org/paseoverde/resource/AreaCanina/7872577> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 7872577 — VALVERDE"@es .
+<https://example.org/paseoverde/resource/Parque/5995181> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de los Tilos"@es .
+<https://example.org/paseoverde/resource/Parque/5979823> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Plata y Castañar"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003208> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003208 — PEÑAGRANDE"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997996> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997996 — VALDEZARZA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996643> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996643 — ACACIAS"@es .
+<https://example.org/paseoverde/resource/Parque/6010393> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Breogán"@es .
+<https://example.org/paseoverde/resource/Parque/5981149> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín el Torero"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5107681> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5107681 — FONTARRON"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996533> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996533 — VISTA ALEGRE"@es .
+<https://example.org/paseoverde/resource/Parque/5979932> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Arroyo Fontarrón"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996550> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996550 — PAVONES"@es .
+<https://example.org/paseoverde/resource/Parque/5982306> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Avenida de Portugal"@es .
+<https://example.org/paseoverde/resource/Parque/5963151> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza de Olavide"@es .
+<https://example.org/paseoverde/resource/Distrito/16> <http://www.w3.org/2000/01/rdf-schema#label> "HORTALEZA"@es .
+<https://example.org/paseoverde/resource/Parque/5999142> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Alcazaba"@es .
+<https://example.org/paseoverde/resource/Parque/5992502> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Bombilla"@es .
+<https://example.org/paseoverde/resource/Parque/5998367> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Norte - Carmen Tagle"@es .
+<https://example.org/paseoverde/resource/Parque/5979033> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Entrevías Forestal"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996500> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996500 — BUENAVISTA"@es .
+<https://example.org/paseoverde/resource/Parque/5991086> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Biosaludable"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996540> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996540 — PUERTA BONITA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003681> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003681 — ALMENARA"@es .
+<https://example.org/paseoverde/resource/Distrito/15> <http://www.w3.org/2000/01/rdf-schema#label> "CIUDAD LINEAL"@es .
+<https://example.org/paseoverde/resource/Parque/5968930> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Félix Rodríguez de la Fuente"@es .
+<https://example.org/paseoverde/resource/Parque/6076087> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines del Doctor Fleming"@es .
+<https://example.org/paseoverde/resource/Parque/5965200> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de las Delicias"@es .
+<https://example.org/paseoverde/resource/Distrito/11> <http://www.w3.org/2000/01/rdf-schema#label> "CARABANCHEL"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8779927> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8779927 — ABRANTES"@es .
+<https://example.org/paseoverde/resource/Parque/5978478> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Entrevías Urbano"@es .
+<https://example.org/paseoverde/resource/Parque/5989658> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de San Isidro"@es .
+<https://example.org/paseoverde/resource/Parque/5982718> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cerro Almodóvar"@es .
+<https://example.org/paseoverde/resource/Parque/5963709> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín de Embajadores M-30"@es .
+<https://example.org/paseoverde/resource/Parque/5985975> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Plaza Chozas de Canales"@es .
+<https://example.org/paseoverde/resource/Parque/6010395> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Sancho Dávila"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997994> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997994 — VALDEMARIN"@es .
+<https://example.org/paseoverde/resource/Parque/5990397> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Santa Rita"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3575536> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3575536 — PIOVERA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580441> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580441 — ROSAS"@es .
+<https://example.org/paseoverde/resource/Parque/10966289> <http://www.w3.org/2000/01/rdf-schema#label> "Plaza de Murillo"@es .
+<https://example.org/paseoverde/resource/Parque/5989182> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Salvador Allende"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5005554> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5005554 — VALDEACEDERAS"@es .
+<https://example.org/paseoverde/resource/Parque/6009920> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Eva Duarte"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996516> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996516 — CASCO HISTORICO DE VICALVARO"@es .
+<https://example.org/paseoverde/resource/Parque/50265055> <http://www.w3.org/2000/01/rdf-schema#label> "Bosque de los Abrazos Perdidos"@es .
+<https://example.org/paseoverde/resource/Parque/5981891> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín del Templo de Debod"@es .
+<https://example.org/paseoverde/resource/Parque/6009972> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Cuesta de la Vega"@es .
+<https://example.org/paseoverde/resource/Parque/6003963> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Manoteras"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3570070> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3570070 — VENTAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4991255> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4991255 — REJAS"@es .
+<https://example.org/paseoverde/resource/Distrito/9> <http://www.w3.org/2000/01/rdf-schema#label> "MONCLOA-ARAVACA"@es .
+<https://example.org/paseoverde/resource/Parque/7767308> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Gavia"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997200> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997200 — GUINDALERA"@es .
+<https://example.org/paseoverde/resource/Parque/6457169> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cuña Verde de Vicálvaro. Zona A"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996526> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996526 — ZOFIO"@es .
+<https://example.org/paseoverde/resource/Parque/11040880> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Juan de la Cosa"@es .
+<https://example.org/paseoverde/resource/Parque/5965967> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Basílica"@es .
+<https://example.org/paseoverde/resource/Parque/5965953> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Mirador de Tierno Galván"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996530> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996530 — VILLAVERDE ALTO - CASCO HISTORICO DE VILLAVERDE"@es .
+<https://example.org/paseoverde/resource/Parque/5995933> <http://www.w3.org/2000/01/rdf-schema#label> "Parque San Juan Bautista"@es .
+<https://example.org/paseoverde/resource/Parque/5981072> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Alzola"@es .
+<https://example.org/paseoverde/resource/Parque/5981830> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Huerta del Obispo."@es .
+<https://example.org/paseoverde/resource/Parque/5995661> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Pinar de la Elipa"@es .
+<https://example.org/paseoverde/resource/Parque/5997538> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín del Paseo Federico García Lorca"@es .
+<https://example.org/paseoverde/resource/Parque/5991699> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cuesta del Galbán"@es .
+<https://example.org/paseoverde/resource/Parque/50221073> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Huerta de la Salud"@es .
+<https://example.org/paseoverde/resource/Parque/6011700> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Glorieta de Azorín"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580436> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580436 — ARCOS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003417> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003417 — ARAPILES"@es .
+<https://example.org/paseoverde/resource/Distrito/6> <http://www.w3.org/2000/01/rdf-schema#label> "TETUAN"@es .
+<https://example.org/paseoverde/resource/Parque/5985750> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Quinta de los Molinos"@es .
+<https://example.org/paseoverde/resource/Distrito/4> <http://www.w3.org/2000/01/rdf-schema#label> "SALAMANCA"@es .
+<https://example.org/paseoverde/resource/Parque/5963981> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Enrique Herreros"@es .
+<https://example.org/paseoverde/resource/Parque/5982998> <http://www.w3.org/2000/01/rdf-schema#label> "Parque General Fanjul - Santa Margarita"@es .
+<https://example.org/paseoverde/resource/Parque/6011067> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín de Larra"@es .
+<https://example.org/paseoverde/resource/Parque/5985636> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Arquitecto Antonio Palacios"@es .
+<https://example.org/paseoverde/resource/Parque/5965331> <http://www.w3.org/2000/01/rdf-schema#label> "Parque del Bronce"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8799966> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8799966 — CORRALEJOS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996549> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996549 — MARROQUINA"@es .
+<https://example.org/paseoverde/resource/Parque/5964601> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Fachada Pirámides I"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3575532> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3575532 — APOSTOL SANTIAGO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996553> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996553 — PAVONES"@es .
+<https://example.org/paseoverde/resource/AreaCanina/6293496> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 6293496 — REJAS"@es .
+<https://example.org/paseoverde/resource/Parque/5996223> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Juan Pablo II"@es .
+<https://example.org/paseoverde/resource/Parque/5983786> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Vandel"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996523> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996523 — VALDEBERNARDO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3569403> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3569403 — LA CONCEPCIÓN"@es .
+<https://example.org/paseoverde/resource/Parque/5978380> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Cuña Verde de O´Donnell"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996493> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996493 — ORCASITAS"@es .
+<https://example.org/paseoverde/resource/Parque/5994520> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Antonio Pirala"@es .
+<https://example.org/paseoverde/resource/Parque/5993604> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Almansa"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996522> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996522 — CASCO HISTORICO DE VICALVARO"@es .
+<https://example.org/paseoverde/resource/Distrito/12> <http://www.w3.org/2000/01/rdf-schema#label> "USERA"@es .
+<https://example.org/paseoverde/resource/Parque/5983453> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Segura"@es .
+<https://example.org/paseoverde/resource/Parque/6028007> <http://www.w3.org/2000/01/rdf-schema#label> "Vivero municipal de Migas Calientes"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5203827> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5203827 — ARAVACA"@es .
+<https://example.org/paseoverde/resource/Parque/6004533> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Hortaleza"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3575535> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3575535 — VALDEFUENTES"@es .
+<https://example.org/paseoverde/resource/Parque/10966448> <http://www.w3.org/2000/01/rdf-schema#label> "Plaza Mayor de Barajas"@es .
+<https://example.org/paseoverde/resource/Parque/5964519> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de Andrés Saborit"@es .
+<https://example.org/paseoverde/resource/Parque/11040844> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Volatería"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580432> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580432 — REJAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5003319> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5003319 — AGUILAS"@es .
+<https://example.org/paseoverde/resource/Distrito/3> <http://www.w3.org/2000/01/rdf-schema#label> "RETIRO"@es .
+<https://example.org/paseoverde/resource/Parque/5993167> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de La Rinconada"@es .
+<https://example.org/paseoverde/resource/Parque/6004296> <http://www.w3.org/2000/01/rdf-schema#label> "Palacio de Cristal de la Arganzuela: Invernadero"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3569404> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3569404 — QUINTANA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4998041> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4998041 — ESTRELLA"@es .
+<https://example.org/paseoverde/resource/Parque/5985083> <http://www.w3.org/2000/01/rdf-schema#label> "Parque San Blas - El Paraíso"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8799996> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8799996 — PAVONES"@es .
+<https://example.org/paseoverde/resource/Parque/6006849> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Pinar de Barajas"@es .
+<https://example.org/paseoverde/resource/Parque/5896013> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de El Buen Retiro"@es .
+<https://example.org/paseoverde/resource/Parque/10554813> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Forestal Fuente Carrantona"@es .
+<https://example.org/paseoverde/resource/Parque/5964911> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza Conde del Valle de Suchil"@es .
+<https://example.org/paseoverde/resource/Parque/6006578> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Mirador de las Cárcavas"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996525> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996525 — VALDEBERNARDO"@es .
+<https://example.org/paseoverde/resource/Parque/5984172> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Aluche"@es .
+<https://example.org/paseoverde/resource/Parque/5995399> <http://www.w3.org/2000/01/rdf-schema#label> "Parque El Cedral"@es .
+<https://example.org/paseoverde/resource/Parque/5964859> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Doña Concha Piquer"@es .
+<https://example.org/paseoverde/resource/Parque/5993103> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Francos Rodríguez"@es .
+<https://example.org/paseoverde/resource/Parque/5986841> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Plaza Colonia Oroquieta"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996676> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996676 — PALOS DE LA FRONTERA"@es .
+<https://example.org/paseoverde/resource/Parque/5977748> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Lineal de Palomeras"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4998023> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4998023 — PUERTA DEL ANGEL"@es .
+<https://example.org/paseoverde/resource/Parque/50347224> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Lineal Manolito Gafotas"@es .
+<https://example.org/paseoverde/resource/Parque/6003192> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Valle de Enmedio"@es .
+<https://example.org/paseoverde/resource/Distrito/10> <http://www.w3.org/2000/01/rdf-schema#label> "LATINA"@es .
+<https://example.org/paseoverde/resource/Parque/5986859> <http://www.w3.org/2000/01/rdf-schema#label> "El Capricho de la Alameda Osuna"@es .
+<https://example.org/paseoverde/resource/Parque/5979527> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de José Luis Jiménez Manso"@es .
+<https://example.org/paseoverde/resource/Parque/5981476> <http://www.w3.org/2000/01/rdf-schema#label> "Parque El Cruce"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5214761> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5214761 — LEGAZPI"@es .
+<https://example.org/paseoverde/resource/Parque/10984428> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de Gloria Fuertes"@es .
+<https://example.org/paseoverde/resource/Parque/6007791> <http://www.w3.org/2000/01/rdf-schema#label> "Área Forestal de Tres Cantos"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996519> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996519 — CASCO HISTORICO DE VICALVARO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3570073> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3570073 — COSTILLARES"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5000253> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5000253 — AGUILAS"@es .
+<https://example.org/paseoverde/resource/Parque/5981878> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Virgen de la Esperanza"@es .
+<https://example.org/paseoverde/resource/Parque/5963936> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Martin Luther King"@es .
+<https://example.org/paseoverde/resource/Parque/5979865> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de la Amistad"@es .
+<https://example.org/paseoverde/resource/Parque/5918577> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Las Cruces"@es .
+<https://example.org/paseoverde/resource/Parque/10706071> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Forestal Julio Alguacil Gómez"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3569057> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3569057 — CASCO HISTORICO DE BARAJAS"@es .
+<https://example.org/paseoverde/resource/Distrito/13> <http://www.w3.org/2000/01/rdf-schema#label> "PUENTE DE VALLECAS"@es .
+<https://example.org/paseoverde/resource/Parque/5994901> <http://www.w3.org/2000/01/rdf-schema#label> "Parque El Calero"@es .
+<https://example.org/paseoverde/resource/Parque/6451513> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Alcalde Agustín San José"@es .
+<https://example.org/paseoverde/resource/Parque/5984737> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Ladera de los Almendros"@es .
+<https://example.org/paseoverde/resource/Parque/5984224> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Cuña Verde de Vicálvaro. Zona B"@es .
+<https://example.org/paseoverde/resource/Parque/5963489> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines de la Plaza de Chamberí"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996536> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996536 — SAN ISIDRO"@es .
+<https://example.org/paseoverde/resource/Parque/5996759> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Gabriela Mistral"@es .
+<https://example.org/paseoverde/resource/Parque/6011769> <http://www.w3.org/2000/01/rdf-schema#label> "Jardines del Príncipe de Anglona"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997993> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997993 — ARAVACA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996529> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996529 — LOS ROSALES"@es .
+<https://example.org/paseoverde/resource/AreaCanina/5214758> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 5214758 — CIUDAD UNIVERSITARIA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/7243273> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 7243273 — VALLEHERMOSO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4998011> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4998011 — ADELFAS"@es .
+<https://example.org/paseoverde/resource/Parque/5996070> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Fuentelarreina"@es .
+<https://example.org/paseoverde/resource/Parque/50195641> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Campo del Toro"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996514> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996514 — VALDERRIVAS"@es .
+<https://example.org/paseoverde/resource/Parque/5983593> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Mujeres de Orcasitas"@es .
+<https://example.org/paseoverde/resource/Distrito/19> <http://www.w3.org/2000/01/rdf-schema#label> "VICALVARO"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996586> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996586 — LEGAZPI"@es .
+<https://example.org/paseoverde/resource/Parque/10984411> <http://www.w3.org/2000/01/rdf-schema#label> "Plaza de la Lealtad"@es .
+<https://example.org/paseoverde/resource/Parque/7923966> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Forestal de Valdebebas-Felipe VI y Parque Princesa Leonor"@es .
+<https://example.org/paseoverde/resource/Parque/5986948> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Este de Valdebernardo"@es .
+<https://example.org/paseoverde/resource/Distrito/2> <http://www.w3.org/2000/01/rdf-schema#label> "ARGANZUELA"@es .
+<https://example.org/paseoverde/resource/Parque/5978254> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Payaso Fofó"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996547> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996547 — CASCO HISTORICO DE VALLECAS"@es .
+<https://example.org/paseoverde/resource/Parque/5986854> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Comillas"@es .
+<https://example.org/paseoverde/resource/Parque/6126515> <http://www.w3.org/2000/01/rdf-schema#label> "Zona verde C/ Fresnedillas"@es .
+<https://example.org/paseoverde/resource/Parque/6448176> <http://www.w3.org/2000/01/rdf-schema#label> "Pinar Santa Eugenia"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4997999> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4997999 — ARAVACA"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996548> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996548 — VINATEROS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580434> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580434 — CANILLEJAS"@es .
+<https://example.org/paseoverde/resource/Parque/6005852> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de don David Pérez y don Miguel Ángel González"@es .
+<https://example.org/paseoverde/resource/Parque/6028009> <http://www.w3.org/2000/01/rdf-schema#label> "Vivero de la Casa de Campo"@es .
+<https://example.org/paseoverde/resource/Parque/5984659> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Canillejas"@es .
+<https://example.org/paseoverde/resource/AreaCanina/8775338> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 8775338 — BELLAS VISTAS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996575> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 4996575 — PALOMERAS SURESTE"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3580438> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3580438 — ARCOS"@es .
+<https://example.org/paseoverde/resource/AreaCanina/3570074> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 3570074 — PUEBLO NUEVO"@es .
+<https://example.org/paseoverde/resource/Parque/5965783> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Enrique Tierno Galván"@es .
+<https://example.org/paseoverde/resource/Parque/5986764> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Amós Acero"@es .
+<https://example.org/paseoverde/resource/Parque/6010978> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín Palacio O'Reilly"@es .
+<https://example.org/paseoverde/resource/Parque/5967788> <http://www.w3.org/2000/01/rdf-schema#label> "Jardín de las Bellas Artes"@es .
+<https://example.org/paseoverde/resource/AreaCanina/7163446> <http://www.w3.org/2000/01/rdf-schema#label> "Área canina 7163446 — VALLEHERMOSO"@es .
+<https://example.org/paseoverde/resource/Parque/5983153> <http://www.w3.org/2000/01/rdf-schema#label> "Parque Barrio Las Musas"@es .
+<https://example.org/paseoverde/resource/Parque/6009741> <http://www.w3.org/2000/01/rdf-schema#label> "Parque de Atenas"@es .
+<https://example.org/paseoverde/resource/AreaCanina/4996528> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/AreaCanina/3569404> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/6457255> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/5237097> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5978156> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/4996547> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/6004232> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/8799996> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/6007525> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/4996559> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5977882> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5984464> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5978133> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/4996531> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5986764> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/4996521> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4996591> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/4996597> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/5969105> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5963981> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/AreaCanina/8799654> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/6011090> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/AreaCanina/3580437> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5993103> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/6011574> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/6011700> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5963656> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/4996497> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/AreaCanina/4997171> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/AreaCanina/4996562> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/4997902> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/4996495> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/6010463> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/5983786> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/6028007> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5964328> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/3580438> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/4996676> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/10965194> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/AreaCanina/4996500> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/4996529> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5993155> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5963489> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/5978923> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/3570072> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/10289409> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5962990> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/10966231> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/4996523> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4997996> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5995523> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/6004533> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5982998> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5980782> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/AreaCanina/5003499> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5994605> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/50265055> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/4996524> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/7872635> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5991419> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/3575536> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/4997300> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5983740> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/AreaCanina/4996643> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/4997032> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/7243273> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/5992721> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/4997993> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/6000510> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/6064773> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/3570073> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/5991581> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5979527> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5986186> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5965719> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/50347224> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/3569057> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/Parque/5987347> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5978254> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/6003963> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/5003417> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/5987787> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/6002086> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/6451784> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4996550> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5986948> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/3570070> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/5979823> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5967788> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5992569> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5965953> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/8779927> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5997881> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/AreaCanina/3575539> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/3580434> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/4996530> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/50221073> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/5214761> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/5999142> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5981476> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/10966448> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/Parque/5985083> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/3575532> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5964601> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/6451513> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/5982087> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/6457128> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/6004296> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/5966148> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/AreaCanina/4996520> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/5987416> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/5214758> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/10966289> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/4996493> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5985975> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/6007791> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/3575535> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5982306> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5983597> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5986854> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5966334> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/6081387> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/AreaCanina/4998010> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5991086> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/Parque/5978380> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/7923966> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/7872577> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5984659> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/12006175> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5981830> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5989182> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/4997212> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/AreaCanina/8799966> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/Parque/5992502> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5977653> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5997538> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/AreaCanina/5003208> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/5005553> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/AreaCanina/5203827> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5896013> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/Parque/6028009> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/5214741> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/5963936> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/4996484> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/AreaCanina/4996498> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5991699> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5985750> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/6003192> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/6011769> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5978304> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/6030568> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/6028228> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/4996533> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5977748> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5981878> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/6010361> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5963115> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/5993732> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5992258> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/4997227> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/AreaCanina/4991255> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5989658> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5995661> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/AreaCanina/8775338> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/AreaCanina/4996540> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5995181> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/5966337> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/AreaCanina/3580440> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/7163446> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/6005852> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/6009920> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/AreaCanina/5003496> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5996759> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/3570074> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/AreaCanina/4996525> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/5983595> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5983153> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/6010978> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5998633> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5993167> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/4996519> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4996986> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/5107681> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5965967> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5998367> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/4996586> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/4998023> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/AreaCanina/4996522> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/5979417> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/6006849> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/6448176> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4996536> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/4996546> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/11040844> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/8781349> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/5965331> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/5964911> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/AreaCanina/5003681> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5986900> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/5000253> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/AreaCanina/5003319> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/AreaCanina/4996526> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5965543> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/6009741> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5996223> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/AreaCanina/4998011> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/4991235> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5984224> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/10984428> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5918577> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5991690> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/6009972> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/AreaCanina/4996553> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/6010175> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5983453> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/6076087> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5995933> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/AreaCanina/4996549> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/AreaCanina/3580436> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/6024739> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/5003497> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5994901> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/5990633> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5963151> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/AreaCanina/5148516> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/Parque/6011067> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5979865> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5997754> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/AreaCanina/4997995> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5965620> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5986859> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/AreaCanina/4996556> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/6457169> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/7872575> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5965200> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/6126515> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5986841> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/5987289> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/5984552> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/6009708> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/6010975> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/AreaCanina/5003458> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/AreaCanina/4996551> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5997450> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/5995399> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/AreaCanina/5005554> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/50195641> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/4997200> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/10703881> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/5183029> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5982119> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/6006578> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/6012426> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5990397> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5995076> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/6010395> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/5994520> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/AreaCanina/4996514> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4997999> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5996421> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5987836> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/21> .
+<https://example.org/paseoverde/resource/Parque/5962985> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/Parque/5993604> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/4998041> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/AreaCanina/3569403> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/6010393> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/6002643> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5968930> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/AreaCanina/4996578> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/AreaCanina/4996537> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/11> .
+<https://example.org/paseoverde/resource/Parque/5991635> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/AreaCanina/3580432> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/7767308> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/5984737> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/Parque/10984411> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/3> .
+<https://example.org/paseoverde/resource/Parque/5964519> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/AreaCanina/4996554> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5965783> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/Parque/5995330> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/10554813> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/AreaCanina/3580441> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5996070> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5963709> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/5211510> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/6> .
+<https://example.org/paseoverde/resource/Parque/5979932> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5984172> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/AreaCanina/3580439> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5981149> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5965246> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5968415> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/Parque/5981460> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/17> .
+<https://example.org/paseoverde/resource/Parque/6070995> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/4> .
+<https://example.org/paseoverde/resource/Parque/5994445> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5978478> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5983593> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5997775> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/50215260> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/16> .
+<https://example.org/paseoverde/resource/Parque/5995881> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5979033> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/Parque/5982718> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/AreaCanina/6293496> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/4996548> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5981072> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/12> .
+<https://example.org/paseoverde/resource/Parque/5995455> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/15> .
+<https://example.org/paseoverde/resource/Parque/6067949> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/1> .
+<https://example.org/paseoverde/resource/Parque/5984392> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/10> .
+<https://example.org/paseoverde/resource/Parque/11040880> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/5> .
+<https://example.org/paseoverde/resource/AreaCanina/5003407> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/7> .
+<https://example.org/paseoverde/resource/Parque/5985636> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/AreaCanina/4997994> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5981891> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/9> .
+<https://example.org/paseoverde/resource/Parque/5981170> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/14> .
+<https://example.org/paseoverde/resource/Parque/5996408> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/8> .
+<https://example.org/paseoverde/resource/Parque/5996843> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/18> .
+<https://example.org/paseoverde/resource/Parque/7642234> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/20> .
+<https://example.org/paseoverde/resource/Parque/5964859> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/2> .
+<https://example.org/paseoverde/resource/AreaCanina/4996516> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/19> .
+<https://example.org/paseoverde/resource/AreaCanina/4996575> <https://example.org/paseoverde/ontology/PaseoVerde#enDistrito> <https://example.org/paseoverde/resource/Distrito/13> .
+<https://example.org/paseoverde/resource/AreaCanina/8799966> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "9"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4998011> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003497> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5148516> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997993> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580434> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997994> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/8781349> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997999> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996556> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003681> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580437> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/7872635> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996643> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3570070> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4998023> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996500> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003208> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996525> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996514> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5183029> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "13"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/8779927> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "10"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997902> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580439> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997200> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3569403> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "23"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996554> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996493> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "12"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997212> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996521> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3570074> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996986> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5005554> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003407> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "7"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4998041> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996528> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996575> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996497> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996578> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5214761> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "14"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996676> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580438> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580440> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5000253> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996522> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996546> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997996> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3575536> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "12"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996591> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3570073> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "13"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/8799654> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "9"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997300> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997032> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996519> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4991235> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "5"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/8775338> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996495> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003499> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5203827> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996586> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003496> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3570072> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996530> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4991255> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "7"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996498> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "11"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/7163446> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996550> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996562> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996533> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003319> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996536> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580436> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/7872575> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5211510> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "14"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996484> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3575532> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997171> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996547> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996520> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/8799996> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "13"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003417> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996559> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "18"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996549> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "15"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996529> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997995> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4997227> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580441> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/7872577> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996523> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3575539> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996537> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996524> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996516> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996548> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3575535> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4998010> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996540> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5003458> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996597> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996553> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/7243273> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3569404> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "18"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996551> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3569057> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5214758> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "12"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/3580432> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996526> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "23"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/6293496> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5214741> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "15"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/4996531> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5237097> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "4"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5005553> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://example.org/paseoverde/resource/AreaCanina/5107681> <https://example.org/paseoverde/ontology/PaseoVerde#numeroElementos> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .

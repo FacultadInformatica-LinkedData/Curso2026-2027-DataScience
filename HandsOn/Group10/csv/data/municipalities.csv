@@ -1,0 +1,591 @@
+municipio_slug,provincia_slug,label
+Avila,Avila,Ávila
+Burgos,Burgos,Burgos
+Astorga,Leon,Astorga
+Leon,Leon,León
+Palencia,Palencia,Palencia
+CiudadRodrigo,Salamanca,Ciudad Rodrigo
+Salamanca,Salamanca,Salamanca
+Segovia,Segovia,Segovia
+Soria,Soria,Soria
+BurgoDeOsmaCiudadDeOsma,Soria,Burgo de Osma-Ciudad de Osma
+Valladolid,Valladolid,Valladolid
+Zamora,Zamora,Zamora
+Candeleda,Avila,Candeleda
+Munogalindo,Avila,Muñogalindo
+OjosAlbos,Avila,Ojos-Albos
+Sanchorreja,Avila,Sanchorreja
+CiruelosDeCervera,Burgos,Ciruelos de Cervera
+CondadoDeTrevino,Burgos,Condado de Treviño
+Humada,Burgos,Humada
+MambrillasDeLara,Burgos,Mambrillas de Lara
+QuintanarDeLaSierra,Burgos,Quintanar de la Sierra
+Tardajos,Burgos,Tardajos
+ValleDeSedano,Burgos,Valle de Sedano
+ValleDeLosa,Burgos,Valle de Losa
+Castrocontrigo,Leon,Castrocontrigo
+CebronesDelRio,Leon,Cebrones del Río
+Toreno,Leon,Toreno
+Barjas,Leon,Barjas
+VegaDeEspinareda,Leon,Vega de Espinareda
+Villaquilambre,Leon,Villaquilambre
+Villaturiel,Leon,Villaturiel
+LaAlberca,Salamanca,La Alberca
+DoninosDeSalamanca,Salamanca,Doñinos de Salamanca
+NavarredondaDeLaRinconada,Salamanca,Navarredonda de la Rinconada
+Valero,Salamanca,Valero
+Vilvestre,Salamanca,Vilvestre
+Fuentearmegil,Soria,Fuentearmegil
+Golmayo,Soria,Golmayo
+MontejoDeTiermes,Soria,Montejo de Tiermes
+RiosecoDeSoria,Soria,Rioseco de Soria
+SantaMariaDeHuerta,Soria,Santa María de Huerta
+Ucero,Soria,Ucero
+Molacillos,Zamora,Molacillos
+Mombuey,Zamora,Mombuey
+MoreruelaDeTabara,Zamora,Moreruela de Tábara
+Trabazos,Zamora,Trabazos
+RabanoDeAliste,Zamora,Rábano de Aliste
+Cardenosa,Avila,Cardeñosa
+CuevasDelValle,Avila,Cuevas del Valle
+Niharra,Avila,Niharra
+Solosancho,Avila,Solosancho
+SargentesDeLaLora,Burgos,Sargentes de la Lora
+Valdeande,Burgos,Valdeande
+HuertaDeRey,Burgos,Huerta de Rey
+Roa,Burgos,Roa
+BanosDeValdearados,Burgos,Baños de Valdearados
+Sotresgudo,Burgos,Sotresgudo
+Cacabelos,Leon,Cacabelos
+Villasabariego,Leon,Villasabariego
+Peranzanes,Leon,Peranzanes
+HerreraDePisuerga,Palencia,Herrera de Pisuerga
+CervatosDeLaCueza,Palencia,Cervatos de la Cueza
+PomarDeValdivia,Palencia,Pomar de Valdivia
+OsornoLaMayor,Palencia,Osorno la Mayor
+AguilarDeCampoo,Palencia,Aguilar de Campoo
+ElCabaco,Salamanca,El Cabaco
+Saldeana,Salamanca,Saldeana
+Galisancho,Salamanca,Galisancho
+CalzadaDeDonDiego,Salamanca,Calzada de Don Diego
+GejueloDelBarro,Salamanca,Gejuelo del Barro
+AldeaviejaDeTormes,Salamanca,Aldeavieja de Tormes
+Fuenteguinaldo,Salamanca,Fuenteguinaldo
+Zamarra,Salamanca,Zamarra
+YeclaDeYeltes,Salamanca,Yecla de Yeltes
+Sepulveda,Segovia,Sepúlveda
+Bernardos,Segovia,Bernardos
+Coca,Segovia,Coca
+Aguilafuente,Segovia,Aguilafuente
+DomingoGarcia,Segovia,Domingo García
+Almarza,Soria,Almarza
+MinoDeMedinaceli,Soria,Miño de Medinaceli
+QuintanaRedonda,Soria,Quintana Redonda
+Suellacabras,Soria,Suellacabras
+Penafiel,Valladolid,Peñafiel
+VillalbaDeLosAlcores,Valladolid,Villalba de los Alcores
+BecillaDeValderaduey,Valladolid,Becilla de Valderaduey
+AlmenaraDeAdaja,Valladolid,Almenara de Adaja
+Granucillo,Zamora,Granucillo
+SantibanezDeVidriales,Zamora,Santibáñez de Vidriales
+SanCebrianDeCastro,Zamora,San Cebrián de Castro
+Villalazan,Zamora,Villalazán
+ManganesesDeLaPolvorosa,Zamora,Manganeses de la Polvorosa
+Arrabalde,Zamora,Arrabalde
+Toro,Zamora,Toro
+VillardieguaDeLaRibera,Zamora,Villardiegua de la Ribera
+MerindadDeSotoscueva,Burgos,Merindad de Sotoscueva
+Pradena,Segovia,Prádena
+Olvega,Soria,Ólvega
+VillarDelRio,Soria,Villar del Río
+Lumbrales,Salamanca,Lumbrales
+RegumielDeLaSierra,Burgos,Regumiel de la Sierra
+CerveraDePisuerga,Palencia,Cervera de Pisuerga
+Fuentiduena,Segovia,Fuentidueña
+CamarzanaDeTera,Zamora,Camarzana de Tera
+FigueruelaDeArriba,Zamora,Figueruela de Arriba
+Lubian,Zamora,Lubián
+Madridanos,Zamora,Madridanos
+ManzanalDeArriba,Zamora,Manzanal de Arriba
+Hortiguela,Burgos,Hortigüela
+Sangarcia,Segovia,Sangarcía
+Valdeprados,Segovia,Valdeprados
+Agreda,Soria,Ágreda
+Aldealpozo,Soria,Aldealpozo
+Almazan,Soria,Almazán
+ArcosDeJalon,Soria,Arcos de Jalón
+HinojosaDelCampo,Soria,Hinojosa del Campo
+Medinaceli,Soria,Medinaceli
+LaRibaDeEscalote,Soria,La Riba de Escalote
+SanEstebanDeGormaz,Soria,San Esteban de Gormaz
+Trevago,Soria,Trévago
+FuenteElSol,Valladolid,Fuente el Sol
+MedinaDeRioseco,Valladolid,Medina de Rioseco
+CarrionDeLosCondes,Palencia,Carrión de los Condes
+Castromonte,Valladolid,Castromonte
+Ampudia,Palencia,Ampudia
+MedinaDelCampo,Valladolid,Medina del Campo
+Simancas,Valladolid,Simancas
+Fromista,Palencia,Frómista
+MadrigalDeLasAltasTorres,Avila,Madrigal de las Altas Torres
+ElTiemblo,Avila,El Tiemblo
+Ona,Burgos,Oña
+BarriosDeColina,Burgos,Barrios de Colina
+CastrilloDelVal,Burgos,Castrillo del Val
+SantoDomingoDeSilos,Burgos,Santo Domingo de Silos
+LaVidYBarrios,Burgos,La Vid y Barrios
+Carracedelo,Leon,Carracedelo
+Carrizo,Leon,Carrizo
+Ponferrada,Leon,Ponferrada
+Gradefes,Leon,Gradefes
+Tordesillas,Valladolid,Tordesillas
+AlbaDeTormes,Salamanca,Alba de Tormes
+SantaMariaLaRealDeNieva,Segovia,Santa María la Real de Nieva
+SardonDeDuero,Valladolid,Sardón de Duero
+ValbuenaDeDuero,Valladolid,Valbuena de Duero
+GranjaDeMoreruela,Zamora,Granja de Moreruela
+Galende,Zamora,Galende
+Cuellar,Segovia,Cuéllar
+Caltojar,Soria,Caltojar
+Benavente,Zamora,Benavente
+BerlangaDeDuero,Soria,Berlanga de Duero
+SanIldefonso,Segovia,San Ildefonso
+Garray,Soria,Garray
+Sasamon,Burgos,Sasamón
+ElBarcoDeAvila,Avila,El Barco de Ávila
+OlmosDeOjeda,Palencia,Olmos de Ojeda
+OlivaresDeDuero,Valladolid,Olivares de Duero
+ValleDeMena,Burgos,Valle de Mena
+PueblaDeSanabria,Zamora,Puebla de Sanabria
+SantaMariaDelCampo,Burgos,Santa María del Campo
+ArenasDeSanPedro,Avila,Arenas de San Pedro
+RebolledoDeLaTorre,Burgos,Rebolledo de la Torre
+LaPernia,Palencia,La Pernía
+VillafrancaDelBierzo,Leon,Villafranca del Bierzo
+AldeaDelObispo,Salamanca,Aldea del Obispo
+Orejana,Segovia,Orejana
+Sahagun,Leon,Sahagún
+Portillo,Valladolid,Portillo
+Villamanin,Leon,Villamanín
+Mombeltran,Avila,Mombeltrán
+Aldearrubia,Salamanca,Aldearrubia
+Lerma,Burgos,Lerma
+LasNavasDelMarques,Avila,Las Navas del Marqués
+VillagarciaDeCampos,Valladolid,Villagarcía de Campos
+Castrojeriz,Burgos,Castrojeriz
+Wamba,Valladolid,Wamba
+BarrueloDeSantullan,Palencia,Barruelo de Santullán
+Burgohondo,Avila,Burgohondo
+MedinaDePomar,Burgos,Medina de Pomar
+MoronDeAlmazan,Soria,Morón de Almazán
+FuentesDeValdepero,Palencia,Fuentes de Valdepero
+SanRomanDeHornija,Valladolid,San Román de Hornija
+Turegano,Segovia,Turégano
+ToralDeLosGuzmanes,Leon,Toral de los Guzmanes
+SantiagoDeLaPuebla,Salamanca,Santiago de la Puebla
+Iscar,Valladolid,Íscar
+PozueloDeLaOrden,Valladolid,Pozuelo de la Orden
+Bejar,Salamanca,Béjar
+SanCebrianDeMuda,Palencia,San Cebrián de Mudá
+Cremenes,Leon,Crémenes
+VillalcazarDeSirga,Palencia,Villalcázar de Sirga
+EncinasDeEsgueva,Valladolid,Encinas de Esgueva
+CondadoDeCastilnovo,Segovia,Condado de Castilnovo
+Penarandilla,Salamanca,Peñarandilla
+LaHiniesta,Zamora,La Hiniesta
+VillamurielDeCerrato,Palencia,Villamuriel de Cerrato
+Sarracin,Burgos,Sarracín
+ZarzuelaDelMonte,Segovia,Zarzuela del Monte
+SantaElenaDeJamuz,Leon,Santa Elena de Jamuz
+Gormaz,Soria,Gormaz
+FresnoElViejo,Valladolid,Fresno el Viejo
+MonzonDeCampos,Palencia,Monzón de Campos
+Villalonso,Zamora,Villalonso
+Fuensaldana,Valladolid,Fuensaldaña
+Villoria,Salamanca,Villoria
+AbarcaDeCampos,Palencia,Abarca de Campos
+Arevalo,Avila,Arévalo
+ArandaDeDuero,Burgos,Aranda de Duero
+Gajates,Salamanca,Gajates
+MontealegreDeCampos,Valladolid,Montealegre de Campos
+Covarrubias,Burgos,Covarrubias
+GumielDeIzan,Burgos,Gumiel de Izán
+Castronuno,Valladolid,Castronuño
+Oncala,Soria,Oncala
+Uruena,Valladolid,Urueña
+AlarDelRey,Palencia,Alar del Rey
+Torrelobaton,Valladolid,Torrelobatón
+TudelaDeDuero,Valladolid,Tudela de Duero
+PenarandaDeDuero,Burgos,Peñaranda de Duero
+AlmenarDeSoria,Soria,Almenar de Soria
+Vozmediano,Soria,Vozmediano
+SantibanezDeEcla,Palencia,Santibáñez de Ecla
+TorrecillaDeLaOrden,Valladolid,Torrecilla de la Orden
+Pedraza,Segovia,Pedraza
+GrajalDeCampos,Leon,Grajal de Campos
+Borobia,Soria,Borobia
+Olmedo,Valladolid,Olmedo
+MerindadDeValdivielso,Burgos,Merindad de Valdivielso
+MelgarDeTera,Zamora,Melgar de Tera
+CastrejonDeLaPena,Palencia,Castrejón de la Peña
+SanCebrianDeMazote,Valladolid,San Cebrián de Mazote
+VentaDeBanos,Palencia,Venta de Baños
+Pozalmuro,Soria,Pozalmuro
+Ledesma,Salamanca,Ledesma
+ElEspinar,Segovia,El Espinar
+PedrosilloDeAlba,Salamanca,Pedrosillo de Alba
+Arancon,Soria,Arancón
+MirandaDelCastanar,Salamanca,Miranda del Castañar
+Macotera,Salamanca,Macotera
+NavaDelRey,Valladolid,Nava del Rey
+VillalonDeCampos,Valladolid,Villalón de Campos
+Muriel,Valladolid,Muriel
+Frias,Burgos,Frías
+Villafuerte,Valladolid,Villafuerte
+OlmosDePenafiel,Valladolid,Olmos de Peñafiel
+TamaraDeCampos,Palencia,Támara de Campos
+Mahamud,Burgos,Mahamud
+Berberana,Burgos,Berberana
+VelillaDelRioCarrion,Palencia,Velilla del Río Carrión
+ValenciaDeDonJuan,Leon,Valencia de Don Juan
+Monleon,Salamanca,Monleón
+SanPedroDeLaNaveAlmendra,Zamora,San Pedro de la Nave-Almendra
+LaAdrada,Avila,La Adrada
+Alcazaren,Valladolid,Alcazarén
+Serrada,Valladolid,Serrada
+PalenciaDeNegrilla,Salamanca,Palencia de Negrilla
+CabezasDelVillar,Avila,Cabezas del Villar
+BonillaDeLaSierra,Avila,Bonilla de la Sierra
+EspinosaDeLosMonteros,Burgos,Espinosa de los Monteros
+ParedesDeNava,Palencia,Paredes de Nava
+Corcos,Valladolid,Corcos
+Pampliega,Burgos,Pampliega
+MonteagudoDeLasVicarias,Soria,Monteagudo de las Vicarías
+CuencaDeCampos,Valladolid,Cuenca de Campos
+Grijalba,Burgos,Grijalba
+MelgarDeFernamental,Burgos,Melgar de Fernamental
+BuenavistaDeValdavia,Palencia,Buenavista de Valdavia
+Villahoz,Burgos,Villahoz
+Briviesca,Burgos,Briviesca
+Caleruega,Burgos,Caleruega
+IbeasDeJuarros,Burgos,Ibeas de Juarros
+LagunaDeNegrillos,Leon,Laguna de Negrillos
+Becedas,Avila,Becedas
+CarrascalDelRio,Segovia,Carrascal del Río
+Corullon,Leon,Corullón
+PuenteDelCongosto,Salamanca,Puente del Congosto
+PozaDeLaSal,Burgos,Poza de la Sal
+VillamayorDeLosMontes,Burgos,Villamayor de los Montes
+Santoyo,Palencia,Santoyo
+MerindadDeRioUbierna,Burgos,Merindad de Río Ubierna
+Fontiveros,Avila,Fontiveros
+NarrosDeSalduena,Avila,Narros de Saldueña
+Piedrahita,Avila,Piedrahíta
+Valtajeros,Soria,Valtajeros
+ParamoDeBoedo,Palencia,Páramo de Boedo
+PriaranzaDelBierzo,Leon,Priaranza del Bierzo
+RivillaDeBarajas,Avila,Rivilla de Barajas
+SotilloDeLaRibera,Burgos,Sotillo de la Ribera
+Aldealsenor,Soria,Aldealseñor
+Matapozuelos,Valladolid,Matapozuelos
+Villalpando,Zamora,Villalpando
+MontemayorDelRio,Salamanca,Montemayor del Río
+SanEstebanDelValle,Avila,San Esteban del Valle
+Amusco,Palencia,Amusco
+LosBalbases,Burgos,Los Balbases
+MansillaDeLasMulas,Leon,Mansilla de las Mulas
+AguilarDeCampos,Valladolid,Aguilar de Campos
+SantaColombaDeSomoza,Leon,Santa Colomba de Somoza
+Congosto,Leon,Congosto
+MirandaDeEbro,Burgos,Miranda de Ebro
+BecerrilDeCampos,Palencia,Becerril de Campos
+Muda,Palencia,Mudá
+Balboa,Leon,Balboa
+Astudillo,Palencia,Astudillo
+Topas,Salamanca,Topas
+AvellanosaDeMuno,Burgos,Avellanosa de Muñó
+Rueda,Valladolid,Rueda
+Bercial,Segovia,Bercial
+PenaflorDeHornija,Valladolid,Peñaflor de Hornija
+AutilloDeCampos,Palencia,Autillo de Campos
+MonasterioDeRodilla,Burgos,Monasterio de Rodilla
+Torremormojon,Palencia,Torremormojón
+LosAusines,Burgos,Los Ausines
+MerindadDeValdeporres,Burgos,Merindad de Valdeporres
+HospitalDeOrbigo,Leon,Hospital de Órbigo
+Tabara,Zamora,Tábara
+BoadillaDelCamino,Palencia,Boadilla del Camino
+Sacramenia,Segovia,Sacramenia
+CocaDeAlba,Salamanca,Coca de Alba
+SantaGadeaDelCid,Burgos,Santa Gadea del Cid
+SanCebrianDeCampos,Palencia,San Cebrián de Campos
+Caracena,Soria,Caracena
+Noviercas,Soria,Noviercas
+Vizcainos,Burgos,Vizcaínos
+AlijaDelInfantado,Leon,Alija del Infantado
+Branosera,Palencia,Brañosera
+FuentesDeNava,Palencia,Fuentes de Nava
+Husillos,Palencia,Husillos
+Arcenillas,Zamora,Arcenillas
+Sequeros,Salamanca,Sequeros
+Alaejos,Valladolid,Alaejos
+SantaCruzDeBoedo,Palencia,Santa Cruz de Boedo
+Cisneros,Palencia,Cisneros
+BayubasDeAbajo,Soria,Bayubas de Abajo
+Villamanan,Leon,Villamañán
+CurielDeDuero,Valladolid,Curiel de Duero
+MontenegroDeCameros,Soria,Montenegro de Cameros
+BelverDeLosMontes,Zamora,Belver de los Montes
+Fermoselle,Zamora,Fermoselle
+VillanuevaDelCampo,Zamora,Villanueva del Campo
+SantibanezDelVal,Burgos,Santibáñez del Val
+Sotosalbos,Segovia,Sotosalbos
+Corrales,Zamora,Corrales
+Mironcillo,Avila,Mironcillo
+JaramilloDeLaFuente,Burgos,Jaramillo de la Fuente
+Torrecaballeros,Segovia,Torrecaballeros
+Revillarruz,Burgos,Revillarruz
+Cebreros,Avila,Cebreros
+Villegas,Burgos,Villegas
+Renieblas,Soria,Renieblas
+LaPueblaDeArganzon,Burgos,La Puebla de Arganzón
+PueblaDeLillo,Leon,Puebla de Lillo
+Villablino,Leon,Villablino
+SanFelicesDeLosGallegos,Salamanca,San Felices de los Gallegos
+Ameyugo,Burgos,Ameyugo
+Covaleda,Soria,Covaleda
+CastellanosDeMoriscos,Salamanca,Castellanos de Moriscos
+SanMartinDelCastanar,Salamanca,San Martín del Castañar
+VillarcayoDeMerindadDeCastillaLaVieja,Burgos,Villarcayo de Merindad de Castilla la Vieja
+Adanero,Avila,Adanero
+Villada,Palencia,Villada
+Pozaldez,Valladolid,Pozaldez
+Ayllon,Segovia,Ayllón
+ElRoyo,Soria,El Royo
+BocaDeHuergano,Leon,Boca de Huérgano
+Fuentepelayo,Segovia,Fuentepelayo
+Cigales,Valladolid,Cigales
+CastroverdeDeCampos,Zamora,Castroverde de Campos
+Haza,Burgos,Haza
+VillanuevaDeAzoague,Zamora,Villanueva de Azoague
+Neila,Burgos,Neila
+Cantalapiedra,Salamanca,Cantalapiedra
+SanJuanDelOlmo,Avila,San Juan del Olmo
+ValleDeValdebezana,Burgos,Valle de Valdebezana
+QuintanaDelMarco,Leon,Quintana del Marco
+MotaDelMarques,Valladolid,Mota del Marqués
+Estepar,Burgos,Estépar
+PelayosDelArroyo,Segovia,Pelayos del Arroyo
+Trescasas,Segovia,Trescasas
+Villacastin,Segovia,Villacastín
+CorunaDelConde,Burgos,Coruña del Conde
+Presencio,Burgos,Presencio
+VegasDeMatute,Segovia,Vegas de Matute
+CastillejoDeRobledo,Soria,Castillejo de Robledo
+VallesaDeLaGuarena,Zamora,Vallesa de la Guareña
+PosadaDeValdeon,Leon,Posada de Valdeón
+Samboal,Segovia,Samboal
+CasasecaDeLasChanas,Zamora,Casaseca de las Chanas
+SantaMariaDeOrdas,Leon,Santa María de Ordás
+CogecesDeIscar,Valladolid,Cogeces de Íscar
+HornillosDeEresma,Valladolid,Hornillos de Eresma
+Frechilla,Palencia,Frechilla
+Cerbon,Soria,Cerbón
+PalaciosDeGoda,Avila,Palacios de Goda
+PedrosaDeDuero,Burgos,Pedrosa de Duero
+MartinMunozDeLasPosadas,Segovia,Martín Muñoz de las Posadas
+Cavia,Burgos,Cavia
+SalasDeLosInfantes,Burgos,Salas de los Infantes
+ValleDeSantibanez,Burgos,Valle de Santibáñez
+Villalcon,Palencia,Villalcón
+MoralDeHornuez,Segovia,Moral de Hornuez
+ValoriaLaBuena,Valladolid,Valoria la Buena
+VillaverdeDeMedina,Valladolid,Villaverde de Medina
+SanCristobalDeEntrevinas,Zamora,San Cristóbal de Entreviñas
+VillarejoDeOrbigo,Leon,Villarejo de Órbigo
+LaPolaDeGordon,Leon,La Pola de Gordón
+Sabero,Leon,Sabero
+Castroponce,Valladolid,Castroponce
+Mayorga,Valladolid,Mayorga
+Villabragima,Valladolid,Villabrágima
+Villatoro,Avila,Villatoro
+Villadiego,Burgos,Villadiego
+ValleDeTobalina,Burgos,Valle de Tobalina
+CevicoNavero,Palencia,Cevico Navero
+FuenteElSauz,Avila,Fuente el Saúz
+PajaresDeLosOteros,Leon,Pajares de los Oteros
+SotoDeLaVega,Leon,Soto de la Vega
+SanMiguelDelPino,Valladolid,San Miguel del Pino
+Abajas,Burgos,Abajas
+Encio,Burgos,Encío
+NavasDeBureba,Burgos,Navas de Bureba
+Fuentesauco,Zamora,Fuentesaúco
+VillamorDeLosEscuderos,Zamora,Villamor de los Escuderos
+MelqueDeCercos,Segovia,Melque de Cercos
+Solarana,Burgos,Solarana
+TubillaDelAgua,Burgos,Tubilla del Agua
+Valderrueda,Leon,Valderrueda
+AlmenaraDeTormes,Salamanca,Almenara de Tormes
+AldealenguaDePedraza,Segovia,Aldealengua de Pedraza
+Mucientes,Valladolid,Mucientes
+Duruelo,Segovia,Duruelo
+PuertoCastilla,Avila,Puerto Castilla
+SanJuanDeLaEncinilla,Avila,San Juan de la Encinilla
+SantaMariaDelCubillo,Avila,Santa María del Cubillo
+AguasCandidas,Burgos,Aguas Cándidas
+AguilarDeBureba,Burgos,Aguilar de Bureba
+LosAltos,Burgos,Los Altos
+LosBarriosDeBureba,Burgos,Los Barrios de Bureba
+CeladaDelCamino,Burgos,Celada del Camino
+Fuentespina,Burgos,Fuentespina
+LasHormazas,Burgos,Las Hormazas
+JurisdiccionDeLara,Burgos,Jurisdicción de Lara
+JurisdiccionDeSanZadornil,Burgos,Jurisdicción de San Zadornil
+MerindadDeMontija,Burgos,Merindad de Montija
+PadillaDeAbajo,Burgos,Padilla de Abajo
+PinedaDeLaSierra,Burgos,Pineda de la Sierra
+Quintanaelez,Burgos,Quintanaélez
+SantaMariaRibarredonda,Burgos,Santa María Ribarredonda
+Torrepadre,Burgos,Torrepadre
+Ardon,Leon,Ardón
+Arganza,Leon,Arganza
+BustilloDelParamo,Leon,Bustillo del Páramo
+Candin,Leon,Candín
+VillamontanDeLaValduerna,Leon,Villamontán de la Valduerna
+Antiguedad,Palencia,Antigüedad
+AutillaDelPino,Palencia,Autilla del Pino
+BaquerinDeCampos,Palencia,Baquerín de Campos
+BoadaDeCampos,Palencia,Boada de Campos
+CordovillaLaReal,Palencia,Cordovilla la Real
+Guardo,Palencia,Guardo
+HermedesDeCerrato,Palencia,Hérmedes de Cerrato
+HerreraDeValdecanas,Palencia,Herrera de Valdecañas
+Valdeolmillos,Palencia,Valdeolmillos
+Villaumbrales,Palencia,Villaumbrales
+Cantalpino,Salamanca,Cantalpino
+Forfoleda,Salamanca,Forfoleda
+LaFuenteDeSanEsteban,Salamanca,La Fuente de San Esteban
+PenarandaDeBracamonte,Salamanca,Peñaranda de Bracamonte
+Salmoral,Salamanca,Salmoral
+SanPelayoDeGuarena,Salamanca,San Pelayo de Guareña
+LosSantos,Salamanca,Los Santos
+Sobradillo,Salamanca,Sobradillo
+Torresmenudas,Salamanca,Torresmenudas
+ValdefuentesDeSangusin,Salamanca,Valdefuentes de Sangusín
+VillaverdeDeGuarena,Salamanca,Villaverde de Guareña
+Basardilla,Segovia,Basardilla
+Cantalejo,Segovia,Cantalejo
+CastillejoDeMesleon,Segovia,Castillejo de Mesleón
+CillerueloDeSanMames,Segovia,Cilleruelo de San Mamés
+Grajera,Segovia,Grajera
+LastrasDelPozo,Segovia,Lastras del Pozo
+LaLosa,Segovia,La Losa
+Maderuelo,Segovia,Maderuelo
+Navafria,Segovia,Navafría
+NavaresDeLasCuevas,Segovia,Navares de las Cuevas
+NavasDeSanAntonio,Segovia,Navas de San Antonio
+Pinarejos,Segovia,Pinarejos
+Rapariegos,Segovia,Rapariegos
+Rebollo,Segovia,Rebollo
+SantiusteDePedraza,Segovia,Santiuste de Pedraza
+SantoDomingoDePiron,Segovia,Santo Domingo de Pirón
+Valtiendas,Segovia,Valtiendas
+Deza,Soria,Deza
+Narros,Soria,Narros
+AldeamayorDeSanMartin,Valladolid,Aldeamayor de San Martín
+Benafarces,Valladolid,Benafarces
+PalazueloDeVedija,Valladolid,Palazuelo de Vedija
+PedrosaDelRey,Valladolid,Pedrosa del Rey
+Alcanices,Zamora,Alcañices
+Fuentelapena,Zamora,Fuentelapeña
+Villasayas,Soria,Villasayas
+CastrilloDeDuero,Valladolid,Castrillo de Duero
+CedilloDeLaTorre,Segovia,Cedillo de la Torre
+MenesesDeCampos,Palencia,Meneses de Campos
+Villamediana,Palencia,Villamediana
+Villabraz,Leon,Villabraz
+Saldana,Palencia,Saldaña
+ColladoHermoso,Segovia,Collado Hermoso
+ValdevacasYGuijar,Segovia,Valdevacas y Guijar
+Tiedra,Valladolid,Tiedra
+CarbajalesDeAlba,Zamora,Carbajales de Alba
+Losacino,Zamora,Losacino
+Villabrazaro,Zamora,Villabrázaro
+Duenas,Palencia,Dueñas
+CarboneroElMayor,Segovia,Carbonero el Mayor
+Fuentelcesped,Burgos,Fuentelcésped
+Yanguas,Soria,Yanguas
+SanLeonardoDeYague,Soria,San Leonardo de Yagüe
+CabezonDePisuerga,Valladolid,Cabezón de Pisuerga
+Palenzuela,Palencia,Palenzuela
+VillaresDeLaReina,Salamanca,Villares de la Reina
+Almaluez,Soria,Almaluez
+Mojados,Valladolid,Mojados
+MolinosDeDuero,Soria,Molinos de Duero
+VillafrancaMontesDeOca,Burgos,Villafranca Montes de Oca
+Cantaracillo,Salamanca,Cantaracillo
+Hontalbilla,Segovia,Hontalbilla
+SantervasDeCampos,Valladolid,Santervás de Campos
+LangaDeDuero,Soria,Langa de Duero
+SanPedroManrique,Soria,San Pedro Manrique
+Nieva,Segovia,Nieva
+Vinuesa,Soria,Vinuesa
+Torquemada,Palencia,Torquemada
+DurueloDeLaSierra,Soria,Duruelo de la Sierra
+Barca,Soria,Barca
+Rello,Soria,Rello
+Villarramiel,Palencia,Villarramiel
+AldeadavilaDeLaRibera,Salamanca,Aldeadávila de la Ribera
+PedrosaDeLaVega,Palencia,Pedrosa de la Vega
+VillarDeLaYegua,Salamanca,Villar de la Yegua
+Atapuerca,Burgos,Atapuerca
+AldeanuevaDeSantaCruz,Avila,Aldeanueva de Santa Cruz
+HoyalesDeRoa,Burgos,Hoyales de Roa
+Isar,Burgos,Isar
+MerindadDeCuestaUrria,Burgos,Merindad de Cuesta-Urria
+RevillaVallejera,Burgos,Revilla Vallejera
+ValleDeLasNavas,Burgos,Valle de las Navas
+Valdepielago,Leon,Valdepiélago
+ElCuboDeDonSancho,Salamanca,El Cubo de Don Sancho
+OteroDeHerreros,Segovia,Otero de Herreros
+Chamartin,Avila,Chamartín
+VillalarDeLosComuneros,Valladolid,Villalar de los Comuneros
+Belorado,Burgos,Belorado
+Penacaballera,Salamanca,Peñacaballera
+FresnoDeRioTiron,Burgos,Fresno de Río Tirón
+NarrosDelCastillo,Avila,Narros del Castillo
+FloresDeAvila,Avila,Flores de Ávila
+Borrenes,Leon,Borrenes
+HornillosDeCerrato,Palencia,Hornillos de Cerrato
+Blascomillan,Avila,Blascomillán
+TriguerosDelValle,Valladolid,Trigueros del Valle
+LaSeca,Valladolid,La Seca
+Fabero,Leon,Fabero
+Cantiveros,Avila,Cantiveros
+Canales,Avila,Canales
+FuentesDeAno,Avila,Fuentes de Año
+MansillaMayor,Leon,Mansilla Mayor
+RibasDeCampos,Palencia,Ribas de Campos
+ParamoDelSil,Leon,Páramo del Sil
+Villamayor,Salamanca,Villamayor
+ElHoyoDePinares,Avila,El Hoyo de Pinares
+Navasfrias,Salamanca,Navasfrías
+Rabanales,Zamora,Rabanales
+Almanza,Leon,Almanza
+Cea,Leon,Cea
+PalaciosDeSanabria,Zamora,Palacios de Sanabria
+Magana,Soria,Magaña
+Calatanazor,Soria,Calatañazor
+PozueloDelParamo,Leon,Pozuelo del Páramo
+CimanesDeLaVega,Leon,Cimanes de la Vega
+ValdefuentesDelParamo,Leon,Valdefuentes del Páramo
+LaAntigua,Leon,La Antigua
+RiegoDeLaVega,Leon,Riego de la Vega
+RoperuelosDelParamo,Leon,Roperuelos del Páramo
+LaBaneza,Leon,La Bañeza
+Vallecillo,Leon,Vallecillo
+GordalizaDelPino,Leon,Gordaliza del Pino
+VillazanzoDeValderaduey,Leon,Villazanzo de Valderaduey
+Villaselan,Leon,Villaselán
+Cistierna,Leon,Cistierna
+LaErcina,Leon,La Ercina

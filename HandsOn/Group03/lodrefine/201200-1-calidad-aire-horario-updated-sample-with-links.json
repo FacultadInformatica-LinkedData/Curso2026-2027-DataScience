@@ -1,0 +1,15 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "MAGNITUD",
+    "expression": "grel:if(value==\"1\",\"http://www.wikidata.org/entity/Q5282\",if(value==\"6\",\"http://www.wikidata.org/entity/Q2025\",if(value==\"9\",\"http://www.wikidata.org/entity/Q48035814\",if(value==\"10\",\"http://www.wikidata.org/entity/Q48035511\",if(value==\"14\",\"http://www.wikidata.org/entity/Q36933\",\"\")))))",
+    "onError": "set-to-blank",
+    "newColumnName": "MAGNITUD_WIKIDATA",
+    "columnInsertIndex": 3,
+    "description": "Create column MAGNITUD_WIKIDATA based on column MAGNITUD"
+  }
+]

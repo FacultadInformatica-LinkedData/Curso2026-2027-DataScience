@@ -1,0 +1,52 @@
+PREFIX am:  <https://w3id.org/airmove-madrid/ontology/AirMove#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wd:  <http://www.wikidata.org/entity/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# Q1. Distritos de Madrid con su enlace a Wikidata
+SELECT ?codigo ?nombre ?wikidata
+WHERE {
+  ?distrito a am:District ;
+            am:districtCode ?codigo ;
+            am:districtName ?nombre ;
+            owl:sameAs ?wikidata .
+}
+ORDER BY ?codigo
+
+# Q2. Contaminantes: símbolo, enlace a Wikidata y número de observacines válidas
+SELECT ?simbolo ?wikidata (COUNT(?obs) AS ?observaciones)
+WHERE {
+  ?obs a am:AirQualityObservation ;
+            am:measuredPollutant ?contaminante ;
+            am:isValid true .
+  ?contaminante am:pollutantSymbol ?simbolo ;
+            owl:sameAs ?wikidata .
+}
+GROUP BY ?simbolo ?wikidata
+ORDER BY DESC(?observaciones)
+
+# Q3. Qué estaciones tuvieron el valor de NO2 más alto el 15/09/2026 a las 8:00
+SELECT ?estacion ?valor 
+WHERE {
+  ?obs a am:AirQualityObservation ;
+ 		am:observedAtStation ?estacion ;
+           am:value ?valor ;
+           am:isValid true ;
+  		am:observationDateTime "2026-09-15T08:00:00"^^xsd:dateTime ;
+           am:measuredPollutant ?contaminante .
+  ?contaminante owl:sameAs wd:Q207895
+}
+
+ORDER BY DESC(?valor)
+
+
+# Q4. Cuántos puntos de medida de tráfico hay en cada distrito, junto a su enlace a Wikidata
+SELECT ?nombre ?wikidata (COUNT(?punto) AS ?puntos) 
+WHERE {
+  ?punto a am:TrafficMeasurementPoint ;
+ 		am:locatedInDistrict ?distrito  .
+  ?distrito am:districtName ?nombre ;
+  		 owl:sameAs ?wikidata .
+}
+GROUP BY ?nombre ?wikidata
+ORDER BY DESC(?puntos)

@@ -1,0 +1,165 @@
+[
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "locatedIn",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q2074737",
+        "name": "municipality of Spain"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column locatedIn to type Q2074737"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "locatedIn",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q2074737",
+        "name": "municipality of Spain"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column locatedIn to type Q2074737"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "latitude",
+    "urlExpression": "grel:\"https://nominatim.openstreetmap.org/reverse?format=json&lat=\" + cells.latitude.value + \"&lon=\" + cells.longitude.value",
+    "onError": "set-to-blank",
+    "newColumnName": "district",
+    "columnInsertIndex": 5,
+    "delay": 1000,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "authorization",
+        "value": ""
+      },
+      {
+        "name": "if-modified-since",
+        "value": ""
+      },
+      {
+        "name": "accept-language",
+        "value": ""
+      },
+      {
+        "name": "accept-encoding",
+        "value": ""
+      },
+      {
+        "name": "user-agent",
+        "value": "OpenRefine 3.10.0 [TRUNK]"
+      },
+      {
+        "name": "accept",
+        "value": "*/*"
+      },
+      {
+        "name": "accept-charset",
+        "value": ""
+      }
+    ],
+    "description": "Create column district at index 5 by fetching URLs based on column latitude using expression grel:\"https://nominatim.openstreetmap.org/reverse?format=json&lat=\" + cells.latitude.value + \"&lon=\" + cells.longitude.value"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "district",
+    "expression": "grel:with(value.parseJson().address, a, coalesce(a.city_district, a.borough, a.suburb))",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column district using expression grel:with(value.parseJson().address, a, coalesce(a.city_district, a.borough, a.suburb))"
+  },
+  {
+    "op": "core/column-move-left",
+    "columnName": "district",
+    "description": "Move column district to the left"
+  },
+  {
+    "op": "core/column-move-left",
+    "columnName": "district",
+    "description": "Move column district to the left"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "district",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q3032114",
+        "name": "district of Madrid"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column district to type Q3032114"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "district",
+    "expression": "grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_district",
+    "columnInsertIndex": 4,
+    "description": "Create column wikidata_district at index 4 based on column district using expression grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "locatedIn",
+    "expression": "grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_city",
+    "columnInsertIndex": 6,
+    "description": "Create column wikidata_city at index 6 based on column locatedIn using expression grel:if(isNull(cell.recon.match), \"\", \"http://www.wikidata.org/entity/\" + cell.recon.match.id)"
+  }
+]

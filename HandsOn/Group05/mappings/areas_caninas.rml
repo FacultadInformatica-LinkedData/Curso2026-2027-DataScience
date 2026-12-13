@@ -1,0 +1,77 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pv: <https://example.org/paseoverde/ontology/PaseoVerde#> .
+@prefix rml2: <http://w3id.org/rml/> .
+@prefix grel: <http://users.ugent.be/~bjdmeest/function/grel.ttl#> .
+@prefix morph: <https://github.com/morph-kgc/morph-kgc/function/built-in.ttl#> .
+
+<#AreasCaninas> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "csv/areas_caninas-updated.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rr:template "https://example.org/paseoverde/resource/AreaCanina/{ID}" ;
+        rr:class pv:AreaCanina
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [
+            rr:template "Área canina {ID} — {BARRIO}" ;
+            rr:termType rr:Literal ;
+            rr:language "es"
+        ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate pv:enDistrito ;
+        rr:objectMap [
+            rml2:functionExecution <#DistritoURI> ;
+            rr:termType rr:IRI
+        ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate pv:numeroElementos ;
+        rr:objectMap [
+            rml:reference "TOTAL_ELEM" ;
+            rr:datatype xsd:nonNegativeInteger
+        ]
+    ] .
+
+<#Distritos> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "csv/areas_caninas-updated.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rml2:functionExecution <#DistritoURI> ;
+        rr:termType rr:IRI ;
+        rr:class pv:Distrito
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [
+            rml:reference "DISTRITO" ;
+            rr:language "es"
+        ]
+    ] .
+
+<#DistritoURI>
+    rml2:function morph:concat ;
+    rml2:input [
+        rml2:parameter grel:valueParameter1 ;
+        rml2:inputValue "https://example.org/paseoverde/resource/Distrito/"
+    ] ;
+    rml2:input [
+        rml2:parameter grel:valueParameter2 ;
+        rml2:inputValueMap [ rml2:functionExecution <#DistritoCodigo> ]
+    ] .
+
+<#DistritoCodigo>
+    rml2:function grel:math_round ;
+    rml2:input [
+        rml2:parameter grel:p_dec_n ;
+        rml2:inputValueMap [ rml2:reference "COD_DISTRITO" ]
+    ] .

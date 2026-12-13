@@ -1,0 +1,74 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX mon: <http://www.monumentoscyl.es/ontology/monuments#>
+
+# Q1 (Verificación estructural): Conteo de instancias por cada clase de la ontología
+SELECT ?class (COUNT(DISTINCT ?instance) AS ?total)
+WHERE {
+  ?instance a ?class .
+}
+GROUP BY ?class
+ORDER BY DESC(?total)
+
+# Q2 (Requisito R1 - Listado principal): Nombre, municipio y tipo de cada monumento
+SELECT ?monument ?name ?municipalityName ?typeName
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:locatedInMunicipality ?municipality ;
+            mon:hasMonumentType ?type .
+  ?municipality rdfs:label ?municipalityName .
+  ?type rdfs:label ?typeName .
+}
+ORDER BY ?name
+LIMIT 25
+
+# Q3 (Requisito R2 - Búsqueda y filtros): Monumentos de León pertenecientes a la Edad Media
+SELECT ?monument ?name ?municipalityName
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:locatedInProvince <http://www.monumentoscyl.es/resource/province/Leon> ;
+            mon:locatedInMunicipality ?municipality ;
+            mon:hasHistoricalPeriod <http://www.monumentoscyl.es/resource/historical-period/EdadMedia> .
+  ?municipality rdfs:label ?municipalityName .
+}
+ORDER BY ?name
+
+# Q4 (Requisito R3 - Ficha informativa): Detalle completo de Catedrales de Salamanca (multivaluados)
+SELECT ?name ?bic ?address ?description ?classificationName ?periodName
+WHERE {
+  <http://www.monumentoscyl.es/resource/monument/23784> a mon:Monument ;
+      mon:name ?name .
+  OPTIONAL { <http://www.monumentoscyl.es/resource/monument/23784> mon:bicIdentifier ?bic . }
+  OPTIONAL { <http://www.monumentoscyl.es/resource/monument/23784> mon:streetAddress ?address . }
+  OPTIONAL { <http://www.monumentoscyl.es/resource/monument/23784> mon:description ?description . }
+  OPTIONAL {
+    <http://www.monumentoscyl.es/resource/monument/23784> mon:hasClassification ?class .
+    ?class rdfs:label ?classificationName .
+  }
+  OPTIONAL {
+    <http://www.monumentoscyl.es/resource/monument/23784> mon:hasHistoricalPeriod ?period .
+    ?period rdfs:label ?periodName .
+  }
+}
+
+# Q5 (Requisito R4 - Mapa): Monumentos con coordenadas geográficas válidas
+SELECT ?monument ?name ?lat ?lon
+WHERE {
+  ?monument a mon:Monument ;
+            mon:name ?name ;
+            mon:latitude ?lat ;
+            mon:longitude ?lon .
+  FILTER(DATATYPE(?lat) = xsd:decimal && DATATYPE(?lon) = xsd:decimal)
+}
+LIMIT 50
+
+# Q6 (Autoevaluación): Verificar que ningún individuo carece de rdfs:label o de rdf:type
+SELECT ?s
+WHERE {
+  { ?s a ?type . FILTER NOT EXISTS { ?s rdfs:label ?l } }
+  UNION
+  { ?s rdfs:label ?l . FILTER NOT EXISTS { ?s a ?type } }
+}

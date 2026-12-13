@@ -1,0 +1,159 @@
+[
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "locatedIn",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q2074737",
+        "name": "municipality of Spain"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column locatedIn to type Q2074737"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "locatedIn",
+    "expression": "grel:\"[https://www.wikidata.org/entity/](https://www.wikidata.org/entity/)\" + cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_city",
+    "columnInsertIndex": 4,
+    "description": "Crear la columna wikidata_city en el índice 4 basada en la columna locatedIn usando la expresión grel:\"[https://www.wikidata.org/entity/](https://www.wikidata.org/entity/)\" + cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "address",
+    "expression": "grel:value.match(/.*\\d{5}\\s+(.+)/)[0].trim()",
+    "onError": "set-to-blank",
+    "newColumnName": "district",
+    "columnInsertIndex": 3,
+    "description": "Crear la columna district en el índice 3 basada en la columna address usando la expresión grel:value.match(/.*\\d{5}\\s+(.+)/)[0].trim()"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "district",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q3032114",
+        "name": "district of Madrid"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column district to type Q3032114"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "wikidata_city",
+    "description": "Eliminar columna wikidata_city"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "name",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q1076486",
+        "name": "sports venue"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column name to type Q1076486"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "locatedIn",
+    "expression": "grel:\"[https://www.wikidata.org/entity/](https://www.wikidata.org/entity/)\" + cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_city",
+    "columnInsertIndex": 5,
+    "description": "Crear la columna wikidata_city en el índice 5 basada en la columna locatedIn usando la expresión grel:\"[https://www.wikidata.org/entity/](https://www.wikidata.org/entity/)\" + cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "district",
+    "expression": "grel:\"http://www.wikidata.org/entity/\" + cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_district",
+    "columnInsertIndex": 4,
+    "description": "Crear la columna wikidata_district en el índice 4 basada en la columna district usando la expresión grel:\"https://www.wikidata.org/entity/\" + cell.recon.match.id"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "wikidata_city",
+    "description": "Eliminar columna wikidata_city"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "locatedIn",
+    "expression": "grel:\"http://www.wikidata.org/entity/\" + cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_city",
+    "columnInsertIndex": 6,
+    "description": "Crear la columna wikidata_city en el índice 6 basada en la columna locatedIn usando la expresión grel:\"https://www.wikidata.org/entity/\" + cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "name",
+    "expression": "grel:\"http://www.wikidata.org/entity/\" + cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_name",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna wikidata_name en el índice 2 basada en la columna name usando la expresión grel:\"https://www.wikidata.org/entity/\" + cell.recon.match.id"
+  }
+]

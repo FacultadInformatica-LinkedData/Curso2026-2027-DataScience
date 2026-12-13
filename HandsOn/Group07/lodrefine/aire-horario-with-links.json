@@ -1,0 +1,597 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "magnitud",
+    "expression": "grel:\"|1=sulfur dioxide|6=carbon monoxide|7=nitric oxide|8=nitrogen dioxide|9=PM2.5|10=PM10|12=nitrogen oxide|14=ozone|20=toluene|30=benzene|35=ethylbenzene|\".split(\"|\"+value+\"=\")[1].split(\"|\")[0]",
+    "onError": "set-to-blank",
+    "newColumnName": "nombre_contaminante",
+    "columnInsertIndex": 2,
+    "description": "Crear la columna nombre_contaminante en el índice 2 basada en la columna magnitud usando la expresión grel:\"|1=sulfur dioxide|6=carbon monoxide|7=nitric oxide|8=nitrogen dioxide|9=PM2.5|10=PM10|12=nitrogen oxide|14=ozone|20=toluene|30=benzene|35=ethylbenzene|\".split(\"|\"+value+\"=\")[1].split(\"|\")[0]"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column nombre_contaminante to type null"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "benzene",
+                "l": "benzene"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "benzene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2270",
+      "name": "benzene",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento benzene (Q2270) para las celdas que contienen \"benzene\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "carbon monoxide",
+                "l": "carbon monoxide"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "carbon monoxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2025",
+      "name": "carbon monoxide",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento carbon monoxide (Q2025) para las celdas que contienen \"carbon monoxide\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "ethylbenzene",
+                "l": "ethylbenzene"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "ethylbenzene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q409184",
+      "name": "ethylbenzene",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento ethylbenzene (Q409184) para las celdas que contienen \"ethylbenzene\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "nitric oxide",
+                "l": "nitric oxide"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "nitric oxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q207843",
+      "name": "nitric oxide",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento nitric oxide (Q207843) para las celdas que contienen \"nitric oxide\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "nitrogen dioxide",
+                "l": "nitrogen dioxide"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "nitrogen dioxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q207895",
+      "name": "nitrogen dioxide",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento nitrogen dioxide (Q207895) para las celdas que contienen \"nitrogen dioxide\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "nitrogen oxide",
+                "l": "nitrogen oxide"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "nitrogen oxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q424418",
+      "name": "nitrogen oxide",
+      "types": [
+        "Q47154513"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento nitrogen oxide (Q424418) para las celdas que contienen \"nitrogen oxide\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "ozone",
+                "l": "ozone"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "ozone",
+    "judgment": "matched",
+    "match": {
+      "id": "Q36933",
+      "name": "ozone",
+      "types": [
+        "Q2512777",
+        "Q428653",
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento ozone (Q36933) para las celdas que contienen \"ozone\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "PM10",
+                "l": "PM10"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "PM10",
+    "judgment": "matched",
+    "match": {
+      "id": "Q1056863",
+      "name": "PM10",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento PM10 (Q1056863) para las celdas que contienen \"PM10\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "PM2.5",
+                "l": "PM2.5"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "PM2.5",
+    "judgment": "matched",
+    "match": {
+      "id": "Q48035814",
+      "name": "PM 2.5",
+      "types": [
+        "Q498957"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento PM 2.5 (Q48035814) para las celdas que contienen \"PM2.5\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "value",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "toluene",
+                "l": "toluene"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "toluene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q15779",
+      "name": "toluene",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento toluene (Q15779) para las celdas que contienen \"toluene\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "grel:value + \" → \" + cell.recon.match.name + \" (\" + cell.recon.match.id + \")\"",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [],
+          "selectBlank": true,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "contaminante",
+          "expression": "value",
+          "columnName": "contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "SO2",
+                "l": "SO2"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "expression": "grel:\"sulfur dioxide\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Transforma el texto de las celdas en la columna nombre_contaminante usando la expresión grel:\"sulfur dioxide\""
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "grel:value + \" → \" + cell.recon.match.name + \" (\" + cell.recon.match.id + \")\"",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [],
+          "selectBlank": true,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "contaminante",
+          "expression": "value",
+          "columnName": "contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "SO2",
+                "l": "SO2"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column nombre_contaminante to type null"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "nombre_contaminante",
+          "expression": "grel:value + \" → \" + cell.recon.match.name + \" (\" + cell.recon.match.id + \")\"",
+          "columnName": "nombre_contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [],
+          "selectBlank": true,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "contaminante",
+          "expression": "value",
+          "columnName": "contaminante",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "SO2",
+                "l": "SO2"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "nombre_contaminante",
+    "similarValue": "sulfur dioxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q5282",
+      "name": "sulfur dioxide",
+      "types": [
+        "Q113145171"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Emparejar el elemento sulfur dioxide (Q5282) para las celdas que contienen \"sulfur dioxide\" en la columna nombre_contaminante"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "nombre_contaminante",
+    "expression": "grel:cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "wikidata_contaminante",
+    "columnInsertIndex": 3,
+    "description": "Crear la columna wikidata_contaminante en el índice 3 basada en la columna nombre_contaminante usando la expresión grel:cell.recon.match.id"
+  }
+]

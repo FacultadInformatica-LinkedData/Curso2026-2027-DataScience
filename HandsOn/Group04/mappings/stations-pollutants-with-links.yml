@@ -1,0 +1,40 @@
+prefixes:
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  xsd: http://www.w3.org/2001/XMLSchema#
+  owl: http://www.w3.org/2002/07/owl#
+  ab: http://smartcity.linkeddata.es/valencia-air-quality/ontology/AireBarrio#
+  res: http://smartcity.linkeddata.es/valencia-air-quality/resource/
+
+mappings:
+  Station:
+    sources:
+      - ['csv/stations.csv~csv']
+    s: res:MonitoringStation/$(stationSlug)
+    po:
+      - [a, ab:MonitoringStation]
+      - [rdfs:label, $(stationName), xsd:string]
+      - [ab:stationName, $(stationName), xsd:string]
+      - [ab:belongsToDistrict, res:District/$(districtCode)~iri]
+
+  StationMeasures:
+    sources:
+      - ['csv/station_pollutants.csv~csv']
+    s: res:MonitoringStation/$(stationSlug)
+    po:
+      - [ab:measuresPollutant, res:Pollutant/$(pollutantCode)~iri]
+
+  Pollutant:
+    sources:
+      - ['csv/station_pollutants.csv~csv']
+    s: res:Pollutant/$(pollutantCode)
+    po:
+      - [a, ab:Pollutant]
+      - [rdfs:label, $(pollutantCode), xsd:string]
+      - [ab:pollutantCode, $(pollutantCode), xsd:string]
+
+  PollutantLinks:
+    sources:
+      - ['csv/pollutants-with-links.csv~csv']
+    s: res:Pollutant/$(pollutantCode)
+    po:
+      - [owl:sameAs, $(wikidataURI)~iri]
