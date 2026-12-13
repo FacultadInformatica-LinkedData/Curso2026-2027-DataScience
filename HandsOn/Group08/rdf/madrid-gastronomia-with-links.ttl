@@ -1,0 +1,2047 @@
+@prefix ns1: <https://gastronomad.es/group08/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://gastronomad.es/group08/resource/barrio/013> a ns1:Barrio ;
+    rdfs:label "Cortes" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2535637> ;
+    ns1:hasArea 5.918742e+05 ;
+    ns1:hasBarrioId "013" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Cortes" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/016> a ns1:Barrio ;
+    rdfs:label "Sol" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2465181> ;
+    ns1:hasArea 4.45301e+05 ;
+    ns1:hasBarrioId "016" ;
+    ns1:hasBarrioNumber 8 ;
+    ns1:hasName "Sol" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/021> a ns1:Barrio ;
+    rdfs:label "Imperial" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773740> ;
+    ns1:hasArea 9.676793e+05 ;
+    ns1:hasBarrioId "021" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Imperial" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/022> a ns1:Barrio ;
+    rdfs:label "Acacias" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3319190> ;
+    ns1:hasArea 1.073437e+06 ;
+    ns1:hasBarrioId "022" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Acacias" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/024> a ns1:Barrio ;
+    rdfs:label "Legazpi" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773990> ;
+    ns1:hasArea 1.414471e+06 ;
+    ns1:hasBarrioId "024" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Legazpi" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/025> a ns1:Barrio ;
+    rdfs:label "Delicias" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773736> ;
+    ns1:hasArea 1.054679e+06 ;
+    ns1:hasBarrioId "025" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Delicias" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/027> a ns1:Barrio ;
+    rdfs:label "Atocha" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814594> ;
+    ns1:hasArea 7.356812e+05 ;
+    ns1:hasBarrioId "027" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Atocha" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/032> a ns1:Barrio ;
+    rdfs:label "Adelfas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3774001> ;
+    ns1:hasArea 6.407892e+05 ;
+    ns1:hasBarrioId "032" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Adelfas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/033> a ns1:Barrio ;
+    rdfs:label "Estrella" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773738> ;
+    ns1:hasArea 1.025524e+06 ;
+    ns1:hasBarrioId "033" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Estrella" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/035> a ns1:Barrio ;
+    rdfs:label "Los Jerónimos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10306766> ;
+    ns1:hasArea 1.906398e+06 ;
+    ns1:hasBarrioId "035" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Los Jerónimos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/036> a ns1:Barrio ;
+    rdfs:label "Niño Jesús" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773746> ;
+    ns1:hasArea 6.432805e+05 ;
+    ns1:hasBarrioId "036" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Niño Jesús" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/042> a ns1:Barrio ;
+    rdfs:label "Goya" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814578> ;
+    ns1:hasArea 7.702935e+05 ;
+    ns1:hasBarrioId "042" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Goya" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/043> a ns1:Barrio ;
+    rdfs:label "Fuente del Berro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814564> ;
+    ns1:hasArea 8.525758e+05 ;
+    ns1:hasBarrioId "043" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Fuente del Berro" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/045> a ns1:Barrio ;
+    rdfs:label "Lista" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4779> ;
+    ns1:hasArea 5.202145e+05 ;
+    ns1:hasBarrioId "045" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Lista" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/051> a ns1:Barrio ;
+    rdfs:label "El Viso" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4778> ;
+    ns1:hasArea 1.709233e+06 ;
+    ns1:hasBarrioId "051" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "El Viso" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/052> a ns1:Barrio ;
+    rdfs:label "Prosperidad" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4776> ;
+    ns1:hasArea 1.040058e+06 ;
+    ns1:hasBarrioId "052" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Prosperidad" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/055> a ns1:Barrio ;
+    rdfs:label "Nueva España" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10338128> ;
+    ns1:hasArea 1.790095e+06 ;
+    ns1:hasBarrioId "055" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Nueva España" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/061> a ns1:Barrio ;
+    rdfs:label "Bellas Vistas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11908929> ;
+    ns1:hasArea 7.151701e+05 ;
+    ns1:hasBarrioId "061" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Bellas Vistas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/063> a ns1:Barrio ;
+    rdfs:label "Castillejos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11913212> ;
+    ns1:hasArea 7.04681e+05 ;
+    ns1:hasBarrioId "063" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Castillejos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/064> a ns1:Barrio ;
+    rdfs:label "Almenara" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2265427> ;
+    ns1:hasArea 9.993673e+05 ;
+    ns1:hasBarrioId "064" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Almenara" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/066> a ns1:Barrio ;
+    rdfs:label "Berruguete" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11909208> ;
+    ns1:hasArea 6.070634e+05 ;
+    ns1:hasBarrioId "066" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Berruguete" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/073> a ns1:Barrio ;
+    rdfs:label "Trafalgar" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10384027> ;
+    ns1:hasArea 6.118786e+05 ;
+    ns1:hasBarrioId "073" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Trafalgar" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/075> a ns1:Barrio ;
+    rdfs:label "Ríos Rosas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10366270> ;
+    ns1:hasArea 9.754196e+05 ;
+    ns1:hasBarrioId "075" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Ríos Rosas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/076> a ns1:Barrio ;
+    rdfs:label "Vallehermoso" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6122685> ;
+    ns1:hasArea 1.069238e+06 ;
+    ns1:hasBarrioId "076" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Vallehermoso" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/081> a ns1:Barrio ;
+    rdfs:label "El Pardo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3314337> ;
+    ns1:hasArea 1.875832e+08 ;
+    ns1:hasBarrioId "081" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "El Pardo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/082> a ns1:Barrio ;
+    rdfs:label "Fuentelarreina" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10286156> ;
+    ns1:hasArea 1.382644e+06 ;
+    ns1:hasBarrioId "082" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Fuentelarreina" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/083> a ns1:Barrio ;
+    rdfs:label "Peñagrande" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3319582> ;
+    ns1:hasArea 2.887271e+06 ;
+    ns1:hasBarrioId "083" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Peñagrande" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/084> a ns1:Barrio ;
+    rdfs:label "Pilar" ;
+    ns1:hasArea 1.363212e+06 ;
+    ns1:hasBarrioId "084" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Pilar" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/085> a ns1:Barrio ;
+    rdfs:label "La Paz" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5869740> ;
+    ns1:hasArea 2.154755e+06 ;
+    ns1:hasBarrioId "085" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "La Paz" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/086> a ns1:Barrio ;
+    rdfs:label "Valverde" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31132> ;
+    ns1:hasArea 8.981228e+06 ;
+    ns1:hasBarrioId "086" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Valverde" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/087> a ns1:Barrio ;
+    rdfs:label "Mirasierra" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31134> ;
+    ns1:hasArea 6.992797e+06 ;
+    ns1:hasBarrioId "087" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Mirasierra" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/088> a ns1:Barrio ;
+    rdfs:label "El Goloso" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10271137> ;
+    ns1:hasArea 2.649311e+07 ;
+    ns1:hasBarrioId "088" ;
+    ns1:hasBarrioNumber 8 ;
+    ns1:hasName "El Goloso" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/08> .
+
+<https://gastronomad.es/group08/resource/barrio/091> a ns1:Barrio ;
+    rdfs:label "Casa de Campo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16302441> ;
+    ns1:hasArea 1.746052e+07 ;
+    ns1:hasBarrioId "091" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Casa de Campo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/093> a ns1:Barrio ;
+    rdfs:label "Ciudad Universitaria" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3319235> ;
+    ns1:hasArea 1.425085e+07 ;
+    ns1:hasBarrioId "093" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Ciudad Universitaria" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/095> a ns1:Barrio ;
+    rdfs:label "Valdemarín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10388725> ;
+    ns1:hasArea 3.302464e+06 ;
+    ns1:hasBarrioId "095" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Valdemarín" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/096> a ns1:Barrio ;
+    rdfs:label "El Plantío" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773742> ;
+    ns1:hasArea 3.528156e+06 ;
+    ns1:hasBarrioId "096" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "El Plantío" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/097> a ns1:Barrio ;
+    rdfs:label "Aravaca" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3314682> ;
+    ns1:hasArea 5.833535e+06 ;
+    ns1:hasBarrioId "097" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Aravaca" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/101> a ns1:Barrio ;
+    rdfs:label "Los Cármenes" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10319792> ;
+    ns1:hasArea 1.291999e+06 ;
+    ns1:hasBarrioId "101" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Los Cármenes" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/103> a ns1:Barrio ;
+    rdfs:label "Lucero" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31162> ;
+    ns1:hasArea 1.678995e+06 ;
+    ns1:hasBarrioId "103" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Lucero" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/104> a ns1:Barrio ;
+    rdfs:label "Aluche" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31140> ;
+    ns1:hasArea 2.84981e+06 ;
+    ns1:hasBarrioId "104" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Aluche" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/105> a ns1:Barrio ;
+    rdfs:label "Campamento" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31169> ;
+    ns1:hasArea 9.195924e+06 ;
+    ns1:hasBarrioId "105" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Campamento" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/106> a ns1:Barrio ;
+    rdfs:label "Cuatro Vientos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5191881> ;
+    ns1:hasArea 5.429881e+06 ;
+    ns1:hasBarrioId "106" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Cuatro Vientos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/111> a ns1:Barrio ;
+    rdfs:label "Comillas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q955844> ;
+    ns1:hasArea 6.660962e+05 ;
+    ns1:hasBarrioId "111" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Comillas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/113> a ns1:Barrio ;
+    rdfs:label "San Isidro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3813733> ;
+    ns1:hasArea 1.899332e+06 ;
+    ns1:hasBarrioId "113" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "San Isidro" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/115> a ns1:Barrio ;
+    rdfs:label "Puerta Bonita" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3813762> ;
+    ns1:hasArea 1.608626e+06 ;
+    ns1:hasBarrioId "115" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Puerta Bonita" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/116> a ns1:Barrio ;
+    rdfs:label "Buenavista" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q953929> ;
+    ns1:hasArea 5.61318e+06 ;
+    ns1:hasBarrioId "116" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Buenavista" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/117> a ns1:Barrio ;
+    rdfs:label "Abrantes" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773949> ;
+    ns1:hasArea 1.56457e+06 ;
+    ns1:hasBarrioId "117" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Abrantes" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/122> a ns1:Barrio ;
+    rdfs:label "Orcasur" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10341270> ;
+    ns1:hasArea 1.38735e+06 ;
+    ns1:hasBarrioId "122" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Orcasur" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/123> a ns1:Barrio ;
+    rdfs:label "San Fermín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71758> ;
+    ns1:hasArea 1.475399e+06 ;
+    ns1:hasBarrioId "123" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "San Fermín" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/126> a ns1:Barrio ;
+    rdfs:label "Zofío" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71751> ;
+    ns1:hasArea 7.740254e+05 ;
+    ns1:hasBarrioId "126" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Zofío" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/127> a ns1:Barrio ;
+    rdfs:label "Pradolongo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10352360> ;
+    ns1:hasArea 1.095652e+06 ;
+    ns1:hasBarrioId "127" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Pradolongo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/133> a ns1:Barrio ;
+    rdfs:label "Palomeras Bajas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10343902> ;
+    ns1:hasArea 1.723869e+06 ;
+    ns1:hasBarrioId "133" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Palomeras Bajas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/barrio/134> a ns1:Barrio ;
+    rdfs:label "Palomeras Sureste" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10343901> ;
+    ns1:hasArea 3.108598e+06 ;
+    ns1:hasBarrioId "134" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Palomeras Sureste" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/barrio/135> a ns1:Barrio ;
+    rdfs:label "Portazgo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18005921> ;
+    ns1:hasArea 1.24526e+06 ;
+    ns1:hasBarrioId "135" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Portazgo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/barrio/141> a ns1:Barrio ;
+    rdfs:label "Pavones" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71760> ;
+    ns1:hasArea 1.009652e+06 ;
+    ns1:hasBarrioId "141" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Pavones" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/142> a ns1:Barrio ;
+    rdfs:label "Horcajo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10293641> ;
+    ns1:hasArea 7.459454e+05 ;
+    ns1:hasBarrioId "142" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Horcajo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/143> a ns1:Barrio ;
+    rdfs:label "Marroquina" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11935636> ;
+    ns1:hasArea 1.790111e+06 ;
+    ns1:hasBarrioId "143" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Marroquina" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/144> a ns1:Barrio ;
+    rdfs:label "Media Legua" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9031035> ;
+    ns1:hasArea 9.989678e+05 ;
+    ns1:hasBarrioId "144" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Media Legua" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/145> a ns1:Barrio ;
+    rdfs:label "Fontarrón" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10283284> ;
+    ns1:hasArea 9.645738e+05 ;
+    ns1:hasBarrioId "145" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Fontarrón" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/152> a ns1:Barrio ;
+    rdfs:label "Pueblo Nuevo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71753> ;
+    ns1:hasArea 2.319217e+06 ;
+    ns1:hasBarrioId "152" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Pueblo Nuevo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/153> a ns1:Barrio ;
+    rdfs:label "Quintana" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71810> ;
+    ns1:hasArea 7.231175e+05 ;
+    ns1:hasBarrioId "153" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Quintana" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/156> a ns1:Barrio ;
+    rdfs:label "San Juan Bautista" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q165609> ;
+    ns1:hasArea 1.010844e+06 ;
+    ns1:hasBarrioId "156" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "San Juan Bautista" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/157> a ns1:Barrio ;
+    rdfs:label "Colina" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18475981> ;
+    ns1:hasArea 5.596994e+05 ;
+    ns1:hasBarrioId "157" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Colina" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/158> a ns1:Barrio ;
+    rdfs:label "Atalaya" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14193114> ;
+    ns1:hasArea 2.488829e+05 ;
+    ns1:hasBarrioId "158" ;
+    ns1:hasBarrioNumber 8 ;
+    ns1:hasName "Atalaya" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/159> a ns1:Barrio ;
+    rdfs:label "Costillares" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q331385> ;
+    ns1:hasArea 1.427247e+06 ;
+    ns1:hasBarrioId "159" ;
+    ns1:hasBarrioNumber 9 ;
+    ns1:hasName "Costillares" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/161> a ns1:Barrio ;
+    rdfs:label "Palomas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390460> ;
+    ns1:hasArea 1.068838e+06 ;
+    ns1:hasBarrioId "161" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Palomas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/162> a ns1:Barrio ;
+    rdfs:label "Piovera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5964851> ;
+    ns1:hasArea 3.13965e+06 ;
+    ns1:hasBarrioId "162" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Piovera" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/163> a ns1:Barrio ;
+    rdfs:label "Canillas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9694341> ;
+    ns1:hasArea 2.522509e+06 ;
+    ns1:hasBarrioId "163" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Canillas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/164> a ns1:Barrio ;
+    rdfs:label "Pinar del Rey" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10349788> ;
+    ns1:hasArea 2.664767e+06 ;
+    ns1:hasBarrioId "164" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Pinar del Rey" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/165> a ns1:Barrio ;
+    rdfs:label "Apóstol Santiago" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11906303> ;
+    ns1:hasArea 1.20507e+06 ;
+    ns1:hasBarrioId "165" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Apóstol Santiago" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/166> a ns1:Barrio ;
+    rdfs:label "Valdefuentes" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10388714> ;
+    ns1:hasArea 1.702315e+07 ;
+    ns1:hasBarrioId "166" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Valdefuentes" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/16> .
+
+<https://gastronomad.es/group08/resource/barrio/171> a ns1:Barrio ;
+    rdfs:label "Villaverde Alto - Casco Histórico de Villaverde" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390435> ;
+    ns1:hasArea 9.254048e+06 ;
+    ns1:hasBarrioId "171" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Villaverde Alto - Casco Histórico de Villaverde" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/17> .
+
+<https://gastronomad.es/group08/resource/barrio/172> a ns1:Barrio ;
+    rdfs:label "San Cristóbal" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390457> ;
+    ns1:hasArea 1.082492e+06 ;
+    ns1:hasBarrioId "172" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "San Cristóbal" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/17> .
+
+<https://gastronomad.es/group08/resource/barrio/173> a ns1:Barrio ;
+    rdfs:label "Butarque" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390453> ;
+    ns1:hasArea 6.381764e+06 ;
+    ns1:hasBarrioId "173" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Butarque" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/17> .
+
+<https://gastronomad.es/group08/resource/barrio/174> a ns1:Barrio ;
+    rdfs:label "Los Rosales" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10319807> ;
+    ns1:hasArea 1.540747e+06 ;
+    ns1:hasBarrioId "174" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Los Rosales" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/17> .
+
+<https://gastronomad.es/group08/resource/barrio/175> a ns1:Barrio ;
+    rdfs:label "Ángeles" ;
+    ns1:hasArea 1.935272e+06 ;
+    ns1:hasBarrioId "175" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Ángeles" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/17> .
+
+<https://gastronomad.es/group08/resource/barrio/183> a ns1:Barrio ;
+    rdfs:label "Ensanche de Vallecas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3847485> ;
+    ns1:hasArea 6.341118e+06 ;
+    ns1:hasBarrioId "183" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Ensanche de Vallecas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/18> .
+
+<https://gastronomad.es/group08/resource/barrio/192> a ns1:Barrio ;
+    rdfs:label "Valdebernardo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43025212> ;
+    ns1:hasArea 2.555116e+06 ;
+    ns1:hasBarrioId "192" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Valdebernardo" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/19> .
+
+<https://gastronomad.es/group08/resource/barrio/193> a ns1:Barrio ;
+    rdfs:label "Valderrivas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43025770> ;
+    ns1:hasArea 6.431239e+05 ;
+    ns1:hasBarrioId "193" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Valderrivas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/19> .
+
+<https://gastronomad.es/group08/resource/barrio/194> a ns1:Barrio ;
+    rdfs:label "El Cañaveral" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5821309> ;
+    ns1:hasArea 1.056769e+07 ;
+    ns1:hasBarrioId "194" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "El Cañaveral" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/19> .
+
+<https://gastronomad.es/group08/resource/barrio/201> a ns1:Barrio ;
+    rdfs:label "Simancas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10371626> ;
+    ns1:hasArea 2.276343e+06 ;
+    ns1:hasBarrioId "201" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Simancas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/202> a ns1:Barrio ;
+    rdfs:label "Hellín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10294546> ;
+    ns1:hasArea 5.505554e+05 ;
+    ns1:hasBarrioId "202" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Hellín" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/203> a ns1:Barrio ;
+    rdfs:label "Amposta" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11905392> ;
+    ns1:hasArea 3.702503e+05 ;
+    ns1:hasBarrioId "203" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Amposta" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/204> a ns1:Barrio ;
+    rdfs:label "Arcos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9627876> ;
+    ns1:hasArea 1.305194e+06 ;
+    ns1:hasBarrioId "204" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Arcos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/205> a ns1:Barrio ;
+    rdfs:label "Rosas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18880469> ;
+    ns1:hasArea 9.293704e+06 ;
+    ns1:hasBarrioId "205" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Rosas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/206> a ns1:Barrio ;
+    rdfs:label "Rejas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10359029> ;
+    ns1:hasArea 5.016033e+06 ;
+    ns1:hasBarrioId "206" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Rejas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/207> a ns1:Barrio ;
+    rdfs:label "Canillejas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q663013> ;
+    ns1:hasArea 1.597706e+06 ;
+    ns1:hasBarrioId "207" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Canillejas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/208> a ns1:Barrio ;
+    rdfs:label "El Salvador" ;
+    ns1:hasArea 1.88011e+06 ;
+    ns1:hasBarrioId "208" ;
+    ns1:hasBarrioNumber 8 ;
+    ns1:hasName "El Salvador" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/20> .
+
+<https://gastronomad.es/group08/resource/barrio/211> a ns1:Barrio ;
+    rdfs:label "Alameda de Osuna" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q760737> ;
+    ns1:hasArea 2.031267e+06 ;
+    ns1:hasBarrioId "211" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Alameda de Osuna" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/21> .
+
+<https://gastronomad.es/group08/resource/barrio/212> a ns1:Barrio ;
+    rdfs:label "Aeropuerto" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9586697> ;
+    ns1:hasArea 2.966473e+07 ;
+    ns1:hasBarrioId "212" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Aeropuerto" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/21> .
+
+<https://gastronomad.es/group08/resource/barrio/213> a ns1:Barrio ;
+    rdfs:label "Casco Histórico de Barajas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9701730> ;
+    ns1:hasArea 5.49394e+05 ;
+    ns1:hasBarrioId "213" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Casco Histórico de Barajas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/21> .
+
+<https://gastronomad.es/group08/resource/barrio/214> a ns1:Barrio ;
+    rdfs:label "Timón" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10382570> ;
+    ns1:hasArea 4.798439e+06 ;
+    ns1:hasBarrioId "214" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Timón" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/21> .
+
+<https://gastronomad.es/group08/resource/barrio/215> a ns1:Barrio ;
+    rdfs:label "Corralejos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10260772> ;
+    ns1:hasArea 4.672512e+06 ;
+    ns1:hasBarrioId "215" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Corralejos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/21> .
+
+<https://gastronomad.es/group08/resource/mercado/12393> a ns1:Mercado ;
+    rdfs:label "Mercado de Barceló" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010534> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=05a5e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Barceló –a un paso de Malasaña y en el corazón del Madrid más vibrante- suma y sigue. Más de diez mil metros cuadrados de puestos, repartidos en tres plantas, conforman este espacio, doblemente nuevo e integrado en el Centro Polivalente Barceló. Al antiguo edificio -1956- sucede un mercado que es nuevo por dentro y por fuera. La nueva edificación -inaugurada en 2014- ha venido acompañada de una idea nueva: hacer la compra puede o debe ser un placer. Los puestos de comercio tradicional conviven con nuevas iniciativas, que van desde una barbería a una tienda de productos de limpieza ecológicos. El de Barceló es un mercado elevado al cubo -fruta, carne y pescado- o un mercado de tres plantas -verdura, pollo y embutidos- dentro de un cubo gigante. Ahora, el mercado de Barceló dobla la apuesta con Food Gourmet, una isla de los placeres y los sentidos ubicada en la tercera planta y llamada a ser rompeolas del ocio gastronómico en el distrito Centro." ;
+    ns1:hasLatitude 40.42680707802062 ;
+    ns1:hasLongitude -3.6992767323438382 ;
+    ns1:hasMarketId 12393 ;
+    ns1:hasName "Mercado de Barceló" ;
+    ns1:hasOpeningHours "De lunes a viernes de 9 a 14:30 y de 17:30 a 20:30 horas. Sábados de 9 a 15 horas." ;
+    ns1:hasPhone "914475550" ;
+    ns1:hasPostalCode "28004" ;
+    ns1:hasStreetName "BARCELO" ;
+    ns1:hasTransportInfo "Metro: Tribunal (líneas 1, 10), Alonso Martínez (4, 5 y 10) y Bilbao (1 y 4) Bus: 3, 21, 37, 40, 147, 149" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/014> .
+
+<https://gastronomad.es/group08/resource/mercado/12394> a ns1:Mercado ;
+    rdfs:label "Mercado de Pacífico" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35786865> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=a9c872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Verdura de temporada, carne al corte, sardinas limpias y desescamadas. Degustaciones de fruta, pliegos de ofertas de temporada, barriles de cerveza artesana. Todo está aquí, en el mercado de Pacífico, que desde 1959 da servicio al distrito de Retiro. Situado en el centro del triángulo que forman Doctor Esquerdo, Ciudad de Barcelona y Avenida del Mediterráneo, el mercado de Pacífico se ha aclimatado a los nuevos tiempos y ofrece, después de una exhaustiva rehabilitación acometida en 2014, la combinación que mejor resulta en una plaza de abastos: modernidad y tradición, experiencia e imaginación. La variada oferta en puestos dedicados al producto fresco -carnicerías, pescaderías, fruterías y verdulerías, charcuterías y pollerías- se ensancha con nuevos proyectos -una floristería, una dulcería con sabor italo-argentino- y con la aportación de un supermercado de tamaño medio ubicado en la planta alta." ;
+    ns1:hasLatitude 40.40433546207187 ;
+    ns1:hasLongitude -3.6755452423143433 ;
+    ns1:hasMarketId 12394 ;
+    ns1:hasName "Mercado de Pacífico" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14:15 y de 17 a 20:15 horas. Sábados: de 9 a 14:15 horas. Verano: De lunes a viernes: de 9 a 14:15 y de 17:30 a 20:30 horas. Sábados: de 9 a 14:15 horas." ;
+    ns1:hasPhone "915517276" ;
+    ns1:hasPostalCode "28007" ;
+    ns1:hasStreetName "VALDERRIBAS" ;
+    ns1:hasTransportInfo "Metro: Pacífico (línea 1, 6), Menéndez Pelayo (línea 1) Bus: 10, 24, 32, 37, 54, 56, 57, 63, 141, 152 y 156." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/031> .
+
+<https://gastronomad.es/group08/resource/mercado/12396> a ns1:Mercado ;
+    rdfs:label "Mercado de San Isidro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5675401> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=d5d972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "A pocos metros de la calle General Ricardos, vibrante arteria comercial, se encuentra este mercado de tamaño medio que hunde sus raíces en la mitad del siglo pasado. Ocupa el solar donde en su día se instalaban los puestos callejeros, y es un mercado nuevo y antiguo a la vez. Después de una remodelación exhaustiva, el mercado se ha aclimatado a los nuevos tiempos con una oferta que combina los frescos esenciales -carnes, frutas, verduras y pescado- con los ultramarinos y una cierta especialización que apunta, en algunos casos, hacia la tienda gourmet. Además, cuenta con una mediana superficie, dos bares y servicios como mercería, cuchillería y arreglos de costura y bisutería. Los accesos son cómodos y resulta fácil moverse por las calles del mercado." ;
+    ns1:hasLatitude 40.39177425768858 ;
+    ns1:hasLongitude -3.7252453825412246 ;
+    ns1:hasMarketId 12396 ;
+    ns1:hasName "Mercado de San Isidro" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas. Supermercados Hiber S.A.: De lunes a sábado: de 9 a 21 horas. Festivos: de 9:30 a 14:30 horas." ;
+    ns1:hasPhone "914715309" ;
+    ns1:hasPostalCode "28019" ;
+    ns1:hasStreetName "SAN PATRICIO" ;
+    ns1:hasTransportInfo "Metro: Urgel (línea 5) Bus: 34, 35, 118, 119" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/112> .
+
+<https://gastronomad.es/group08/resource/mercado/12398> a ns1:Mercado ;
+    rdfs:label "Mercado de la Paz" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010619> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=c077e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Rodeado de calles señoriales -Ayala, Claudio Coello y Lagasca- y flotando en un piélago de tiendas de alta costura, el mercado de La Paz es un prodigio del comercio de cercanía que da servicio a los vecinos del Barrio de Salamanca y a los que no lo son. El mercado, construido en 1882 siguiendo un modelo -hierro y cristal- de Gustave Eiffel, reúne en sus calles, rincones y veladores muchas “ideas de mercado” que confluyen en una sola: la excelencia. Alrededor del producto, y como celebración cotidiana, ha crecido un entramado de puestos tradicionales que se combinan con servicios de otra naturaleza -peluquería, tintorería, joyería- y con ofertas de esparcimiento sobre el terreno. Matrimonios que viven a dos manzanas y turistas japoneses se cruzan cada día con oficinistas y jefes de cocina de los restaurantes cercanos. Y vinos de Burdeos, bucatini de Italia o bacalao a la riojana comparten espacio con las naranjas de zumo, la carne del valle del Esla, las croquetas gourmet o el cangrejo real. En el Mercado de La Paz existe una destacada presencia de la llamada pequeña restauración, ofreciendo al cliente un genuino fish & chip español, cocina italiana, cocina venezolana, cocina mejicana, cocina española y la llamada cocina verde, basada en frutas, verduras y ensaldadas. Eso hace que a la hora de comer, el Mercado esté especialmente concurrido con un público joven que busca nuevas ofertas culinarias en un ambiente único." ;
+    ns1:hasLatitude 40.42772557961978 ;
+    ns1:hasLongitude -3.6858115591230654 ;
+    ns1:hasMarketId 12398 ;
+    ns1:hasName "Mercado de la Paz" ;
+    ns1:hasOpeningHours "De lunes a viernes: de 9 a 20:30 horas. Sábado: de 9 a 14:30 horas." ;
+    ns1:hasPhone "914350743" ;
+    ns1:hasPostalCode "28001" ;
+    ns1:hasStreetName "AYALA" ;
+    ns1:hasTransportInfo "Metro: Serrano (línea 4) Bus: 1, 5, 9, 14, 19, 21, 27, 45, 51, 53, 74, 150, C" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/041> .
+
+<https://gastronomad.es/group08/resource/mercado/12399> a ns1:Mercado ;
+    rdfs:label "Mercado de Santa María de la Cabeza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010580> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=ed6a72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Casi ochenta años después de su inauguración, el mercado de Santa María de la Cabeza sigue siendo nuevo. Esto se explica por su apariencia renovada, después de obras de rehabilitación que han respetado la fachada original y sus aires art-decó y, sobre todo, por la vitalidad que se respira en el mercado. Hay mucho donde elegir, en muchos puestos distintos, que se reparten en una primera planta donde sólo hay comercio minorista y una segunda donde se combina la oferta de puestos tradicionales -sobre todo, fruterías y verdulerías- con la de un supermercado de tamaño medio. La ubicación del mercado, en el número 41 del Paseo de Santa María de la Cabeza y muy cerca de Embajadores, lo convierte en un remolino de personas y de acontecimientos. Siempre pasa algo, entre sus hileras de puestos o en el vestíbulo: un zancudo que ofrece una degustación de kakis, niños que hacen figuritas para el belén del mercado o vecinos que inmortalizan rincones para un concurso de fotografía." ;
+    ns1:hasLatitude 40.40291810276811 ;
+    ns1:hasLongitude -3.6972853519882434 ;
+    ns1:hasMarketId 12399 ;
+    ns1:hasName "Mercado de Santa María de la Cabeza" ;
+    ns1:hasOpeningHours "Invierno De lunes a viernes de 9 a 14 y de 17 a 20 horas Sábado de 9 a 14 horas Verano (de mayo a octubre, ambos inclusive) De lunes a viernes de 9 a 14 y de 17:30 a 20:30 horas Sábado de 9 a 14 horas" ;
+    ns1:hasPhone "915288015" ;
+    ns1:hasPostalCode "28045" ;
+    ns1:hasStreetName "SANTA MARIA DE LA CABEZA" ;
+    ns1:hasTransportInfo "Metro: Palos de la Frontera (línea 3). Bus: 6, 8, 19, 27, 45, 47, 55, 59, 60, 78, 85, 86, 148, 247." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/026> .
+
+<https://gastronomad.es/group08/resource/mercado/12400> a ns1:Mercado ;
+    rdfs:label "Mercado de Guillermo de Osma, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16606346> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=ea86e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Abierto al público en 1970 y doblemente remodelado en el presente siglo, el mercado Guillermo de Osma es una plaza de abastos en un barrio donde abundan las plazas, al costado de la calle Embajadores. Es el sitio donde los vecinos de La Arganzuela encuentran lo necesario para llenar la nevera y cubrir la mesa. Hay decenas de puestos entre carnicerías y verdulerías, fruterías y pescaderías, pollerías, salchicherías y casquerías, cuya oferta se completa con un supermercado de medianas dimensiones. Los accesos son cómodos y la disposición de los locales, repartidos en islas y calles, facilita el tránsito de clientes. El mercado Guillermo de Osma es también un centro de servicios, un lugar donde afilar un cuchillo, arreglar una cremallera o reparar un reloj." ;
+    ns1:hasLatitude 40.3949437306698 ;
+    ns1:hasLongitude -3.6960129848486107 ;
+    ns1:hasMarketId 12400 ;
+    ns1:hasName "Mercado de Guillermo de Osma, Madrid" ;
+    ns1:hasOpeningHours "Mercado tradicional: Lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábados y visperas de festivos de 9 a 14:30 horas. Mercado gastronómico: Lunes a jueves de 9 a 22 horas. Viernes y visperas de festivos de 9 a 24 horas. Domingos y festivos 11:30 a 17:30 horas." ;
+    ns1:hasPhone "914904753" ;
+    ns1:hasPostalCode "28045" ;
+    ns1:hasStreetName "MIGUEL ARREDONDO" ;
+    ns1:hasTransportInfo "Metro: Legazpi (líneas 3 y 6) Bus: 6 , 8 , 18 , 19 , 45 , 47 , 59 , 62 , 76 , 78 , 85 , 86 , 148 , 247." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/023> .
+
+<https://gastronomad.es/group08/resource/mercado/12402> a ns1:Mercado ;
+    rdfs:label "Mercado de Maravillas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010549> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=b3e7e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El Mercado de Maravillas no se acaba nunca. Todo cabe en este mercado grande, tendente a infinito. El trasiego incesante de sus pescaderías cuadrangulares -atienden por los cuatro costados- y el bullicio de las fruterías donde caben hectáreas de huerta alternan con pequeñas cafeterías y tiendas minúsculas. En su interior cabe un mundo, y en los contornos de ese mundo destaca la cubierta en forma de dientes de sierra -una luz cenital se cuela por los enormes ventanales- y la fachada en ladrillo visto con marquesina de hormigón en voladizo. El mercado cuenta con dos parkings con capacidad para más de 350 vehículos, accesos por cuatro puntos (Bravo Murillo, Hernani, Palencia y por la plaza Condesa de Gavia), ascensores, rampas de servicio, cajero automático, calefacción y aire acondicionado. En un lugar tan enorme como el Mercado de Maravillas, también hay sitio para proyectos ecosostenibles: parte de la energía eléctrica del mercado proviene de acumuladores de placas solares situados en su tejado." ;
+    ns1:hasLatitude 40.449060922663605 ;
+    ns1:hasLongitude -3.7034696566148426 ;
+    ns1:hasMarketId 12402 ;
+    ns1:hasName "Mercado de Maravillas" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábado: de 9 a 15 horas. Verano (de junio a octubre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 15 horas." ;
+    ns1:hasPhone "915334030" ;
+    ns1:hasPostalCode "28020" ;
+    ns1:hasStreetName "BRAVO MURILLO" ;
+    ns1:hasTransportInfo "Metro: Cuatro Caminos (líneas 1, 2 y 6) , Alvarado (línea 1) Bus: 3, 45, 64, 66, 124, 128, 149, C2, F" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/062> .
+
+<https://gastronomad.es/group08/resource/mercado/12403> a ns1:Mercado ;
+    rdfs:label "Mercado de Vallehermoso" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27302202> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=c35b72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el Mercado de Vallehermoso se vende carne de Miraflores y fruta seleccionada, se forran botones y se corta sushi, se copian llaves y se escancia vermut. Se hacen cosas que parecen nuevas en un lugar que respira tradición, y se hacen cosas antiguas en un sitio que parece nuevo. La idea de orden y eficiencia, que sobrevuela el ensanche de Arapiles, se traslada a este mercado racional y practicable, que ahora cuenta con el gozoso sobresalto de nuevas fórmulas de éxito alrededor de la comida. El mercado funciona como una máquina bien engrasada: las verdulerías y las carnicerías, las pescaderías y las pollerías llenan las despensas y neveras de los vecinos y, también, alimentan los fogones de los bares y pequeños -algunos son tan pequeños como una ventanilla- restaurantes que han pasado a formar parte indispensable del paisaje con su variadísima oferta. Se puede dar la vuelta al mundo -de Vietnam al D.F., de Guayaquil a Kuala Lumpur- sin salir de un mostrador del Mercado de Vallehermoso, y se puede dar la vuelta al mercado sin salir del mundo de la comida." ;
+    ns1:hasLatitude 40.43413801893949 ;
+    ns1:hasLongitude -3.7085488662890986 ;
+    ns1:hasMarketId 12403 ;
+    ns1:hasName "Mercado de Vallehermoso" ;
+    ns1:hasOpeningHours "De lunes a sábado: de 9 a 23:30 horas. Domingo: de 11 a 16:30 horas." ;
+    ns1:hasPhone "914475467" ;
+    ns1:hasPostalCode "28015" ;
+    ns1:hasStreetName "VALLEHERMOSO" ;
+    ns1:hasTransportInfo "Metro: Quevedo (línea 2) y Canal (líneas 2 y 7) Bus: 2, 12, 16, 37, 61, 149, 202" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/072> .
+
+<https://gastronomad.es/group08/resource/mercado/12404> a ns1:Mercado ;
+    rdfs:label "Mercado de Tirso de Molina" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010584> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=8aba72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Más allá de Madrid Río, o más acá, asomado a la plaza de Huarte de San Juan y a dos manzanas de la Avenida de Extremadura, el mercado de Tirso de Molina es un edificio singular donde habita un pequeño mundo de comercio. El mercado ofrece la comodidad de un recorrido en una sola planta, con veinticinco puestos especializados en alimentación y con otros servicios como un taller de reparaciones de electricidad y un colmado de alimentación ecológica. Todos los mercados incluyen entre sus pliegues alguna página de la historia local, más o menos cercana, más o menos remota, y en el mercado de Tirso de Molina el poso de la historia se manifiesta en su característica fachada de ladrillo visto, donde puede verse un escudo republicano que recuerda el año de su inauguración -1932-, y en una de las vigas del techo, partida por efectos de un obús lanzado durante la Guerra Civil. Pero en el mercado de Tirso de Molina no sólo se escribe la historia, sino que se vive cada día -fluida relación entre vecinos y comerciantes, interacción con el entorno- y de vez en cuando incluso se graba: en 2016 se rodaron algunas escenas de la película Que Dios nos perdone." ;
+    ns1:hasLatitude 40.41295729782629 ;
+    ns1:hasLongitude -3.7260532291020647 ;
+    ns1:hasMarketId 12404 ;
+    ns1:hasName "Mercado de Tirso de Molina" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano (de mayo a septiembre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas." ;
+    ns1:hasPhone "914645235" ;
+    ns1:hasPostalCode "28011" ;
+    ns1:hasStreetName "DOÑA URRACA" ;
+    ns1:hasTransportInfo "Metro: Puerta del Angel (línea 6). Bus: 25, 31, 33, 36, 39, 65, 138." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/102> .
+
+<https://gastronomad.es/group08/resource/mercado/12405> a ns1:Mercado ;
+    rdfs:label "Mercado de Bami" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35666831> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=be75e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el Barrio del Carmen, a dos manzanas de la calle Alcalá y entre una hilera de casas de cuatro pisos, está el mercado de Bami, construido en el año 1954. Su exterior luce un característico aspecto industrial, con cubierta en diente de sierra y muros de fábrica de ladrillo. En su interior encontramos, además de una completa oferta de alimentación (frutería, pescadería, carnicería, charcutería, obrador de panadería, y supermercado), un moderno ginmasio." ;
+    ns1:hasLatitude 40.430694913121776 ;
+    ns1:hasLongitude -3.655377903084208 ;
+    ns1:hasMarketId 12405 ;
+    ns1:hasName "Mercado de Bami" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábados de 9 a 14 horas. Verano (de abril a septiembre): De lunes a viernes de 9 a 14 y de 17:30 a 20:30 horas. Sábados de 9 a 14 horas." ;
+    ns1:hasPhone "914013839" ;
+    ns1:hasPostalCode "28017" ;
+    ns1:hasStreetName "BAMI" ;
+    ns1:hasTransportInfo "Metro: Carmen (línea 5) Bus: 38, 106, 110, 146, 210." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/151> .
+
+<https://gastronomad.es/group08/resource/mercado/12406> a ns1:Mercado ;
+    rdfs:label "Mercado de los Mostenses" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010627> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=531c72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "A espaldas de la Gran Vía, y dentro de un edificio de aire racionalista, habita un mercado que se ha hecho grande de manera natural. El mercado de los Mostenses es un organismo vivo donde se alterna lo imprescindible -una amplia oferta en productos frescos a precios muy competitivos- con lo imprevisible: un colmado de productos coreanos, una zurcidora china o un dispensario de caviar iraní. Repartidos en tres plantas o ubicados a pie de calle, los más de cien puestos del mercado abarcan un espectro amplísimo del negocio alimentario -con nutrida representación de la gastronomía latinoamericana y oriental- y ofrecen servicios variados -peluquería, reprografía, floristería-, además de contar con una planta reservada para oficinas. La historia del mercado discurre paralela a la de la propia Gran Vía. Antes de la inauguración del edificio actual, el mercado había conocido otra ubicación cercana, en el solar sobre el que luego se levantaría el cine Azul. La piqueta se llevó por delante el viejo mercado de Los Mostenses, durante la construcción del tercer tramo de la Gran Vía (1925), y hubo que esperar a 1946 para que la plaza volviera a tener su central de abastos." ;
+    ns1:hasLatitude 40.423243776104 ;
+    ns1:hasLongitude -3.7089296405152186 ;
+    ns1:hasMarketId 12406 ;
+    ns1:hasName "Mercado de los Mostenses" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábados de 9 a 14 horas. Verano (del 15 de junio al 15 de septiembre): De lunes a jueves de 9 a 14 y de 17:30 a 20 horas. Viernes de 9 a 14 y de 17:30 a 20:30 horas. Sábados de 9 a 14 horas." ;
+    ns1:hasPhone "915425838" ;
+    ns1:hasPostalCode "28015" ;
+    ns1:hasStreetName "MOSTENSES" ;
+    ns1:hasTransportInfo "Metro: Noviciado (línea 2), Plaza de España (línea 3, 10). Bus: 1, 2, 44, 46, 74, 75, 133, 138, 148, 202, C." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/015> .
+
+<https://gastronomad.es/group08/resource/mercado/12407> a ns1:Mercado ;
+    rdfs:label "Mercado de Mediodía-Entrevías" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35671819> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=1a0872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado Mediodía-Entrevías mira hacia dentro y mira hacia afuera. Dentro hay una mediana superficie donde los vecinos pueden proveerse de todo lo necesario para llenar despensas y neveras -frutas y verduras, carnicería y pollería, pescaderías y ultramarinos en general-. Fuera, es decir, en el cinturón de locales con salida a la calle, hay una tienda de ropa deportiva y una lencería, dos sucursales bancarias, una casa de electrodomésticos y, también, un restaurante especializado en kebabs." ;
+    ns1:hasLatitude 40.37831782244751 ;
+    ns1:hasLongitude -3.6692420255769287 ;
+    ns1:hasMarketId 12407 ;
+    ns1:hasName "Mercado de Mediodía-Entrevías" ;
+    ns1:hasOpeningHours "De lunes a sábados de 9 a 21 horas." ;
+    ns1:hasPhone "915071765" ;
+    ns1:hasPostalCode "28053" ;
+    ns1:hasStreetName "CAMPIÑA" ;
+    ns1:hasTransportInfo "Bus: 24, 102, 103, 111 Renfe: Entrevías" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/131> .
+
+<https://gastronomad.es/group08/resource/mercado/12408> a ns1:Mercado ;
+    rdfs:label "Mercado de Usera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35789412> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=270b72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Usera se mueve. Los tenderos venden y los clientes compran, los productos frescos van de un lado a otro del mostrador y la gente entra y sale y, entre tanto, pasan más cosas. Lecturas poéticas -Poetas a sus puestos-, intervenciones artísticas y cuentacuentos conviven con la actividad natural de una plaza de abastos: las peras de agua bajan, el lomo de buey se mantiene y el precio del pescado fluctúa. Ubicado en plena calle Amparo Usera, junto a la boca de metro y en un entorno de gran agitación comercial, el mercado de Usera, que abrió sus puertas en 1959, es un hervidero por dentro y por fuera." ;
+    ns1:hasLatitude 40.38709779232295 ;
+    ns1:hasLongitude -3.706253056063665 ;
+    ns1:hasMarketId 12408 ;
+    ns1:hasName "Mercado de Usera" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano (de abril a octubre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas." ;
+    ns1:hasPhone "915005099" ;
+    ns1:hasPostalCode "28026" ;
+    ns1:hasStreetName "AMPARO USERA" ;
+    ns1:hasTransportInfo "Metro: Usera (línea 6) Bus: 6, 47, 78, 247" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/125> .
+
+<https://gastronomad.es/group08/resource/mercado/12409> a ns1:Mercado ;
+    rdfs:label "Mercado de Vicálvaro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35789752> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=672d6fdb2541f010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "No hay barrio sin comercios y por eso el mercado de Vicálvaro, con su oferta de tiendas agrupadas bajo un mismo techo, hace barrio y hace Vicálvaro. El mercado, inaugurado en 1987 con un espíritu de “galería comercial de barrio” y posteriormente reformado, es un espacio moderno, funcional y luminoso con mucho que ofrecer. Cuenta con un supermercado de tamaño medio para que las familias del casco histórico de Vicálvaro llenen la despensa y la nevera -productos frescos y alimentación en general-, con una amplia oferta de tiendas especializadas - moda y complementos, equipamiento del hogar, servicios de belleza, restauración- y con otras facilidades, como una zona infantil y un aparcamiento propio." ;
+    ns1:hasLatitude 40.4058062645599 ;
+    ns1:hasLongitude -3.6082992742182958 ;
+    ns1:hasMarketId 12409 ;
+    ns1:hasName "Mercado de Vicálvaro" ;
+    ns1:hasOpeningHours "De lunes a sábados de 8:30 a 21 horas." ;
+    ns1:hasPhone "913199252" ;
+    ns1:hasPostalCode "28032" ;
+    ns1:hasStreetName "ARTILLEROS" ;
+    ns1:hasTransportInfo "Metro: Vicálvaro (línea 9)" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/191> .
+
+<https://gastronomad.es/group08/resource/mercado/12410> a ns1:Mercado ;
+    rdfs:label "Mercado de San Pascual" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35668857> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=412a72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado abastece desde hace más de medio siglo los hogares del barrio de San Pascual y de La Concepción -podría decirse que es un mercado entre dos barrios- y es una buena opción para los empleados de las oficinas cercanas. La venta de frescos -carne y pescado, pollo y mariscos, fruta y verdura- se alterna con los negocios de ultramarinos en el interior, y los locales exteriores se dedican a la restauración y a servicios variados: droguería, ropa y calzado infantil, moda femenina, tienda gourmet y farmacia. En 2014 experimentó una remodelación integral, se facilitaron los accesos y se instaló un supermercado cuya oferta complementa la de los puestos tradicionales. La vida y el pulso del barrio de San Pascual se manifiestan también en actividades que trascienden lo meramente comercial, como ferias de artesanía, desfiles de modelos, rutas gastronómicas o concursos de dibujo infantil." ;
+    ns1:hasLatitude 40.43826322016393 ;
+    ns1:hasLongitude -3.6536591990125484 ;
+    ns1:hasMarketId 12410 ;
+    ns1:hasName "Mercado de San Pascual" ;
+    ns1:hasOpeningHours "Invierno De lunes a viernes: de 9 a 14 y de 17 a 20 horas Sábados: de 9 a 14 horas Verano De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas Sábados: de 9 a 14 horas" ;
+    ns1:hasPhone "910511726" ;
+    ns1:hasPostalCode "28027" ;
+    ns1:hasStreetName "VIRGEN DEL VAL" ;
+    ns1:hasTransportInfo "Metro: Barrio de la Concepción (línea 7) Bus: 21, 48, 146" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/155> .
+
+<https://gastronomad.es/group08/resource/mercado/12412> a ns1:Mercado ;
+    rdfs:label "Mercado de Prosperidad, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35647247> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=ffe872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Prosperidad no sólo se reinventa, también se retroalimenta. Más de sesenta años después de abrir sus puertas, y después de un proceso de renovación que se ha traducido en luz, espacio y comodidad, el mercado ha encontrado un nuevo sentido en la combinación de la tradicional oferta de una plaza de abastos -producto fresco, calidad contrastada y precios interesantes- con el espíritu gourmet de nuevas propuestas. Lo esencial y lo excelente conviven y alternan, ya sea en el mostrador de una verdulería o en la barra de una taberna con pinchos de autor. Unos puestos llaman a otros, y todos llaman al cliente. Asomado a la plaza de Prosperidad, y con salida a la caudalosa calle de López de Hoyos, el mercado, que cuenta con el complemento de una mediana superficie, es un lugar al que ir para hacer la compra y, también, un lugar para permanecer y empaparse de vida de barrio." ;
+    ns1:hasLatitude 40.4443619472988 ;
+    ns1:hasLongitude -3.674118079721278 ;
+    ns1:hasMarketId 12412 ;
+    ns1:hasName "Mercado de Prosperidad, Madrid" ;
+    ns1:hasOpeningHours "Invierno De lunes a viernes de 9 a 14 y de 17 a 20:30 horas. Sábados de 9 a 14:30 horas. Verano: De lunes a viernes de 9 a 14 y de 17:30 a 20:30 horas. Sábados de 9 a 14:30 horas." ;
+    ns1:hasPhone "914139897" ;
+    ns1:hasPostalCode "28002" ;
+    ns1:hasStreetName "LOPEZ DE HOYOS" ;
+    ns1:hasTransportInfo "Metro: Prosperidad (línea 4). Bus: 1, 9, 29, 52, 73." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/053> .
+
+<https://gastronomad.es/group08/resource/mercado/12413> a ns1:Mercado ;
+    rdfs:label "Mercado de Chamartín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35646734> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=5bc5e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Chamartín lo hacen las bancas y los puestos, las tiendas y locales exteriores, los comerciantes y los clientes y, por encima de todo, el producto. Abierto desde 1962 en la esquina de Potosí con Bolivia, tiene su seña de identidad en la excelencia, más allá del gourmet. El mejor queso del mundo, las setas más jugosas o la pularda más suculenta pasan por aquí. En el mercado de Chamartín, la primera estación del placer consiste en caminar por sus calles y contemplar los mostradores de sus carnicerías, las luminosas pirámides de sus fruterías y las palpitantes cajas de pescados y mariscos. El viaje continúa con la compra misma, que hace efectiva la promesa de un regalo para los sentidos, y ni siquiera termina al salir del edificio, cuya colorida fachada despunta entre la serenidad del barrio de Hispanoamérica." ;
+    ns1:hasLatitude 40.457311867437326 ;
+    ns1:hasLongitude -3.678056977192461 ;
+    ns1:hasMarketId 12413 ;
+    ns1:hasName "Mercado de Chamartín" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábado de 9 a 14 horas. Verano (julio y agosto): De lunes a viernes de 9 a 14 y de 17:30 a 20 horas. Sábado de 9 a 14 horas." ;
+    ns1:hasPhone "914575350" ;
+    ns1:hasPostalCode "28016" ;
+    ns1:hasStreetName "BOLIVIA" ;
+    ns1:hasTransportInfo "Metro: Colombia (líneas 8, 9) Bus: 7, 11, 14, 16, 29, 40, 51, 52, 87" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/054> .
+
+<https://gastronomad.es/group08/resource/mercado/12414> a ns1:Mercado ;
+    rdfs:label "Mercado de Diego de León" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35787403> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=f716e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el mercado de Diego de León hay sitio para todos. Los jefes de cocina de los restaurantes de la zona, los oficinistas y los clientes del vecindario acuden al mercado con un mismo objetivo: la cercanía y la confianza con el comerciante. Forma parte del tejido comercial del barrio y lo abastece de los frescos imprescindibles -carnes y pescados, frutas y verduras, aves y huevos- desde 1939. Conserva algunos rótulos originales de singular belleza. En el mercado de Diego de León lo esencial convive con lo fundamental: es el sitio en el que comprar una caja de botellas de vino o un kilo de peras Conferencia, el sitio en el que encargar el tapizado de un sofá o enmarcar un cuadro, el sitio en el que lo gourmet se convierte en lo natural. Público fiel de toda la vida. Gente del barrio y alrededores. Los comerciantes conocen a sus clientes." ;
+    ns1:hasLatitude 40.43475434372196 ;
+    ns1:hasLongitude -3.6824756273454726 ;
+    ns1:hasMarketId 12414 ;
+    ns1:hasName "Mercado de Diego de León" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábado de 9 a 14 horas. Verano: De lunes a viernes de 9 a 14 y de 17:30 a 20:30 horas. Sábado de 9 a 14 horas." ;
+    ns1:hasPhone "914313591" ;
+    ns1:hasPostalCode "28006" ;
+    ns1:hasStreetName "DIEGO DE LEON" ;
+    ns1:hasTransportInfo "Metro: Nuñez de Balboa (líneas 5, 9) Bus: 9, 16, 19, 51, 61, 74, C." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/046> .
+
+<https://gastronomad.es/group08/resource/mercado/12416> a ns1:Mercado ;
+    rdfs:label "Mercado de San Fernando" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010571> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=9466e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de San Fernando es un lugar de paso y también un sitio para perderse, ya sea mirando al techo, cruzado de fluorescentes, ya sea abismándose en los mostradores de sus verdulerías y carnicerías, entre los pliegues de un pollo de corral o tras las aletas de un pez espada. Es una ciudad -o un pueblo de cualquier parte- metida en una plaza de abastos con los techos altísimos y rematados en una claraboya. El edificio, remozado y accesible, conserva la solemne fachada de 1944 y su escalinata de piedra con aires de Palacio de Justicia (hay otro acceso al nivel de la calle). Durante los fines de semana, San Fernando se llena de gente, de actividad cultural y de diversidad. Entre semana vuelve la calma y los puestos del mercado tradicional despliegan sus encantos." ;
+    ns1:hasLatitude 40.407598710636066 ;
+    ns1:hasLongitude -3.7039098865773954 ;
+    ns1:hasMarketId 12416 ;
+    ns1:hasName "Mercado de San Fernando" ;
+    ns1:hasOpeningHours "Lunes: de 9 a 14:15 y de 17 a 20 horas. Martes a jueves: de 9 a 21 horas Viernes y sábado: de 9 a 23 horas Domingo: de 11 a 17 horas, solo ocio y restauración." ;
+    ns1:hasPhone "915272512" ;
+    ns1:hasPostalCode "28012" ;
+    ns1:hasStreetName "EMBAJADORES" ;
+    ns1:hasTransportInfo "Metro: Embajadores (línea 3) , Lavapies (línea 3) Bus: 27, 34 , 36, 41, 60, 78, 116, 119, 148 , C1, M1. Renfe: Embajadores." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/012> .
+
+<https://gastronomad.es/group08/resource/mercado/12417> a ns1:Mercado ;
+    rdfs:label "Mercado de San Antón" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010567> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=e26972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Al mercado de San Antón se va a hacer la compra y a buscar la felicidad, y la felicidad puede encontrarse entre las escamas de un besugo, en el interior de una saca de lentejas o en un mostrador con quince tipos de foie de pato. El mercado, situado en el corazón del barrio de Chueca, a cuatro pasos de la Gran Vía, no sólo se ha reinventado conceptualmente sino también en el plano físico. En 2011 se inauguró el nuevo edificio, lleno de luz y de aire, y se puso en práctica una idea distinta del comercio minorista de alimentación. Hoy en día, el mercado de San Antón consta de tres plantas y la actividad nunca cesa. En su apuesta por la gastronomía gourmet, combinada con el abastecimiento de frescos esenciales, hay lugar para la cultura -conciertos y exposiciones-, el ocio -tascas y restaurantes- y la contemplación, pues el mercado es también una gran plaza con un enorme patio central y su bóveda acristalada." ;
+    ns1:hasLatitude 40.422042629795236 ;
+    ns1:hasLongitude -3.697565301846024 ;
+    ns1:hasMarketId 12417 ;
+    ns1:hasName "Mercado de San Antón" ;
+    ns1:hasOpeningHours "Planta baja. Supermercado: de lunes a sábado de 10 a 22 horas, pudiendo abrir los domingos autorizados por la autoridad competente. Planta 1&ordf;. Mercado: de lunes a sábado de 10 a 22 horas. Planta 2&ordf;. Tapeo y comida rápida: de lunes a domingo de 10 a 24 horas. Planta 3&ordf;. Restauración: Domingo a jueves de 10 a 24 h. Viernes y sábado de 10 a 1:30 h. de la madrugada." ;
+    ns1:hasPhone "913300730" ;
+    ns1:hasPostalCode "28004" ;
+    ns1:hasStreetName "AUGUSTO FIGUEROA" ;
+    ns1:hasTransportInfo "Metro: Chueca (línea 5), Banco de España (línea 2), Gran Vía (línea 1 y 5). Bus: 1, 2, 3, 40, 46, 74, 146, 149, 202." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/014> .
+
+<https://gastronomad.es/group08/resource/mercado/12418> a ns1:Mercado ;
+    rdfs:label "Mercado de Antón Martín, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9031626> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=cb05e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Del techo desciende el taconeo de la escuela de arte flamenco y del suelo ascienden los golpes de las carretillas que traen y llevan género. Entre una cosa y otra, se abre paso una amplia oferta de ocio y restauración que se complementa -dialoga- con los puestos del mercado tradicional: carnicerías y pollerías, verdulerías y fruterías y pescaderías que sirven fuera y dentro del mercado. El mercado de Antón Martín es un trasiego de gente que compra, de gente que se sienta a comer y de gente que se lo lleva a casa. Aunque el mercado, tal y como lo conocemos hoy, se abrió al público en 1941, hace más de trescientos años que se vende comida en la plaza de Antón Martín. Asomado a la calle Atocha, con un ojo puesto en el Barrio de las Letras y otro en Lavapiés, presenta una imagen en constante renovación -fachada intervenida por enormes grafitis- que se corresponde con lo que hay dentro: actividad permanente alrededor de la comida, ya sea un plato de ostras, media docena de croquetas de autor o kilo y medio de calabacines. Inaugurado en el año 1941, el mercado de Antón Martín, situado en el barrio de Embajadores, junto al Cine Doré, sede de la Filmoteca Española, cuenta con más de 80 locales, entre puestos interiores y tiendas exteriores." ;
+    ns1:hasLatitude 40.411422452721546 ;
+    ns1:hasLongitude -3.6988110198857145 ;
+    ns1:hasMarketId 12418 ;
+    ns1:hasName "Mercado de Antón Martín, Madrid" ;
+    ns1:hasOpeningHours "Establecimientos del mercado tradicional: de lunes a viernes de 9 a 21 horas y sábados de 9 a 15 horas. Horario de restaruación: de lunes a viernes de 9 a 23:30 horas. Sábado de 15 a 18 horas (acceso por Duque de Fernán Núñez)" ;
+    ns1:hasPhone "913690620" ;
+    ns1:hasPostalCode "28012" ;
+    ns1:hasStreetName "SANTA ISABEL" ;
+    ns1:hasTransportInfo "Metro: Anton Martin (línea 1) Bus: 6, 26, 32" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/012> .
+
+<https://gastronomad.es/group08/resource/mercado/12419> a ns1:Mercado ;
+    rdfs:label "Mercado de la Cebada" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6010611> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=7a47e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Mucha gente abre la boca cuando entra al Mercado de la Cebada, y lo hace sobre todo por dos razones: los estímulos sensoriales que suponen la multitud de puestos desplegados arriba y abajo, a izquierda y derecha, y el asombro que producen sus cúpulas de colores. Una vez dentro, los sentidos comienzan a trabajar en todas las direcciones: el mercado se huele, se oye, se palpa, se ve y se saborea. Levantado en 1868, derribado en 1956 y reconstruido dos años después, el Mercado de la Cebada no está donde está por casualidad. Ubicado sobre el solar donde se vendían cereales, y especialmente cebada, hace ya quinientos años, ahora es un mercado de abastos con una vida propia que tampoco es casualidad. Situado en la encrucijada de barrios palpitantes como El Rastro o La Latina, y a pocos minutos del kilómetro 0, es un ejemplo de cómo las nuevas fórmulas de negocio -catas de vino, degustaciones de marisco y pescado durante los fines de semana- pueden revitalizar un espacio sin renunciar a su esencia." ;
+    ns1:hasLatitude 40.41129262886917 ;
+    ns1:hasLongitude -3.7097706603113547 ;
+    ns1:hasMarketId 12419 ;
+    ns1:hasName "Mercado de la Cebada" ;
+    ns1:hasOpeningHours "Lunes a viernes: 9 a 14 y de 17:00 a 20:30 horas. Sábados: 9 a 18 horas. Primer domingo de cada mes: de 11 a 17 horas." ;
+    ns1:hasPhone "913666966" ;
+    ns1:hasPostalCode "28005" ;
+    ns1:hasStreetName "CEBADA" ;
+    ns1:hasTransportInfo "Metro: La Latina (línea 5) Bus: 17, 18, 23, 31, 35, 50, 60, 65." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/011> .
+
+<https://gastronomad.es/group08/resource/mercado/12420> a ns1:Mercado ;
+    rdfs:label "Mercado de San Enrique" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35788313> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=8fa972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el mercado de San Enrique, al lado de Bravo Murillo y entre Estrecho y Tetuán, lo natural es llenar la cesta de la compra con productos frescos, y hacerlo a precios interesantes. El mercado, que se inauguró en 1965, renovó su imagen exterior en 2008, y también sus instalaciones. El resultado es una plaza de abastos cómoda, funcional, en la que los vecinos encontrarán las ventajas del comercio minorista tradicional -cercanía, experiencia y consejo tras los mostradores de las carnicerías, pescaderías, fruterías, pollerías y charcuterías- combinadas con las exigencias de los nuevos tiempos: accesos diáfanos, buena iluminación, y la baza de un amplio supermercado para completar la oferta. Además, el mercado cuenta con locales reservados para oficinas y con tiendas exteriores -desde una peluquería a una empresa de traducciones juradas, pasando por un taller de costura- que dinamizan la calle de San Enrique y la convierten en una referencia del pequeño comercio en la zona." ;
+    ns1:hasLatitude 40.456033970000796 ;
+    ns1:hasLongitude -3.7004877796909534 ;
+    ns1:hasMarketId 12420 ;
+    ns1:hasName "Mercado de San Enrique" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 20 horas. Sábados: de 9 a 15 horas. Verano: De lunes a viernes: de 9 a 20:30 horas. Sábados: de 9 a 15 horas. Supermercado Mercadona: De lunes a sábados: de 9:15 a 21:15 horas" ;
+    ns1:hasPhone "915720467" ;
+    ns1:hasPostalCode "28020" ;
+    ns1:hasStreetName "SAN ENRIQUE" ;
+    ns1:hasTransportInfo "Metro: Estrecho (línea 1) Bus: 3, 64, 66, 124, 126, 128" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/062> .
+
+<https://gastronomad.es/group08/resource/mercado/12422> a ns1:Mercado ;
+    rdfs:label "Mercado de Chamberí, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16606367> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=a1f5e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el mercado de Chamberí, la Corte del Faraón hace esquina con la Rosa del azafrán, y los carabineros se cruzan con los ajos de Pedroñeras y con las sacas de alubias verdinas. Lo primero se explica porque las calles tienen nombre de zarzuela, y lo segundo porque la amplia oferta de productos frescos abarca un amplio espectro que va desde la quesería nacional e internacional a las carnes selectas o al pescado más escogido, sin descuidar los productos de la huerta y las aves de corral. Pero, además, en el mercado de Chamberí, al esparcimiento le han dado un nombre, La Chispería, que hace alusión a los antiguos chisperos o empleados de las herrerías que abundaban por la zona. Bares y tascas se agrupan en un espacio propio, dentro de la única y diáfana planta, y ensanchan los límites del tiempo -horario ampliado- y, también, los de la cocina de mercado." ;
+    ns1:hasLatitude 40.43620300971715 ;
+    ns1:hasLongitude -3.6978649027841857 ;
+    ns1:hasMarketId 12422 ;
+    ns1:hasName "Mercado de Chamberí, Madrid" ;
+    ns1:hasOpeningHours "Horario mercado: De lunes a viernes: de 9:30 a 14:30 y de 17:30 a 20:30 horas. Sábado: de 9:30 a 14:30 horas. Horario La Chispería: Lunes: Cerrado. De martes a jueves: de 12:30 a 24 horas. Viernes y sábado: de 12:30 a 2 horas. Domingo: de 12:30 a 17:30 horas." ;
+    ns1:hasPhone "914469574" ;
+    ns1:hasPostalCode "28010" ;
+    ns1:hasStreetName "ALONSO CANO" ;
+    ns1:hasTransportInfo "Metro: Iglesia (línea 1) , Alonso Cano (línea 7). Bus: 5, 12, 16, 61." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/074> .
+
+<https://gastronomad.es/group08/resource/mercado/12423> a ns1:Mercado ;
+    rdfs:label "Mercado de Las Águilas, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35669891> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=6db7e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Todo lo que ocurre en el Barrio de Las Águilas pasa por su mercado, que es plaza de abastos y es también punto de encuentro para los vecinos, lugar de paso y el sitio donde quedarse a pasar la tarde. Este mercado, que se levantó en 1979 al calor del desarrollo residencial de la zona, mantiene la pujanza comercial y se ha convertido en una referencia para los nuevos residentes del cercano PAU de Carabanchel, que acuden atraídos por la comodidad de las instalaciones -renovadas recientemente- y por las facilidades de aparcamiento en la zona. Una vez dentro, lo que manda en Las Águilas es el producto y lo variado de la oferta. Decenas de puestos de venta, con excelentes establecimientos de alimentación tradicional (carnicerías, pescaderías, pollerías, fruterías) complementan su oferta con algunos puestos y tiendas exteriores especializados en comercio no alimentario (textil, joyería, equipamiento de hogar, peluquería) y hostelería. Además, en la planta superior del edificio del mercado, la Asociación de Vecinos Las Águilas despliega una intensa actividad: talleres, actividades culturales, una radio local y servicio de asesoramiento legal." ;
+    ns1:hasLatitude 40.37771961975467 ;
+    ns1:hasLongitude -3.7683778002246617 ;
+    ns1:hasMarketId 12423 ;
+    ns1:hasName "Mercado de Las Águilas, Madrid" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábado: de 9 a 14 horas. Verano (junio a septiembre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas." ;
+    ns1:hasPhone "915095343" ;
+    ns1:hasPostalCode "28044" ;
+    ns1:hasStreetName "BLAS CABRERA" ;
+    ns1:hasTransportInfo "Bus: 17, 34, 39, 117, 139, 155" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/107> .
+
+<https://gastronomad.es/group08/resource/mercado/12424> a ns1:Mercado ;
+    rdfs:label "Mercado de Alto de Extremadura" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35669407> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=75e4e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el Mercado de Alto de Extremadura cualquier ocasión es buena para acercarse (y acercar) a los vecinos: un partido de fútbol o el día del patrón, la inminencia del año nuevo o la celebración de un aniversario. La vida se renueva cada día en este mercado, abierto al público en 1974 y renovado en 2011, que combina la oferta tradicional de productos frescos, variantes y ultramarinos en puestos especializados con el servicio de un supermercado de medianas dimensiones. La veteranía y la confianza -comercio de cercanía- son aquí una constante, que cristaliza durante los fines de semana en degustaciones de platos de auténtica cocina de mercado: paella de campo o callos a la madrileña. Ubicado en el Paseo de los Jesuitas -muchos lo conocen todavía como “el mercado de los Jesuitas”- su área de influencia desborda los límites del barrio de Puerta del Ángel y se extiende a lo largo del Paseo de Extremadura. Este mercado abrió sus puertas por vez primera en junio de 1974 y tras 37 años de actividad se reinaugura en 2.011 para ofrecer a sus clientes la calidad, el servicio y el saber hacer de sus comercios típicos en un mercado tradicional, pero en un espacio renovado. Entre sus 26 puestos podrán encontrar distintos preparados y embutidos en carnes y pollos, chacinas regionales e ibéricas, frutas cortadas y en zumo, carnes exóticas, legumbres y encurtidos a granel directos del productor, productos extranjeros, carnes con denominación de orígen, podrá arreglar sus zapatos y duplicar sus llaves, todo ello tomándose un café en nuestra cafetería." ;
+    ns1:hasLatitude 40.40797174906472 ;
+    ns1:hasLongitude -3.7351687013396324 ;
+    ns1:hasMarketId 12424 ;
+    ns1:hasName "Mercado de Alto de Extremadura" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20:30 horas. Sábados: de 9 a 14 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14:30 horas. Supermercado Carrefour Express: De lunes a sábado: de 9:30 a 22 horas. Festivos: de 10 a 15 horas." ;
+    ns1:hasPhone "914794751" ;
+    ns1:hasPostalCode "28011" ;
+    ns1:hasStreetName "JESUITAS" ;
+    ns1:hasTransportInfo "Metro: Alto de Extremadura (línea 6) Bus: 31, 33, 36, 39, 65, 119, 138" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/102> .
+
+<https://gastronomad.es/group08/resource/mercado/12425> a ns1:Mercado ;
+    rdfs:label "Mercado de la Guindalera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35787583> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=31b6e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de La Guindalera es una plaza de abastos que se asoma a otra plaza, la de San Cayetano, y da de comer a todo un barrio. Setenta años después de su inauguración, y una vez reformado y rehabilitado y con su característica fachada en azul, el mercado combina la tradicional oferta de productos frescos e imprescindibles con otros proyectos que marcan la diferencia, ya sea una tienda de lanas o una chocoteca, un herbolario o un negocio de sushi fusionado con cocina peruana. El mercado, y el propio barrio, toman el nombre de una antigua plantación de guindos y hunde sus raíces en los tiempos en los que Madrid y su ensanche eran zona de huerta. Las guindas siguen siendo parte de la imagen corporativa del mercado, que ha encontrado en las actividades más diversas una seña de identidad y una forma de conectar con el entorno: un pasacalles o una coral, una compañía de bailes goyescos o una degustación de repostería. Además de los puestos dedicados a llenar la nevera y la despensa de los vecinos de La Guindalera y alrededores, en sus pasillos y en el exterior se distribuyen otros comercios donde se vende ropa y complementos, se arreglan zapatos y se copian llaves, así como una cafetería." ;
+    ns1:hasLatitude 40.43410047219345 ;
+    ns1:hasLongitude -3.671056299540891 ;
+    ns1:hasMarketId 12425 ;
+    ns1:hasName "Mercado de la Guindalera" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábado: de 9 a 14 horas. Verano (de junio a octubre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábado: de 9 a 14 horas." ;
+    ns1:hasPhone "617080832" ;
+    ns1:hasPostalCode "28028" ;
+    ns1:hasStreetName "ERASO" ;
+    ns1:hasTransportInfo "Metro: Diego de León (líneas 4, 5, 6). Salida calle Eraso. Bus: 1, 12, 26, 43, 56, 72, 73, 74, 48, C1, C2." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/044> .
+
+<https://gastronomad.es/group08/resource/mercado/12426> a ns1:Mercado ;
+    rdfs:label "Mercado de Argüelles, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35670491> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=1235e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "A medio camino entre la agitación de calle Princesa y la paz casi forestal del Parque del Oeste, en el cruce de Tutor con Altamirano, está el Mercado de Argüelles. Abrió sus puertas en 1949 y, en 2011, después de una exhaustiva remodelación, se convirtió en el mercado ordenado, racional, práctico y accesible que hoy conocemos. Perfectamente insertado en el trazado urbanístico del barrio, una cuadrícula de calles alargadas, combina una completa oferta en perecederos con un supermercado de medianas dimensiones y servicios como una costurera, tiendas de ropa y una academia musical. El mercado cuenta incluso con su propia controversia histórica, originada en torno a unos versos de Pablo Neruda: Todo eran grandes voces, sal de mercaderías, aglomeraciones de pan palpitante, mercados de mi barrio de Argüelles con su estatua como un tintero pálido entre las merluzas. Tanto si el poeta se refería a un mercado callejero desplegado en el solar sobre el que se edificó el actual como si no fue así, la cuestión es que ahora este es el mercado de Argüelles, con sus merluzas y su pan palpitante." ;
+    ns1:hasLatitude 40.431197427341125 ;
+    ns1:hasLongitude -3.7179024231789466 ;
+    ns1:hasMarketId 12426 ;
+    ns1:hasName "Mercado de Argüelles, Madrid" ;
+    ns1:hasOpeningHours "Mercado: De lunes a viernes: de 9 a 14 y de 17:30 a 20 horas. Sábado: de 9 a 14 horas. Supermercado Ahorramás: de lunes a sábado de 9 a 21 horas." ;
+    ns1:hasPhone "915443015" ;
+    ns1:hasPostalCode "28008" ;
+    ns1:hasStreetName "ALTAMIRANO" ;
+    ns1:hasTransportInfo "Metro: Argüelles (línea 3, 4 y 6). Salida calle Altamirano. Bus: 1, 21, 44, 74, 82, 83, 132, 133, C, 21" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/092> .
+
+<https://gastronomad.es/group08/resource/mercado/12427> a ns1:Mercado ;
+    rdfs:label "Mercado de Guzmán el Bueno" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35666403> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=87d6e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el mercado de Guzmán el Bueno, que en realidad está en la calle Andrés Mellado, se hace la compra y se hacen muchas otras cosas. El mercado, que se inauguró en 1951, abastece de productos frescos al área de Gaztambide, en el distrito de Chamberí, y además funciona como parte viva de un barrio donde el comercio de cercanía es una seña de identidad. Más allá de los abastos, el mercado se confunde con el tejido social y cede sus instalaciones para actuaciones y degustaciones, rutas gastronómicas y visitas escolares. Un colegial observa las evoluciones de un cangrejo vivo en el mostrador de una pescadería, un chulapo y una chulapona bailan un chotis alrededor de un ladrillo y, al fondo, un carnicero despieza una ternera de Ávila. Revestimientos de granito, mostradores de aluminio, buena iluminación y accesibilidad universal son el resultado de una reforma, acometida en 2005, que agrupó los puestos en la planta baja y ubicó un supermercado de la cadena Ahorramás en la primera." ;
+    ns1:hasLatitude 40.43495717590039 ;
+    ns1:hasLongitude -3.7145114819530365 ;
+    ns1:hasMarketId 12427 ;
+    ns1:hasName "Mercado de Guzmán el Bueno" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 20:30 horas. Sábado: de 9 a 14 horas. Verano: De lunes a viernes de 9 a 20:30 horas. Sábado: de 9 a 14 horas. Supermercado Ahorramás: De lunes a sábado: de 9 a 21 horas" ;
+    ns1:hasPhone "915434102" ;
+    ns1:hasPostalCode "28015" ;
+    ns1:hasStreetName "ANDRES MELLADO" ;
+    ns1:hasTransportInfo "Metro: Moncloa (línea 3, 6). Bus: 1 , 2 , 16 , 41, 44, 46, 61, 82, 83, 132, 133, 202, C1, C2, G." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/071> .
+
+<https://gastronomad.es/group08/resource/mercado/12428> a ns1:Mercado ;
+    rdfs:label "Mercado de Puerta Bonita" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35645444> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=9c3972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Puerta Bonita es un mercado joven que da respuesta a una necesidad antigua, la de hacer la compra y llenar la nevera, y lo hace por medio de un concepto moderno del comercio minorista y agrupado. Integrado en el edificio multiusos de Vista Alegre, el mercado, tal y como lo conocemos, fue inaugurado en 2008 y combina sus hechuras de centro comercial del siglo XXI con la veteranía y la proximidad de los viejos mercados. Muchos de sus puestos provienen del antiguo mercado de Puerta Bonita, situado a unas pocas manzanas y cuyo nombre remite a una de las puertas de la valla de la quinta de Vista Alegre: su verdadero nombre era Puerta de Madrid, pero los carabancheleros dieron en llamarla Puerta Bonita por la belleza de su enrejado de hierro forjado. La estética moderna y luminosa del nuevo centro, la distribución de los espacios comerciales y de servicios, la disponibilidad de medios de transporte público y de plazas de aparcamiento para transporte privado y, sobre todo, su amplia oferta de productos frescos, generan un conjunto de gran atractivo más allá de los límites del distrito de Carabanchel." ;
+    ns1:hasLatitude 40.386069987981855 ;
+    ns1:hasLongitude -3.7381115427324576 ;
+    ns1:hasMarketId 12428 ;
+    ns1:hasName "Mercado de Puerta Bonita" ;
+    ns1:hasOpeningHours "De lunes a sábados: de 10 a 22 horas. Primer domingo de mes de diciembre: de 10 a 15 horas." ;
+    ns1:hasPhone "914629811" ;
+    ns1:hasPostalCode "28025" ;
+    ns1:hasStreetName "MATILDE HERNANDEZ" ;
+    ns1:hasTransportInfo "Metro: Oporto (líneas 5 y 6), Vista Alegre (línea 5). Bus: 55, 119." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/114> .
+
+<https://gastronomad.es/group08/resource/mercado/12430> a ns1:Mercado ;
+    rdfs:label "Mercado de Orcasitas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35788971> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=0d7872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El Mercado de Orcasitas ocupa toda una manzana y hace más de cincuenta años que forma parte fundamental de la vida del barrio. Ha pasado el tiempo, y ha sido para mejor: en 2009 se renovó por dentro y por fuera y se convirtió en lo que es ahora, un espacio cómodo y accesible, moderno y luminoso, donde se llena la cesta de la compra y se hacen más cosas. Además de la completa oferta en productos frescos y de alimentación en general, de la que se ocupan los puestos tradicionales y un supermercado de medianas dimensiones, el mercado ofrece servicios de peluquería y reparación de calzado, así como tiendas de ropa, una ferretería y una asesoría." ;
+    ns1:hasLatitude 40.368880585172406 ;
+    ns1:hasLongitude -3.715179497757883 ;
+    ns1:hasMarketId 12430 ;
+    ns1:hasName "Mercado de Orcasitas" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20:30 horas. Sábados: de 9 a 14 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas. Supermercado Mercadona: De lunes a sábados: de 9:15 a 21:15 horas" ;
+    ns1:hasPhone "914603230 / 914698202" ;
+    ns1:hasPostalCode "28041" ;
+    ns1:hasStreetName "VILLABONA" ;
+    ns1:hasTransportInfo "Bus: 6, 60, 78, 81, 116, 131" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/121> .
+
+<https://gastronomad.es/group08/resource/mercado/12431> a ns1:Mercado ;
+    rdfs:label "Mercado de Jesús del Gran Poder" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35788537> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=2427e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Jesús del Gran Poder está a cuatro pasos del río Manzanares, en el radio de acción del centro cultural El Matadero y en pleno corazón de Usera y rodeado de calles donde vibra el comercio y la actividad. El resultado de este cruce de corrientes de energía es un mercado diferente donde no falta lo imprescindible y hay ocasión para sorprenderse. La oferta en productos frescos se satisface con carnicerías, fruterías, pollerías, charcuterías, panaderías y pescaderías en las que reina la abundancia, y se complementa con una mediana superficie. En el camino entre un puesto y otro, en lugares a veces insospechados, el cliente se encontrará con intervenciones artísticas -enmarcadas en la Exposición Luminaria-, con talleres de cocina o con una venta solidaria de libros de ocasión." ;
+    ns1:hasLatitude 40.38639943136542 ;
+    ns1:hasLongitude -3.7010971746900325 ;
+    ns1:hasMarketId 12431 ;
+    ns1:hasName "Mercado de Jesús del Gran Poder" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14:30 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14:30 horas. Supermercado DIA: De lunes a sábado: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 y de 17 a 20 horas." ;
+    ns1:hasPhone "915001202" ;
+    ns1:hasPostalCode "28026" ;
+    ns1:hasStreetName "JESUS DEL GRAN PODER" ;
+    ns1:hasTransportInfo "Metro: Usera (línea 6), Almendrales (línea 3) Bus: 6, 18, 22, 23, 47, 59, 76, 78, 79, 85, 86, 247" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/124> .
+
+<https://gastronomad.es/group08/resource/mercado/12433> a ns1:Mercado ;
+    rdfs:label "Mercado de Dońa Carlota" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35671597> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=4e36e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el corazón del barrio de Doña Carlota, desde hace más de cincuenta años, late un mercado que ha sabido evolucionar con el paso del tiempo. Tras una remodelación, en 2015, el mercado de Doña Carlota se ha llenado de luz y los accesos se han hecho fáciles (rampa y ascensor). A la tradicional y completa oferta en alimentación, agrupada en la planta baja, hay que sumar una amplia gama de servicios que, desde las tiendas exteriores y desde un supermercado ubicado en la primera planta, ofrecen lo que un barrio necesita. Cuenta con salas para exposiciones y espacios comunes que, sobre todo durante el fin de semana, revitalizan el aire de la plaza con degustaciones y actuaciones en directo. El mercado de Doña Carlota es un pedazo de historia, un trozo de un Madrid inconfundible que sirvió para rodar algunas escenas de la película Volver, de Pedro Almodóvar: Penélope Cruz compra fruta en un puesto y, en una ferretería, se hace con el material necesario para deshacerse del cadáver de su marido. Entre tanto, la vida sigue en el mercado de Doña Carlota." ;
+    ns1:hasLatitude 40.4031383496021 ;
+    ns1:hasLongitude -3.6597537009742824 ;
+    ns1:hasMarketId 12433 ;
+    ns1:hasName "Mercado de Dońa Carlota" ;
+    ns1:hasOpeningHours "Invierno De lunes a viernes: de 9 a 14 y de 17 a 20 horas Sábados: de 9 a 14 horas Verano (desde el primer lunes de marzo hasta finales de septiembre) De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas Sábado: de 9 a 14 horas" ;
+    ns1:hasPhone "915522940" ;
+    ns1:hasPostalCode "28038" ;
+    ns1:hasStreetName "DOCTOR LOZANO" ;
+    ns1:hasTransportInfo "Bus: 8, 113, 141" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/136> .
+
+<https://gastronomad.es/group08/resource/mercado/12434> a ns1:Mercado ;
+    rdfs:label "Mercado de Puente de Vallecas, Madrid" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29531627> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=461972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Un mercado vivo y practicable que alterna una completa oferta en productos frescos con nuevas fórmulas de negocio. Melones de Villaconejos o encurtidos, callos y albóndigas o fórmulas magistrales de herbolario, una mercería o una tintorería ecológica, ternera de Ávila o platos de cocina peruana. Todo está allí, en un edificio de una sola planta, pero con dos alturas para evitar la pendiente. El mercado de Puente de Vallecas es además un trozo de la historia local. Su nombre evoca el viejo puente de los tres ojos, que salvaba el Arroyo Abroñigal, y su aspecto resulta deslumbrante. Fue construido en 1959, en piedra y ladrillo y en sustitución de un mercado anterior que desapareció pasto de las llamas, y cuenta con unas entradas solemnes, de aire clasicista, rematadas en un frontón con dos pequeñas esferas que adornan el conjunto." ;
+    ns1:hasLatitude 40.39524554761876 ;
+    ns1:hasLongitude -3.667748162837308 ;
+    ns1:hasMarketId 12434 ;
+    ns1:hasName "Mercado de Puente de Vallecas, Madrid" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20:30 horas. Sábados de 9 a 14 horas. Verano: De lunes a viernes: de 9:15 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas. Supermercado Mercadona: De lunes a sábado: de 9:15 a 21:15 horas." ;
+    ns1:hasPhone "914771449" ;
+    ns1:hasPostalCode "28053" ;
+    ns1:hasStreetName "MARTINEZ DE LA RIVA" ;
+    ns1:hasTransportInfo "Metro: Puente Vallecas y Nueva Numancia (línea 1) Bus: 10, 24, 54, 57, 58, 111, 113, 136, 148, 310, 410" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/132> .
+
+<https://gastronomad.es/group08/resource/mercado/12435> a ns1:Mercado ;
+    rdfs:label "Mercado de Numancia" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35672504> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=b65872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En un barrio de muchas casas, de muchas cosas y de mucha gente, como es el Puente de Vallecas, hay un mercado, el de Numancia, donde mucha gente encuentra lo que busca: ternera de Ávila, merluza del Cantábrico, higos de temporada o patata limpia y cepillada. El producto fresco, el precio competitivo y la experiencia al otro lado del mostrador son, junto a las instalaciones totalmente renovadas, las grandes bazas del mercado tradicional, que se concentra en la planta baja. La oferta de servicios se completa con un gran bazar, ubicado en la planta primera, y con un cinturón de bares y tiendas con salida a la calle. Situado junto a la plaza de Mariana Pineda, abundante y arbolada, y casi a un costado -a una manzana- del estadio del Rayo Vallecano y de la pujante Avenida del Mediterráneo, el mercado de Numancia es una pieza indispensable para el funcionamiento de esa gran máquina de vida civil, actividad y comercio que es Vallecas." ;
+    ns1:hasLatitude 40.393391586979924 ;
+    ns1:hasLongitude -3.6579853920414527 ;
+    ns1:hasMarketId 12435 ;
+    ns1:hasName "Mercado de Numancia" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano (mayo a septiembre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas." ;
+    ns1:hasPhone "914777143" ;
+    ns1:hasPostalCode "28038" ;
+    ns1:hasStreetName "JOSEFA DIAZ" ;
+    ns1:hasTransportInfo "Metro: Portazgo y Buenos Aires (línea 1). Bus: 10, 54, 57, 58, 103, 136, 143." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/136> .
+
+<https://gastronomad.es/group08/resource/mercado/12436> a ns1:Mercado ;
+    rdfs:label "Mercado de Moratalaz" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35671388> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=603872081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El Mercado de Moratalaz es nuevo otra vez, y esto tiene que ver con los cambios y mejoras derivados de su exhaustiva remodelación -accesos cómodos, calles anchas y más luminosidad- y con el espíritu que sobrevuela las instalaciones. La experiencia se combina con el entusiasmo, tanto detrás de los mostradores como en la gestión del centro, y el resultado es una plaza donde se explotan las posibilidades de un mercado tradicional con aires renovados. Una feria de artesanía, un espectáculo de microdanza o un taller de cocina para aprender a hacer paté de mejillones son algunas de las cosas que ocurren aquí dentro, entre carnicerías y pescaderías, junto a la frutería o frente a la tienda de congelados. A la completa oferta de puestos especializados en productos frescos, se ha incorporado una mediana superficie, que junto a locales especializados en otros servicios -papelería, bazar, cafetería- hacen del mercado de Moratalaz un placer necesario." ;
+    ns1:hasLatitude 40.40493085829736 ;
+    ns1:hasLongitude -3.645440746968987 ;
+    ns1:hasMarketId 12436 ;
+    ns1:hasName "Mercado de Moratalaz" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas. Supermercado LIDL: de lunes a sábado de 9 a 21 horas." ;
+    ns1:hasPhone "914904753" ;
+    ns1:hasPostalCode "28030" ;
+    ns1:hasStreetName "CAÑADA" ;
+    ns1:hasTransportInfo "Metro: Artilleros (línea 9) Bus: 20, 30, 32, 71, 100" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/146> .
+
+<https://gastronomad.es/group08/resource/mercado/12437> a ns1:Mercado ;
+    rdfs:label "Mercado de Villaverde Alto" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35790499> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=0deb72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Medio siglo después de abrir sus puertas, el Mercado Villaverde Alto sigue vertebrando la vida comercial del barrio. Situado en el Paseo de Alberto Palacios, eje central de Villaverde, ofrece una amplia selección de productos frescos -carne, pescado, pollo y aves, frutas y verduras- que se complementa con negocios de ultramarinos, charcuterías, panaderías y bollerías. A su enclave privilegiado se une la veteranía y cercanía de sus profesionales. Además de otros servicios -joyería, relojería- cuenta con bares y cafeterías, tanto en las calles interiores como en el exterior." ;
+    ns1:hasLatitude 40.34630225051675 ;
+    ns1:hasLongitude -3.7110317703364504 ;
+    ns1:hasMarketId 12437 ;
+    ns1:hasName "Mercado de Villaverde Alto" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas. Verano (de mayo a septiembre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas." ;
+    ns1:hasPhone "917971143" ;
+    ns1:hasPostalCode "28021" ;
+    ns1:hasStreetName "ALBERTO PALACIOS" ;
+    ns1:hasTransportInfo "Metro: Villaverde Alto y Cercanías. Bus: 22, 79, 86, 130, 131." .
+
+<https://gastronomad.es/group08/resource/mercado/12438> a ns1:Mercado ;
+    rdfs:label "Mercado de Villa de Vallecas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35790239> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=b6cb72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Vallecas es un mundo aparte y el centro de eso mundo lo constituyen las calles del casco histórico o villa. Entre campanarios y calles empedradas, el mercado de abastos se ofrece como el lugar al que van a parar todos los caminos. El mercado, levantado en 1962 sobre un solar donde antes hubo una fábrica de yesos, se abastecía en principio de las huertas de la zona y hoy en día, después de una serie remodelaciones -la última en 2011- es un espacio accesible y luminoso que ofrece una completa selección de productos frescos junto a tiendas gourmet y otros servicios como ferretería, joyería y mercería. El mercado de la Villa de Vallecas hace -ayudado por la pujanza de sus bares- las veces de ágora o plaza pública en un barrio donde siempre pasan cosas: ferias, muestras, fiestas y actuaciones." ;
+    ns1:hasLatitude 40.37857107320672 ;
+    ns1:hasLongitude -3.623949195193401 ;
+    ns1:hasMarketId 12438 ;
+    ns1:hasName "Mercado de Villa de Vallecas" ;
+    ns1:hasOpeningHours "Invierno De lunes a jueves: de 9 a 14 y de 17 a 20 horas Viernes: de 9 a 14:30 y de 17 a 20 horas Sábados: de 9 a 14:30 horas Verano (de abril a octubre, ambos inclusive) De lunes a jueves: de 9 a 14 y de 17:30 a 20:30 horas Viernes: de 9 a 14:30 y de 17:30 a 20:30 horas. Sábados: de 9 a 14:30 horas" ;
+    ns1:hasPhone "917777151" ;
+    ns1:hasPostalCode "28031" ;
+    ns1:hasStreetName "SIERRA VIEJA" ;
+    ns1:hasTransportInfo "Metro: Villa de Vallecas (línea 1). Bus: 54, 58, 103, 142, 143." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/181> .
+
+<https://gastronomad.es/group08/resource/mercado/12439> a ns1:Mercado ;
+    rdfs:label "Mercado de Santa Eugenia" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35790020> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=974a72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El barrio de Santa Eugenia vive dentro de este mercado, donde las calles son verdaderas calles, anchas y con bancos de madera en la mediana, y donde hay, desde 1973, sitio para todo y para todos. Ocupa un edificio moderno, funcional y luminoso y se asoma a un parque, uno de los muchos que hacen de Santa Eugenia “una ciudad alfombrada de verde”. Los puestos de mercado tradicional cubren, desde la experiencia y la proximidad, las necesidades básicas de los hogares de la zona en lo que hace a la alimentación: pescaderías y carnicerías, panaderías, bollerías, fruterías. En armónica convivencia, los bares y cafeterías bullen de actividad, y los negocios especializados se ocupan del resto: un estudio de diseño o un taller de reparación de calzado, peluquerías o mercerías, tiendas de ropa o, incluso, una escuela de idiomas. Entre tanto, entre compra y compra, en el mercado de Santa Eugenia se puede ver una exposición de artesanía, asistir a la presentación de un libro o aprender a cocinar una paella de marisco. Además el mercado dispone de 40 plazas de aparcamiento para hacerte más fácil tus compras" ;
+    ns1:hasLatitude 40.38113023262807 ;
+    ns1:hasLongitude -3.6069142380412744 ;
+    ns1:hasMarketId 12439 ;
+    ns1:hasName "Mercado de Santa Eugenia" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábados: de 9 a 14 horas Verano (junio a septiembre, ambos inclusive): De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábados: de 9 a 14 horas" ;
+    ns1:hasPostalCode "28031" ;
+    ns1:hasStreetName "VIRGEN DE LAS VIÑAS" ;
+    ns1:hasTransportInfo "Bus: EMT: 58, 63, 145 Líneas Verdes: 312, 312A, 331, 332, 333, 334, 336, 337, 339, 341, 351, 352, 353 Renfe: Santa Eugenia Metro: Línea 1 Villa de Vallecas" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/182> .
+
+<https://gastronomad.es/group08/resource/mercado/12441> a ns1:Mercado ;
+    rdfs:label "Mercado de Tetuán" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35787987> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=349a72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Tetuán se reinventa. En pleno proceso de remodelación -obras en la primera planta que acogerá un supermercado de medianas dimensiones, mejoramiento de los accesos y modernización de la planta baja, donde se concentrarán los puestos del mercado tradicional-. Este espacio ofrece, además de la experiencia, una ubicación idónea: situado en el cruce entre Marqués de Viana y Bravo Murillo, es un lugar desahogado en un entorno de calles pequeñas, lo cual lo convierte en el sitio perfecto para hacer la compra, ya sea a pie o en coche (parking gratuito para clientes)." ;
+    ns1:hasLatitude 40.4609899402179 ;
+    ns1:hasLongitude -3.6988290271823754 ;
+    ns1:hasMarketId 12441 ;
+    ns1:hasName "Mercado de Tetuán" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes: de 9 a 14 y de 17 a 20 horas. Sábado: de 9 a 14 horas. Verano: De lunes a viernes: de 9 a 14 y de 17:30 a 20:30 horas. Sábado: de 9 a 14 horas." ;
+    ns1:hasPhone "915794671" ;
+    ns1:hasPostalCode "28039" ;
+    ns1:hasStreetName "MARQUES DE VIANA" ;
+    ns1:hasTransportInfo "Metro: Tetuan (línea 1) Bus: 66, 124" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/065> .
+
+<https://gastronomad.es/group08/resource/mercado/12442> a ns1:Mercado ;
+    rdfs:label "Mercado de la Remonta" ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=1797e1635561c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de la Remonta es parte de una gran plaza porticada que, a su vez, constituye uno de los mayores espacios de convivencia del distrito de Tetuán. El mercado lo integran establecimientos dedicados a la venta de productos no alimentarios que se agrupan en la planta baja, y locales para oficinas que se concentran en las dos plantas superiores. Entre una y otra, en la planta primera, un supermercado de tamaño medio abastece de lo necesario a los hogares de la zona. El mercado, inaugurado en 1989 y renovado en 2006, cuenta con accesos cómodos y diáfanos, en consonancia con la naturaleza de la propia plaza, un océano de luz cuyo nombre remite a un antiguo cuartel de caballería. Entre tanto, más allá del mercado, al otro lado de la plaza, la impetuosa calle de Bravo Murillo sigue su curso." ;
+    ns1:hasLatitude 40.463969366476455 ;
+    ns1:hasLongitude -3.696264958640338 ;
+    ns1:hasMarketId 12442 ;
+    ns1:hasName "Mercado de la Remonta" ;
+    ns1:hasOpeningHours "Mercado: De lunes a viernes: de 9 a 14 y de 17 a 20:30 horas. Sábados: de 9 a 14 horas. Supermercado Mercadona: De lunes a sábado de 9:15 a 21:15 horas." ;
+    ns1:hasPhone "915718517" ;
+    ns1:hasPostalCode "28020" ;
+    ns1:hasStreetName "BRAVO MURILLO" ;
+    ns1:hasTransportInfo "Metro: Valdeacederas (línea 1) Bus: 49, 66, 124, 149" ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/065> .
+
+<https://gastronomad.es/group08/resource/mercado/12443> a ns1:Mercado ;
+    rdfs:label "Mercado de Valdezarza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35670932> ;
+    ns1:hasAccessibilityCode 0 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=7d2b72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "Ningún mercado es igual a otro, y mucho menos el de Valdezarza. Constituye, como el propio barrio que le da nombre, un secreto muy bien guardado incluso para muchos madrileños. Inaugurado en 1988 y concebido como lo que entonces se llamaba un centro comercial de barrio, es una galería en la que se alternan las zonas porticadas con las zonas aire libre y se puede decir, por ello, que es un mercado con vistas al cielo. Abastece, por medio de un supermercado de medianas dimensiones, a los vecinos de Valdezarza y de otros barrios colindantes como la Ciudad de los Poetas. El resto de locales, ordenados en hilera, alberga negocios variados como una carpintería, una floristería, un herbolario y dos tiendas de telefonía." ;
+    ns1:hasLatitude 40.46677250917085 ;
+    ns1:hasLongitude -3.7195786099544046 ;
+    ns1:hasMarketId 12443 ;
+    ns1:hasName "Mercado de Valdezarza" ;
+    ns1:hasOpeningHours "De lunes a sábado de 9 a 21 horas." ;
+    ns1:hasPhone "913737044" ;
+    ns1:hasPostalCode "28035" ;
+    ns1:hasStreetName "ANTONIO MACHADO" ;
+    ns1:hasTransportInfo "Metro: Antonio Machado, Valdezarza (línea 7). Bus: 42, 126, 127, 132." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/094> .
+
+<https://gastronomad.es/group08/resource/mercado/12450> a ns1:Mercado ;
+    rdfs:label "Mercado de San Cristóbal" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35665696> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=398972081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En la primavera de 2023, gracias a la colaboración entre el Ayuntamiento de Madrid, a través de la Dirección General de Comercio y Hostelería, CESAL y la Asociación de Comerciantes del Mercado de San Cristóbal, abriremos el primer mercado escuela de Madrid, un nuevo concepto sociocultural y gastronómico, unido al mercado tradicional en un equipamiento singular. El mercado está situado a los pies del complejo financiero de las Cuatro Torres, al otro lado de la Castellana y entre las hileras de casas de la Colonia de San Cristóbal, conocido en su día como “Las ochocientas”. Hemos realizado los estudios para la remodelación y determinado los valores diferenciales del mercado. Todo esto, apoyados en la cultura local e historia del tradicional mercado de San Cristobal y con la vista puesta en un proyecto sostenible y social. ?¿Quieres conocer más sobre este súper proyecto? Síguenos aquí (enlace: https://www.instagram.com/mercadoescuelasancristobal/)" ;
+    ns1:hasLatitude 40.47843331496172 ;
+    ns1:hasLongitude -3.6849469591835438 ;
+    ns1:hasMarketId 12450 ;
+    ns1:hasName "Mercado de San Cristóbal" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábado de 8 a 14:30 horas. Verano (junio a septiembre, ambos inclusive): De lunes a viernes de 8:30 a 14 y de 17:30 a 20:30 horas. Sábado de 8:30 a 14 horas." ;
+    ns1:hasPhone "913151892" ;
+    ns1:hasPostalCode "28046" ;
+    ns1:hasStreetName "CONDE DE TORRALBA" ;
+    ns1:hasTransportInfo "Metro: Begoña (línea 10). Bus: 66, 67, 124, 134, 135, 173, 174, 176, 178, 229, C." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/056> .
+
+<https://gastronomad.es/group08/resource/mercado/12451> a ns1:Mercado ;
+    rdfs:label "Mercado de Las Ventas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35667572> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=1a7b72081661c010VgnVCM1000000b205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "En el mercado de Las Ventas -más de cien locales repartidos en 2.000 metros cuadrados- todo se hace a lo grande. Cuenta con una de las lonjas más pujantes de España en la planta baja y la carne se ha hecho fuerte en la primera. El mercado, espacioso y accesible, se mantiene como una referencia obligada tanto para los clientes gourmet como para compradores “de diario” y para restaurantes de toda la ciudad de Madrid. Sin descuidar los frescos imprescindibles -fruta y verduras, pollerías, queserías y panaderías- el tejido comercial del mercado se ha enriquecido con una oferta de ocio y restauración -cervecerías, vinotecas, cocina internacional, tapas de autor- que lo convierten en un enclave vivo y singular. Está equipado con cajeros automáticos y total accesibilidad a sus instalaciones, un gimnasio y un supermercado." ;
+    ns1:hasLatitude 40.43351496197302 ;
+    ns1:hasLongitude -3.6569261794988055 ;
+    ns1:hasMarketId 12451 ;
+    ns1:hasName "Mercado de Las Ventas" ;
+    ns1:hasOpeningHours "Mercado: Lunes a viernes: de 9 a 14 y de 17 a 20 horas. de 17:30 a 20:30 horas del 1 de junio al 15 de septiembre, ambos inclusive. Sábados: de 9 a 15 horas. Parking: Lunes a viernes: de 7 a 23:30 horas. Sábados: de 9 a 22 horas. Domingos: de 9 a 15:30 horas." ;
+    ns1:hasPhone "915457633" ;
+    ns1:hasPostalCode "28027" ;
+    ns1:hasStreetName "VIRGEN DE LA ALEGRIA" ;
+    ns1:hasTransportInfo "Metro: Carmen (línea 5) y Ventas (línea 2) Bus: 21, 38, 48, 106, 110, 146, 210." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/154> .
+
+<https://gastronomad.es/group08/resource/mercado/4824028> a ns1:Mercado ;
+    rdfs:label "Mercado de Ibiza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35673000> ;
+    ns1:hasAccessibilityCode 1 ;
+    ns1:hasContentURL "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=9c5f5f962d888110VgnVCM2000000c205a0aRCRD"^^xsd:anyURI ;
+    ns1:hasDescription "El mercado de Ibiza no es una isla y forma parte del tejido comercial del barrio, y del quehacer diario de sus vecinos desde 1954. Situado en la confluencia de Ibiza con la calle Lope de Rueda y a dos pasos del parque del Retiro, es el lugar idóneo para llenar la cesta de la compra o una canasta para el picnic. En 2010 se renovaron totalmente sus instalaciones, lo cual ha facilitado los accesos y ha llenado de luz el espacio. Los puestos del mercado tradicional, agrupados en la planta de arriba, surten de productos frescos -carne y pescado, frutas y verduras, pollería, panadería y bollería- y de chacinas de calidad, variantes y ultramarinos tanto a vecinos del área de Retiro como a los numerosos restaurantes y tascas de la zona. La oferta se completa con un supermercado ubicado en la planta baja." ;
+    ns1:hasLatitude 40.41817157699025 ;
+    ns1:hasLongitude -3.677392762224429 ;
+    ns1:hasMarketId 4824028 ;
+    ns1:hasName "Mercado de Ibiza" ;
+    ns1:hasOpeningHours "Invierno: De lunes a viernes de 9 a 14 y de 17 a 20 horas. Sábados de 9 a 14 horas. Verano (mayo a octubre, ambos inclusive): De lunes a viernes de 9 a 14 y de 17:30 a 20:30 horas. Sábados de 9 a 14 horas. Supermercado Ahorramas: de lunes a sábado de 9 a 21 horas." ;
+    ns1:hasPhone "914091800" ;
+    ns1:hasPostalCode "28009" ;
+    ns1:hasStreetName "IBIZA" ;
+    ns1:hasTransportInfo "Metro: Ibiza (línea 9). Bus: 15, 20, 26, 61, 63, 152, 202, 215, C." ;
+    ns1:locatedInBarrio <https://gastronomad.es/group08/resource/barrio/034> .
+
+<https://gastronomad.es/group08/resource/barrio/011> a ns1:Barrio ;
+    rdfs:label "Palacio" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2136510> ;
+    ns1:hasArea 1.469906e+06 ;
+    ns1:hasBarrioId "011" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Palacio" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/015> a ns1:Barrio ;
+    rdfs:label "Universidad" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10387767> ;
+    ns1:hasArea 9.480264e+05 ;
+    ns1:hasBarrioId "015" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Universidad" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/023> a ns1:Barrio ;
+    rdfs:label "Chopera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773750> ;
+    ns1:hasArea 5.67787e+05 ;
+    ns1:hasBarrioId "023" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Chopera" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/026> a ns1:Barrio ;
+    rdfs:label "Palos de la Frontera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q521009> ;
+    ns1:hasArea 6.484416e+05 ;
+    ns1:hasBarrioId "026" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Palos de la Frontera" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/02> .
+
+<https://gastronomad.es/group08/resource/barrio/031> a ns1:Barrio ;
+    rdfs:label "Pacífico" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773753> ;
+    ns1:hasArea 7.582503e+05 ;
+    ns1:hasBarrioId "031" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Pacífico" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/034> a ns1:Barrio ;
+    rdfs:label "Ibiza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15249910> ;
+    ns1:hasArea 4.919687e+05 ;
+    ns1:hasBarrioId "034" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Ibiza" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/03> .
+
+<https://gastronomad.es/group08/resource/barrio/041> a ns1:Barrio ;
+    rdfs:label "Recoletos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814551> ;
+    ns1:hasArea 8.731449e+05 ;
+    ns1:hasBarrioId "041" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Recoletos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/044> a ns1:Barrio ;
+    rdfs:label "Guindalera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814559> ;
+    ns1:hasArea 1.60279e+06 ;
+    ns1:hasBarrioId "044" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Guindalera" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/046> a ns1:Barrio ;
+    rdfs:label "Castellana" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4781> ;
+    ns1:hasArea 7.733853e+05 ;
+    ns1:hasBarrioId "046" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Castellana" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/04> .
+
+<https://gastronomad.es/group08/resource/barrio/053> a ns1:Barrio ;
+    rdfs:label "Ciudad Jardín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773744> ;
+    ns1:hasArea 7.623094e+05 ;
+    ns1:hasBarrioId "053" ;
+    ns1:hasBarrioNumber 3 ;
+    ns1:hasName "Ciudad Jardín" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/054> a ns1:Barrio ;
+    rdfs:label "Hispanoamérica" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3814573> ;
+    ns1:hasArea 1.712523e+06 ;
+    ns1:hasBarrioId "054" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Hispanoamérica" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/056> a ns1:Barrio ;
+    rdfs:label "Castilla" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3813735> ;
+    ns1:hasArea 2.161264e+06 ;
+    ns1:hasBarrioId "056" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Castilla" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/05> .
+
+<https://gastronomad.es/group08/resource/barrio/071> a ns1:Barrio ;
+    rdfs:label "Gaztambide" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10288587> ;
+    ns1:hasArea 5.064782e+05 ;
+    ns1:hasBarrioId "071" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Gaztambide" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/072> a ns1:Barrio ;
+    rdfs:label "Arapiles" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10856744> ;
+    ns1:hasArea 5.782297e+05 ;
+    ns1:hasBarrioId "072" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Arapiles" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/074> a ns1:Barrio ;
+    rdfs:label "Almagro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10954432> ;
+    ns1:hasArea 9.379406e+05 ;
+    ns1:hasBarrioId "074" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Almagro" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/07> .
+
+<https://gastronomad.es/group08/resource/barrio/092> a ns1:Barrio ;
+    rdfs:label "Argüelles" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q64874> ;
+    ns1:hasArea 7.575311e+05 ;
+    ns1:hasBarrioId "092" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Argüelles" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/094> a ns1:Barrio ;
+    rdfs:label "Valdezarza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10388728> ;
+    ns1:hasArea 1.397456e+06 ;
+    ns1:hasBarrioId "094" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Valdezarza" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/09> .
+
+<https://gastronomad.es/group08/resource/barrio/107> a ns1:Barrio ;
+    rdfs:label "Águilas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5971372> ;
+    ns1:hasArea 3.609603e+06 ;
+    ns1:hasBarrioId "107" ;
+    ns1:hasBarrioNumber 7 ;
+    ns1:hasName "Águilas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/112> a ns1:Barrio ;
+    rdfs:label "Opañel" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3813756> ;
+    ns1:hasArea 1.107286e+06 ;
+    ns1:hasBarrioId "112" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Opañel" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/114> a ns1:Barrio ;
+    rdfs:label "Vista Alegre" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3813741> ;
+    ns1:hasArea 1.589225e+06 ;
+    ns1:hasBarrioId "114" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Vista Alegre" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/11> .
+
+<https://gastronomad.es/group08/resource/barrio/121> a ns1:Barrio ;
+    rdfs:label "Orcasitas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3773941> ;
+    ns1:hasArea 1.356362e+06 ;
+    ns1:hasBarrioId "121" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Orcasitas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/124> a ns1:Barrio ;
+    rdfs:label "Almendrales" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9604761> ;
+    ns1:hasArea 7.801401e+05 ;
+    ns1:hasBarrioId "124" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Almendrales" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/125> a ns1:Barrio ;
+    rdfs:label "Moscardó" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11937679> ;
+    ns1:hasArea 9.087873e+05 ;
+    ns1:hasBarrioId "125" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Moscardó" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/12> .
+
+<https://gastronomad.es/group08/resource/barrio/131> a ns1:Barrio ;
+    rdfs:label "Entrevías" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71756> ;
+    ns1:hasArea 5.971941e+06 ;
+    ns1:hasBarrioId "131" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Entrevías" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/barrio/132> a ns1:Barrio ;
+    rdfs:label "San Diego" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11946851> ;
+    ns1:hasArea 1.069868e+06 ;
+    ns1:hasBarrioId "132" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "San Diego" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/barrio/146> a ns1:Barrio ;
+    rdfs:label "Vinateros" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10391533> ;
+    ns1:hasArea 5.93918e+05 ;
+    ns1:hasBarrioId "146" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Vinateros" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/14> .
+
+<https://gastronomad.es/group08/resource/barrio/151> a ns1:Barrio ;
+    rdfs:label "Ventas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71762> ;
+    ns1:hasArea 3.198035e+06 ;
+    ns1:hasBarrioId "151" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Ventas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/154> a ns1:Barrio ;
+    rdfs:label "La Concepción" ;
+    ns1:hasArea 8.859108e+05 ;
+    ns1:hasBarrioId "154" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "La Concepción" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/155> a ns1:Barrio ;
+    rdfs:label "San Pascual" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q165612> ;
+    ns1:hasArea 1.052725e+06 ;
+    ns1:hasBarrioId "155" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "San Pascual" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/15> .
+
+<https://gastronomad.es/group08/resource/barrio/181> a ns1:Barrio ;
+    rdfs:label "Casco Histórico de Vallecas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16544370> ;
+    ns1:hasArea 4.298921e+07 ;
+    ns1:hasBarrioId "181" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Casco Histórico de Vallecas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/18> .
+
+<https://gastronomad.es/group08/resource/barrio/182> a ns1:Barrio ;
+    rdfs:label "Santa Eugenia" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390463> ;
+    ns1:hasArea 2.080233e+06 ;
+    ns1:hasBarrioId "182" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Santa Eugenia" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/18> .
+
+<https://gastronomad.es/group08/resource/barrio/191> a ns1:Barrio ;
+    rdfs:label "Casco Histórico de Vicálvaro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16544374> ;
+    ns1:hasArea 2.1076e+07 ;
+    ns1:hasBarrioId "191" ;
+    ns1:hasBarrioNumber 1 ;
+    ns1:hasName "Casco Histórico de Vicálvaro" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/19> .
+
+<https://gastronomad.es/group08/resource/barrio/012> a ns1:Barrio ;
+    rdfs:label "Embajadores" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2449844> ;
+    ns1:hasArea 1.033724e+06 ;
+    ns1:hasBarrioId "012" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Embajadores" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/014> a ns1:Barrio ;
+    rdfs:label "Justicia" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1992319> ;
+    ns1:hasArea 7.394135e+05 ;
+    ns1:hasBarrioId "014" ;
+    ns1:hasBarrioNumber 4 ;
+    ns1:hasName "Justicia" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/01> .
+
+<https://gastronomad.es/group08/resource/barrio/062> a ns1:Barrio ;
+    rdfs:label "Cuatro Caminos" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5824684> ;
+    ns1:hasArea 1.185035e+06 ;
+    ns1:hasBarrioId "062" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Cuatro Caminos" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/065> a ns1:Barrio ;
+    rdfs:label "Valdeacederas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10388711> ;
+    ns1:hasArea 1.163409e+06 ;
+    ns1:hasBarrioId "065" ;
+    ns1:hasBarrioNumber 5 ;
+    ns1:hasName "Valdeacederas" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/06> .
+
+<https://gastronomad.es/group08/resource/barrio/102> a ns1:Barrio ;
+    rdfs:label "Puerta del Ángel" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q31142> ;
+    ns1:hasArea 1.375298e+06 ;
+    ns1:hasBarrioId "102" ;
+    ns1:hasBarrioNumber 2 ;
+    ns1:hasName "Puerta del Ángel" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/10> .
+
+<https://gastronomad.es/group08/resource/barrio/136> a ns1:Barrio ;
+    rdfs:label "Numancia" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10338144> ;
+    ns1:hasArea 1.849069e+06 ;
+    ns1:hasBarrioId "136" ;
+    ns1:hasBarrioNumber 6 ;
+    ns1:hasName "Numancia" ;
+    ns1:locatedInDistrito <https://gastronomad.es/group08/resource/distrito/13> .
+
+<https://gastronomad.es/group08/resource/distrito/18> a ns1:Distrito ;
+    rdfs:label "Villa de Vallecas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1947988> ;
+    ns1:hasDistrictId "18" .
+
+<https://gastronomad.es/group08/resource/distrito/19> a ns1:Distrito ;
+    rdfs:label "Vicálvaro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q589403> ;
+    ns1:hasDistrictId "19" .
+
+<https://gastronomad.es/group08/resource/distrito/17> a ns1:Distrito ;
+    rdfs:label "Villaverde" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q919536> ;
+    ns1:hasDistrictId "17" .
+
+<https://gastronomad.es/group08/resource/distrito/21> a ns1:Distrito ;
+    rdfs:label "Barajas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q807230> ;
+    ns1:hasDistrictId "21" .
+
+<https://gastronomad.es/group08/resource/distrito/01> a ns1:Distrito ;
+    rdfs:label "Centro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1763376> ;
+    ns1:hasDistrictId "01" .
+
+<https://gastronomad.es/group08/resource/distrito/03> a ns1:Distrito ;
+    rdfs:label "Retiro" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2002296> ;
+    ns1:hasDistrictId "03" .
+
+<https://gastronomad.es/group08/resource/distrito/04> a ns1:Distrito ;
+    rdfs:label "Salamanca" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1773521> ;
+    ns1:hasDistrictId "04" .
+
+<https://gastronomad.es/group08/resource/distrito/05> a ns1:Distrito ;
+    rdfs:label "Chamartín" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1766348> ;
+    ns1:hasDistrictId "05" .
+
+<https://gastronomad.es/group08/resource/distrito/06> a ns1:Distrito ;
+    rdfs:label "Tetuán" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1773540> ;
+    ns1:hasDistrictId "06" .
+
+<https://gastronomad.es/group08/resource/distrito/07> a ns1:Distrito ;
+    rdfs:label "Chamberí" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1763370> ;
+    ns1:hasDistrictId "07" .
+
+<https://gastronomad.es/group08/resource/distrito/13> a ns1:Distrito ;
+    rdfs:label "Puente de Vallecas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2003054> ;
+    ns1:hasDistrictId "13" .
+
+<https://gastronomad.es/group08/resource/distrito/14> a ns1:Distrito ;
+    rdfs:label "Moratalaz" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2076109> ;
+    ns1:hasDistrictId "14" .
+
+<https://gastronomad.es/group08/resource/distrito/16> a ns1:Distrito ;
+    rdfs:label "Hortaleza" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1928529> ;
+    ns1:hasDistrictId "16" .
+
+<https://gastronomad.es/group08/resource/distrito/02> a ns1:Distrito ;
+    rdfs:label "Arganzuela" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2000929> ;
+    ns1:hasDistrictId "02" .
+
+<https://gastronomad.es/group08/resource/distrito/09> a ns1:Distrito ;
+    rdfs:label "Moncloa-Aravaca" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2017682> ;
+    ns1:hasDistrictId "09" .
+
+<https://gastronomad.es/group08/resource/distrito/10> a ns1:Distrito ;
+    rdfs:label "Latina" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q794954> ;
+    ns1:hasDistrictId "10" .
+
+<https://gastronomad.es/group08/resource/distrito/11> a ns1:Distrito ;
+    rdfs:label "Carabanchel" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1001991> ;
+    ns1:hasDistrictId "11" .
+
+<https://gastronomad.es/group08/resource/distrito/12> a ns1:Distrito ;
+    rdfs:label "Usera" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q953368> ;
+    ns1:hasDistrictId "12" .
+
+<https://gastronomad.es/group08/resource/distrito/08> a ns1:Distrito ;
+    rdfs:label "Fuencarral-El Pardo" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q656196> ;
+    ns1:hasDistrictId "08" .
+
+<https://gastronomad.es/group08/resource/distrito/20> a ns1:Distrito ;
+    rdfs:label "San Blas-Canillejas" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2001937> ;
+    ns1:hasDistrictId "20" .
+
+<https://gastronomad.es/group08/resource/distrito/15> a ns1:Distrito ;
+    rdfs:label "Ciudad Lineal" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1763694> ;
+    ns1:hasDistrictId "15" .
+
