@@ -1,3 +1,5 @@
+@prefix pvf: <https://example.org/paseoverde/function/> .
+@prefix rml2: <http://w3id.org/rml/> .
 @prefix rr: <http://www.w3.org/ns/r2rml#> .
 @prefix rml: <http://semweb.mmlab.be/ns/rml#> .
 @prefix ql: <http://semweb.mmlab.be/ns/ql#> .
@@ -11,7 +13,8 @@
     ] ;
 
     rr:subjectMap [
-        rr:template "https://example.org/paseoverde/resource/Parque/{PK}" ;
+        rml2:functionExecution <#ParqueURI> ;
+        rr:termType rr:IRI ;
         rr:class pv:Parque
     ] ;
 
@@ -26,7 +29,36 @@
     rr:predicateObjectMap [
         rr:predicate pv:enDistrito ;
         rr:objectMap [
-            rr:template "https://example.org/paseoverde/resource/Distrito/{COD-DISTRITO}" ;
+            rml2:functionExecution <#DistritoURI> ;
             rr:termType rr:IRI
         ]
+    ] .
+<#ParqueURI>
+    rml2:function pvf:resourceUri ;
+    rml2:input [
+        rml2:parameter pvf:kind ;
+        rml2:inputValue "Parque"
+    ] ;
+    rml2:input [
+        rml2:parameter pvf:label ;
+        rml2:inputValueMap [ rml2:reference "NOMBRE" ]
+    ] ;
+    rml2:input [
+        rml2:parameter pvf:identifier ;
+        rml2:inputValueMap [ rml2:reference "PK" ]
+    ] .
+
+<#DistritoURI>
+    rml2:function pvf:resourceUri ;
+    rml2:input [
+        rml2:parameter pvf:kind ;
+        rml2:inputValue "Distrito"
+    ] ;
+    rml2:input [
+        rml2:parameter pvf:label ;
+        rml2:inputValueMap [ rml2:reference "DISTRITO" ]
+    ] ;
+    rml2:input [
+        rml2:parameter pvf:identifier ;
+        rml2:inputValueMap [ rml2:reference "COD-DISTRITO" ]
     ] .
