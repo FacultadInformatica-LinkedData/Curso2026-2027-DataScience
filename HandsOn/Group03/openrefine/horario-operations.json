@@ -59,5 +59,31 @@
     "op": "core/column-removal",
     "columnName": "DIA",
     "description": "Remove column DIA"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "CODIGO",
+    "expression": "grel:cell.cross(\"212629-0-estaciones-control-aire-csv\", \"CODIGO\")[0].cells[\"STATION_ID\"].value",
+    "onError": "set-to-blank",
+    "newColumnName": "STATION_ID",
+    "columnInsertIndex": 1,
+    "description": "Create column STATION_ID at index 1 based on column CODIGO using expression grel:cell.cross(\"212629-0-estaciones-control-aire-csv\", \"CODIGO\")[0].cells[\"STATION_ID\"].value"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "MAGNITUD",
+    "expression": "grel:if(value==\"1\", \"SO2\", if(value==\"6\", \"CO\", if(value==\"7\", \"NO\", if(value==\"8\", \"NO2\", if(value==\"9\", \"PM2.5\", if(value==\"10\", \"PM10\", if(value==\"12\", \"NOx\", if(value==\"14\", \"O3\", if(value==\"20\", \"TOL\", if(value==\"30\", \"BEN\", if(value==\"35\", \"EBE\", \"\")))))))))))",
+    "onError": "set-to-blank",
+    "newColumnName": "POLLUTANT",
+    "columnInsertIndex": 4,
+    "description": "Create column POLLUTANT at index 4 based on column MAGNITUD using expression grel:if(value==\"1\", \"SO2\", if(value==\"6\", \"CO\", if(value==\"7\", \"NO\", if(value==\"8\", \"NO2\", if(value==\"9\", \"PM2.5\", if(value==\"10\", \"PM10\", if(value==\"12\", \"NOx\", if(value==\"14\", \"O3\", if(value==\"20\", \"TOL\", if(value==\"30\", \"BEN\", if(value==\"35\", \"EBE\", \"\")))))))))))"
   }
 ]

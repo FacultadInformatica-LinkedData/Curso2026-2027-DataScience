@@ -37,7 +37,7 @@ SELECT ?station ?name WHERE {
 } ORDER BY ?name
 
 # 5. Hourly values of carbon monoxide (Wikidata Q2025) at Plaza de España on 30 September 2026
-SELECT ?hour ?value ?flag WHERE {
+SELECT ?hour ?value ?unit ?flag WHERE {
   ?m a aq:Measurement ;
      aq:measuredAtStation ?station ;
      aq:ofPollutant ?pollutant ;
@@ -46,7 +46,8 @@ SELECT ?hour ?value ?flag WHERE {
      aq:hasValue ?value ;
      aq:hasValidityFlag ?flag .
   ?station rdfs:label "Plaza de España" .
-  ?pollutant owl:sameAs wd:Q2025 .
+  ?pollutant owl:sameAs wd:Q2025 ;
+             aq:hasUnit ?unit .
 } ORDER BY ?hour
 
 # 6. Links of the municipality with other datasets (Wikidata, DBpedia and GeoNames)
@@ -57,11 +58,33 @@ SELECT ?municipality ?name ?link WHERE {
 } ORDER BY ?link
 
 # 7. Maximum valid value (flag V) of each pollutant that has a Wikidata link
-SELECT ?name ?wikidata (MAX(?value) AS ?max) WHERE {
+SELECT ?name ?wikidata (MAX(?value) AS ?max) ?unit WHERE {
   ?m aq:ofPollutant ?pollutant ;
      aq:hasValue ?value ;
      aq:hasValidityFlag "V" .
   ?pollutant rdfs:label ?name ;
+             aq:hasUnit ?unit ;
              owl:sameAs ?wikidata .
   FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/"))
-} GROUP BY ?name ?wikidata ORDER BY DESC(?max)
+} GROUP BY ?name ?wikidata ?unit ORDER BY ?name
+
+# 8. Urban traffic stations with their highest valid NO2 value (Wikidata Q207895) on 30 September 2026
+SELECT ?name (MAX(?value) AS ?max) WHERE {
+  ?station a aq:UrbanTrafficStation ;
+           rdfs:label ?name .
+  ?m aq:measuredAtStation ?station ;
+     aq:ofPollutant ?pollutant ;
+     aq:hasDate "2026-09-30"^^xsd:date ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag "V" .
+  ?pollutant owl:sameAs wd:Q207895 .
+} GROUP BY ?name ORDER BY DESC(?max)
+
+# 9. Pollutants with both a Wikidata link and a DBpedia link
+SELECT ?name ?wikidata ?dbpedia WHERE {
+  ?pollutant a aq:Pollutant ;
+             rdfs:label ?name ;
+             owl:sameAs ?wikidata, ?dbpedia .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/"))
+  FILTER(STRSTARTS(STR(?dbpedia), "http://dbpedia.org/"))
+} ORDER BY ?name

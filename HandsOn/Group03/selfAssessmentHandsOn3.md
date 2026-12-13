@@ -17,3 +17,7 @@ In the hourly file we added the full station code (for example 28079004) so it c
 We did not change the measured values or their flags, because we still don't know exactly what the flags mean. We also left empty the street fields that are missing for two stations.
 
 After cleaning we checked that both files still have the same number of rows as the original ones and that all the station codes of the hourly file exist in the stations file.
+
+## Note (December 2026)
+
+Some files of this hands-on were changed after the feedback of the professor. The changes and the new figures are in "correctionsHO_evaluation_1.md".

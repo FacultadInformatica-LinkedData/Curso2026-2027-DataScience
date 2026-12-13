@@ -2,12 +2,13 @@ PREFIX aq: <http://airquality.group03.example.org/ontology/airquality#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-# 1. Stations and their type
+# 1. Stations and their type (the class of the station that is not aq:Station)
 SELECT ?station ?name ?type WHERE {
   ?station a aq:Station ;
-           rdfs:label ?name ;
-           aq:hasStationType ?type .
-}
+           a ?type ;
+           rdfs:label ?name .
+  FILTER (?type != aq:Station)
+} ORDER BY ?type ?name
 
 # 2. Number of individuals of each class
 SELECT ?class (COUNT(?x) AS ?total) WHERE {
@@ -23,7 +24,7 @@ SELECT ?name (GROUP_CONCAT(?pollutantName; separator=", ") AS ?pollutants) WHERE
 } GROUP BY ?name ORDER BY ?name
 
 # 4. Hourly CO values of Plaza de España on 30 September 2026
-SELECT ?hour ?value ?flag WHERE {
+SELECT ?hour ?value ?unit ?flag WHERE {
   ?m aq:measuredAtStation ?station ;
      aq:ofPollutant ?pollutant ;
      aq:hasDate "2026-09-30"^^xsd:date ;
@@ -31,13 +32,27 @@ SELECT ?hour ?value ?flag WHERE {
      aq:hasValue ?value ;
      aq:hasValidityFlag ?flag .
   ?station rdfs:label "Plaza de España" .
-  ?pollutant rdfs:label "CO" .
+  ?pollutant aq:hasMagnitudeCode 6 ;
+             aq:hasUnit ?unit .
 } ORDER BY ?hour
 
 # 5. Maximum value of each pollutant (only flag V)
-SELECT ?name (MAX(?value) AS ?max) WHERE {
+SELECT ?name (MAX(?value) AS ?max) ?unit WHERE {
   ?m aq:ofPollutant ?pollutant ;
      aq:hasValue ?value ;
      aq:hasValidityFlag "V" .
-  ?pollutant rdfs:label ?name .
+  ?pollutant rdfs:label ?name ;
+             aq:hasUnit ?unit .
+} GROUP BY ?name ?unit ORDER BY ?name
+
+# 6. Urban traffic stations ordered by their highest NO2 value on 30 September 2026 (only flag V)
+SELECT ?name (MAX(?value) AS ?max) WHERE {
+  ?station a aq:UrbanTrafficStation ;
+           rdfs:label ?name .
+  ?m aq:measuredAtStation ?station ;
+     aq:ofPollutant ?pollutant ;
+     aq:hasDate "2026-09-30"^^xsd:date ;
+     aq:hasValue ?value ;
+     aq:hasValidityFlag "V" .
+  ?pollutant aq:hasMagnitudeCode 8 .
 } GROUP BY ?name ORDER BY DESC(?max)

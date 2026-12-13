@@ -1,8 +1,13 @@
-NAME,LABEL,CODE
-SO2,SO2,1
-CO,CO,6
-PM2.5,PM2.5,9
-PM10,PM10,10
-O3,O3,14
-NO2,NO2,
-BTX,BTX,
+NAME,LABEL,CODE,UNIT
+SO2,Sulfur dioxide (SO2),1,µg/m3
+CO,Carbon monoxide (CO),6,mg/m3
+NO,Nitrogen monoxide (NO),7,µg/m3
+NO2,Nitrogen dioxide (NO2),8,µg/m3
+PM2.5,Particles smaller than 2.5 µm (PM2.5),9,µg/m3
+PM10,Particles smaller than 10 µm (PM10),10,µg/m3
+NOx,Nitrogen oxides (NOx),12,µg/m3
+O3,Ozone (O3),14,µg/m3
+TOL,Toluene (TOL),20,µg/m3
+BEN,Benzene (BEN),30,µg/m3
+EBE,Ethylbenzene (EBE),35,µg/m3
+BTX,"Benzene, toluene and xylenes (BTX)",,

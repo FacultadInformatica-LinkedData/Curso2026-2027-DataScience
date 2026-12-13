@@ -6,11 +6,68 @@
       "mode": "row-based"
     },
     "baseColumnName": "CODIGO",
-    "expression": "grel:\"http://www.wikidata.org/entity/Q2807\"",
+    "expression": "grel:if(value.startsWith(\"28079\"), \"Madrid\", \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "MUNICIPIO",
+    "columnInsertIndex": 22,
+    "description": "Create column MUNICIPIO at index 22 based on column CODIGO using expression grel:if(value.startsWith(\"28079\"), \"Madrid\", \"\")"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "MUNICIPIO",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q2074737",
+        "name": "municipality of Spain"
+      },
+      "autoMatch": true,
+      "batchSize": 1,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column MUNICIPIO to type Q2074737"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "MUNICIPIO",
+    "expression": "grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")",
     "onError": "set-to-blank",
     "newColumnName": "MUNICIPIO_WIKIDATA",
-    "columnInsertIndex": 21,
-    "description": "Create column MUNICIPIO_WIKIDATA at index 21 based on column CODIGO using expression grel:\"http://www.wikidata.org/entity/Q2807\""
+    "columnInsertIndex": 23,
+    "description": "Create column MUNICIPIO_WIKIDATA at index 23 based on column MUNICIPIO using expression grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "MUNICIPIO_WIKIDATA",
+    "urlExpression": "grel:if(value == \"\", null, \"https://www.wikidata.org/wiki/Special:EntityData/\" + value.split(\"/\")[-1] + \".json\")",
+    "onError": "set-to-blank",
+    "newColumnName": "MUNICIPIO_JSON",
+    "columnInsertIndex": 24,
+    "delay": 500,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "User-Agent",
+        "value": "OpenRefine 3.8.7 [TRUNK]"
+      }
+    ],
+    "description": "Create column MUNICIPIO_JSON at index 24 by fetching URLs based on column MUNICIPIO_WIKIDATA using expression grel:if(value == \"\", null, \"https://www.wikidata.org/wiki/Special:EntityData/\" + value.split(\"/\")[-1] + \".json\")"
   },
   {
     "op": "core/column-addition",
@@ -18,12 +75,12 @@
       "facets": [],
       "mode": "row-based"
     },
-    "baseColumnName": "CODIGO",
-    "expression": "grel:\"http://dbpedia.org/resource/Madrid\"",
+    "baseColumnName": "MUNICIPIO_JSON",
+    "expression": "grel:with(value.parseJson()[\"entities\"][cells[\"MUNICIPIO_WIKIDATA\"].value.split(\"/\")[-1]][\"sitelinks\"][\"enwiki\"][\"title\"], t, \"http://dbpedia.org/resource/\" + t.replace(\" \", \"_\"))",
     "onError": "set-to-blank",
     "newColumnName": "MUNICIPIO_DBPEDIA",
-    "columnInsertIndex": 22,
-    "description": "Create column MUNICIPIO_DBPEDIA at index 22 based on column CODIGO using expression grel:\"http://dbpedia.org/resource/Madrid\""
+    "columnInsertIndex": 24,
+    "description": "Create column MUNICIPIO_DBPEDIA at index 24 based on column MUNICIPIO_JSON using expression grel:with(value.parseJson()[\"entities\"][cells[\"MUNICIPIO_WIKIDATA\"].value.split(\"/\")[-1]][\"sitelinks\"][\"enwiki\"][\"title\"], t, \"http://dbpedia.org/resource/\" + t.replace(\" \", \"_\"))"
   },
   {
     "op": "core/column-addition",
@@ -31,11 +88,16 @@
       "facets": [],
       "mode": "row-based"
     },
-    "baseColumnName": "CODIGO",
-    "expression": "grel:\"https://sws.geonames.org/3117735/\"",
+    "baseColumnName": "MUNICIPIO_JSON",
+    "expression": "grel:with(value.parseJson()[\"entities\"][cells[\"MUNICIPIO_WIKIDATA\"].value.split(\"/\")[-1]][\"claims\"][\"P1566\"][0][\"mainsnak\"][\"datavalue\"][\"value\"], g, \"https://sws.geonames.org/\" + g + \"/\")",
     "onError": "set-to-blank",
     "newColumnName": "MUNICIPIO_GEONAMES",
-    "columnInsertIndex": 23,
-    "description": "Create column MUNICIPIO_GEONAMES at index 23 based on column CODIGO using expression grel:\"https://sws.geonames.org/3117735/\""
+    "columnInsertIndex": 25,
+    "description": "Create column MUNICIPIO_GEONAMES at index 25 based on column MUNICIPIO_JSON using expression grel:with(value.parseJson()[\"entities\"][cells[\"MUNICIPIO_WIKIDATA\"].value.split(\"/\")[-1]][\"claims\"][\"P1566\"][0][\"mainsnak\"][\"datavalue\"][\"value\"], g, \"https://sws.geonames.org/\" + g + \"/\")"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "MUNICIPIO_JSON",
+    "description": "Remove column MUNICIPIO_JSON"
   }
 ]

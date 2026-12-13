@@ -5,12 +5,229 @@
       "facets": [],
       "mode": "row-based"
     },
-    "baseColumnName": "NAME",
-    "expression": "grel:if(value==\"CO\",\"http://www.wikidata.org/entity/Q2025\",if(value==\"O3\",\"http://www.wikidata.org/entity/Q36933\",if(value==\"SO2\",\"http://www.wikidata.org/entity/Q5282\",if(value==\"NO2\",\"http://www.wikidata.org/entity/Q207895\",if(value==\"PM2.5\",\"http://www.wikidata.org/entity/Q48035814\",if(value==\"PM10\",\"http://www.wikidata.org/entity/Q48035511\",\"\"))))))",
+    "baseColumnName": "LABEL",
+    "expression": "grel:value.replace(/\\s*\\(.*\\)$/, \"\")",
     "onError": "set-to-blank",
-    "newColumnName": "WIKIDATA",
-    "columnInsertIndex": 3,
-    "description": "Create column WIKIDATA at index 3 based on column NAME"
+    "newColumnName": "ENTITY",
+    "columnInsertIndex": 2,
+    "description": "Create column ENTITY at index 2 based on column LABEL using expression grel:value.replace(/\\s*\\(.*\\)$/, \"\")"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "autoMatch": true,
+      "batchSize": 1,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column ENTITY to type null"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Sulfur dioxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q5282",
+      "name": "sulfur dioxide",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item sulfur dioxide (Q5282) for cells containing \"Sulfur dioxide\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Carbon monoxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2025",
+      "name": "carbon monoxide",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item carbon monoxide (Q2025) for cells containing \"Carbon monoxide\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Nitrogen monoxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q207843",
+      "name": "nitric oxide",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item nitric oxide (Q207843) for cells containing \"Nitrogen monoxide\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Nitrogen dioxide",
+    "judgment": "matched",
+    "match": {
+      "id": "Q207895",
+      "name": "nitrogen dioxide",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item nitrogen dioxide (Q207895) for cells containing \"Nitrogen dioxide\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Particles smaller than 2.5 µm",
+    "judgment": "matched",
+    "match": {
+      "id": "Q48035814",
+      "name": "PM 2.5",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item PM 2.5 (Q48035814) for cells containing \"Particles smaller than 2.5 µm\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Particles smaller than 10 µm",
+    "judgment": "matched",
+    "match": {
+      "id": "Q48035511",
+      "name": "PM10 (including PM 2.5)",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item PM10 (including PM 2.5) (Q48035511) for cells containing \"Particles smaller than 10 µm\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Nitrogen oxides",
+    "judgment": "matched",
+    "match": {
+      "id": "Q20962970",
+      "name": "NOx",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item NOx (Q20962970) for cells containing \"Nitrogen oxides\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Ozone",
+    "judgment": "matched",
+    "match": {
+      "id": "Q36933",
+      "name": "ozone",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item ozone (Q36933) for cells containing \"Ozone\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Toluene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q15779",
+      "name": "toluene",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item toluene (Q15779) for cells containing \"Toluene\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Benzene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2270",
+      "name": "benzene",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item benzene (Q2270) for cells containing \"Benzene\" in column ENTITY"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ENTITY",
+    "similarValue": "Ethylbenzene",
+    "judgment": "matched",
+    "match": {
+      "id": "Q409184",
+      "name": "ethylbenzene",
+      "types": [],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item ethylbenzene (Q409184) for cells containing \"Ethylbenzene\" in column ENTITY"
   },
   {
     "op": "core/column-addition",
@@ -18,11 +235,50 @@
       "facets": [],
       "mode": "row-based"
     },
-    "baseColumnName": "NAME",
-    "expression": "grel:if(value==\"O3\",\"http://dbpedia.org/resource/Ozone\",if(value==\"SO2\",\"http://dbpedia.org/resource/Sulfur_dioxide\",\"\"))",
+    "baseColumnName": "ENTITY",
+    "expression": "grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA",
+    "columnInsertIndex": 5,
+    "description": "Create column WIKIDATA at index 5 based on column ENTITY using expression grel:if(cell.recon.matched, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "WIKIDATA",
+    "urlExpression": "grel:if(value == \"\", null, \"https://www.wikidata.org/wiki/Special:EntityData/\" + value.split(\"/\")[-1] + \".json\")",
+    "onError": "set-to-blank",
+    "newColumnName": "WIKIDATA_JSON",
+    "columnInsertIndex": 6,
+    "delay": 500,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "User-Agent",
+        "value": "OpenRefine 3.8.7 [TRUNK]"
+      }
+    ],
+    "description": "Create column WIKIDATA_JSON at index 6 by fetching URLs based on column WIKIDATA using expression grel:if(value == \"\", null, \"https://www.wikidata.org/wiki/Special:EntityData/\" + value.split(\"/\")[-1] + \".json\")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "WIKIDATA_JSON",
+    "expression": "grel:with(value.parseJson()[\"entities\"][cells[\"WIKIDATA\"].value.split(\"/\")[-1]][\"sitelinks\"][\"enwiki\"][\"title\"], t, \"http://dbpedia.org/resource/\" + t.replace(\" \", \"_\"))",
     "onError": "set-to-blank",
     "newColumnName": "DBPEDIA",
-    "columnInsertIndex": 4,
-    "description": "Create column DBPEDIA at index 4 based on column NAME"
+    "columnInsertIndex": 7,
+    "description": "Create column DBPEDIA at index 7 based on column WIKIDATA_JSON using expression grel:with(value.parseJson()[\"entities\"][cells[\"WIKIDATA\"].value.split(\"/\")[-1]][\"sitelinks\"][\"enwiki\"][\"title\"], t, \"http://dbpedia.org/resource/\" + t.replace(\" \", \"_\"))"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "WIKIDATA_JSON",
+    "description": "Remove column WIKIDATA_JSON"
   }
 ]
