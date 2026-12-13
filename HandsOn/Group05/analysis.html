@@ -103,13 +103,13 @@
       Sus URI se definen independientemente de la clase que las utiliza.
     </li>
     <li>
-      Parques: <code>resource/Parque/{PK}</code>.
+      Parques: <code>resource/Parque/{nombre-normalizado}-{PK}</code>.
     </li>
     <li>
-      Áreas caninas: <code>resource/AreaCanina/{ID}</code>.
+      Áreas caninas: <code>resource/AreaCanina/{barrio-normalizado}-{ID}</code>.
     </li>
     <li>
-      Distritos: <code>resource/Distrito/{codigo}</code>,
+      Distritos: <code>resource/Distrito/{nombre-normalizado}-{codigo}</code>,
       usando el código municipal en formato entero.
     </li>
   </ul>
@@ -120,6 +120,23 @@
     barras (<code>/</code>) para poder consultar sus descripciones por
     separado. Cada tipo de recurso tiene su propia ruta.
   </p>
+
+  <p>
+    Para normalizar un nombre se usan min&uacute;sculas y se quitan las tildes.
+    Cada secuencia de caracteres distinta de letras ASCII o d&iacute;gitos se
+    convierte en un guion y se eliminan los guiones iniciales y finales.
+    El parque usa el nombre de <code>NOMBRE</code> y su <code>PK</code>.
+    El &aacute;rea canina usa el nombre de <code>BARRIO</code> y su <code>ID</code>.
+    Ambos conjuntos usan el nombre de <code>DISTRITO</code> y el mismo c&oacute;digo
+    municipal para identificar el distrito. Si el c&oacute;digo falta, se omite
+    el enlace al distrito.
+  </p>
+  <p>Ejemplos de rutas relativas a la base:</p>
+  <ul>
+    <li><code>resource/Parque/el-capricho-de-la-alameda-osuna-5986859</code></li>
+    <li><code>resource/AreaCanina/casco-historico-de-barajas-3569057</code></li>
+    <li><code>resource/Distrito/barajas-21</code></li>
+  </ul>
 
   <h3>Negociaci&oacute;n de contenido</h3>
   <p>
