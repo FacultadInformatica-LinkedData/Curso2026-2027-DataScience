@@ -7,24 +7,24 @@ mappings:
   Distritos:
     sources:
       - ['Barrio.csv~csv']
-    s: http://group08.linkeddata.es/resource/distrito/$(CODDIS)
+    s: https://gastronomad.es/group08/resource/distrito/$(CODDIS)
     po:
       - [a, ex:Distrito]
-      - [rdfs:label, $(NOMDIS)]
-      - [ex:hasDistrictId, $(CODDIS), xsd:string]
+      - [ex:nombreDistrito, $(NOMDIS)]
+      - [ex:codigoDistrito, $(CODDIS), xsd:string]
 
   Barrios:
     sources:
       - ['Barrio.csv~csv']
-    s: http://group08.linkeddata.es/resource/barrio/$(COD_BAR)
+    s: https://gastronomad.es/group08/resource/barrio/$(COD_BAR)
     po:
       - [a, ex:Barrio]
       - [rdfs:label, $(NOMBRE)]
-      - [ex:hasName, $(NOMBRE), xsd:string]
-      - [ex:hasBarrioId, $(COD_BAR), xsd:string]
-      - [ex:hasBarrioNumber, $(NUM_BAR), xsd:integer]
-      - [ex:hasArea, $(AREA), xsd:double]
-      - p: ex:locatedInDistrito
+      - [ex:nombreBarrio, $(NOMBRE), xsd:string]
+      - [ex:codigoBarrio, $(COD_BAR), xsd:string]
+      - [ex:numeroEnDistrito, $(NUM_BAR), xsd:integer]
+      - [ex:area, $(AREA), xsd:double]
+      - p: ex:perteneceADistrito
         o:
           - mapping: Distritos
             condition:

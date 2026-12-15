@@ -11,12 +11,12 @@
 <#Mercados>
 
     rml:logicalSource [
-        rml:source "mercados-updated.csv";
+        rml:source "csv/mercados-updated.csv";
         rml:referenceFormulation ql:CSV
     ];
 
     rr:subjectMap [
-        rr:template "http://group08.linkeddata.es/resource/mercado/{PK}";
+        rr:template "https://gastronomad.es/group08/resource/mercado/{PK}";
         rr:termType rr:IRI;
         rr:class ex:Mercado
     ];

@@ -1,0 +1,50 @@
+PREFIX ex: <https://gastronomad.es/group08/ontology#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>            
+
+#Consulta 1. Mostrar todos los enlaces externos de Mercado(de wikidata)
+
+SELECT ?recurso ?enlace
+WHERE {
+    ?recurso a ex:Mercado;
+            owl:sameAs ?enlace .
+}
+
+#Consulta 2. Mostrar los barrios enlazados con Wikidata (se hace lo mismo para consultar mercados con ex:hasName y distritos con ex:nombreDistrito)
+
+SELECT ?barrio ?nombre ?wikidata
+WHERE {
+    ?barrio a ex:Barrio ;
+            ex:hasName ?nombre ;
+            owl:sameAs ?wikidata .
+}
+
+#Consulta 3. Contar cuántas entidades de cada clase se han enlazado
+
+SELECT ?clase (COUNT(DISTINCT ?recurso) AS ?total)
+WHERE {
+    VALUES ?clase {
+        ex:Mercado
+        ex:Barrio
+        ex:Distrito
+    }
+
+    ?recurso a ?clase ;
+            owl:sameAs ?wikidata .
+}
+GROUP BY ?clase
+
+
+#Consulta 4. Mostrar los mercados que no tienen enlace (solo tenemos 1 no enlazado)
+
+SELECT ?mercado ?nombre
+WHERE {
+    ?mercado a ex:Mercado ;
+            ex:hasName ?nombre .
+
+    FILTER NOT EXISTS {
+        ?mercado owl:sameAs ?wikidata .
+    }
+}
+
+
+

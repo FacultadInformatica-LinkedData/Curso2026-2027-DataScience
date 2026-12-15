@@ -75,7 +75,7 @@ map:pm_001 rdf:type rr:PredicateMap ;
 	rr:constant rdfs:label .
 
 map:pm_002 rdf:type rr:PredicateMap ;
-	rr:constant ex:hasDistrictId .
+	rr:constant ex:codigoDistrito .
 
 map:pm_003 rdf:type rr:PredicateMap ;
 	rr:constant rdf:type .
@@ -84,19 +84,19 @@ map:pm_004 rdf:type rr:PredicateMap ;
 	rr:constant rdfs:label .
 
 map:pm_005 rdf:type rr:PredicateMap ;
-	rr:constant ex:hasName .
+	rr:constant ex:nombreBarrio .
 
 map:pm_006 rdf:type rr:PredicateMap ;
-	rr:constant ex:hasBarrioId .
+	rr:constant ex:codigoBarrio .
 
 map:pm_007 rdf:type rr:PredicateMap ;
-	rr:constant ex:hasBarrioNumber .
+	rr:constant ex:numeroEnDistrito .
 
 map:pm_008 rdf:type rr:PredicateMap ;
-	rr:constant ex:hasArea .
+	rr:constant ex:area .
 
 map:pm_009 rdf:type rr:PredicateMap ;
-	rr:constant ex:locatedInDistrito .
+	rr:constant ex:perteneceADistrito .
 
 map:pom_000 rdf:type rr:PredicateObjectMap ;
 	rr:objectMap map:om_000 ;
@@ -142,16 +142,16 @@ map:rules_000 <http://rdfs.org/ns/void#exampleResource> map:map_Barrios_000, map
 	rdf:type <http://rdfs.org/ns/void#Dataset> .
 
 map:s_000 rdf:type rr:SubjectMap ;
-	rr:template "http://group08.linkeddata.es/resource/distrito/{CODDIS}" .
+	rr:template "https://gastronomad.es/group08/resource/distrito/{CODDIS}" .
 
 map:s_001 rdf:type rr:SubjectMap ;
-	rr:template "http://group08.linkeddata.es/resource/barrio/{COD_BAR}" .
+	rr:template "https://gastronomad.es/group08/resource/barrio/{COD_BAR}" .
 
 map:source_000 rml:referenceFormulation ql:CSV ;
-	rml:source "Barrio.csv" ;
+	rml:source "csv/Barrios-updated.csv" ;
 	rdf:type rml:LogicalSource .
 
 map:source_001 rml:referenceFormulation ql:CSV ;
-	rml:source "Barrio.csv" ;
+	rml:source "csv/Barrios-updated.csv" ;
 	rdf:type rml:LogicalSource .
 
