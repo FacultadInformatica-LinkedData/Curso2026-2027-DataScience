@@ -12,7 +12,7 @@
     dct:title "Madrid air quality ontology"@en ;
     rdfs:comment "Lightweight ontology to represent the air quality monitoring stations of the city of Madrid and their hourly measurements."@en ;
     dct:license <http://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1" .
+    owl:versionInfo "0.2" .
 
 # ---------------------------------------------------------------------------
 # Classes
@@ -21,9 +21,20 @@ aq:Station a owl:Class ;
     rdfs:label "Station"@en ;
     rdfs:comment "Automatic station of the air quality monitoring network."@en .
 
-aq:StationType a owl:Class ;
-    rdfs:label "Station type"@en ;
-    rdfs:comment "Classification of a station according to its surroundings (for example urban traffic, urban background or suburban)."@en .
+aq:UrbanTrafficStation a owl:Class ;
+    rdfs:subClassOf aq:Station ;
+    rdfs:label "Urban traffic station"@en ;
+    rdfs:comment "Station placed near the traffic of the city. Type code UT in the stations dataset."@en .
+
+aq:UrbanBackgroundStation a owl:Class ;
+    rdfs:subClassOf aq:Station ;
+    rdfs:label "Urban background station"@en ;
+    rdfs:comment "Station placed in the city but away from the direct influence of traffic. Type code UF in the stations dataset."@en .
+
+aq:SuburbanStation a owl:Class ;
+    rdfs:subClassOf aq:Station ;
+    rdfs:label "Suburban station"@en ;
+    rdfs:comment "Station placed in the outskirts of the city. Type code S in the stations dataset."@en .
 
 aq:Pollutant a owl:Class ;
     rdfs:label "Pollutant"@en ;
@@ -40,12 +51,6 @@ aq:Measurement a owl:Class ;
 # ---------------------------------------------------------------------------
 # Object properties (value is a resource)
 # ---------------------------------------------------------------------------
-aq:hasStationType a owl:ObjectProperty ;
-    rdfs:label "has station type"@en ;
-    rdfs:comment "Type of a station."@en ;
-    rdfs:domain aq:Station ;
-    rdfs:range aq:StationType .
-
 aq:locatedInMunicipality a owl:ObjectProperty ;
     rdfs:label "located in municipality"@en ;
     rdfs:comment "Municipality where a station is located."@en ;
@@ -109,10 +114,10 @@ aq:hasLongitude a owl:DatatypeProperty ;
     rdfs:domain aq:Station ;
     rdfs:range xsd:decimal .
 
-aq:hasTypeCode a owl:DatatypeProperty ;
-    rdfs:label "has type code"@en ;
-    rdfs:comment "Code of a station type, for example UT, UF or S."@en ;
-    rdfs:domain aq:StationType ;
+aq:hasUnit a owl:DatatypeProperty ;
+    rdfs:label "has unit"@en ;
+    rdfs:comment "Unit of the values of a pollutant, as given in the official documentation of the hourly dataset (for example µg/m3)."@en ;
+    rdfs:domain aq:Pollutant ;
     rdfs:range xsd:string .
 
 aq:hasMagnitudeCode a owl:DatatypeProperty ;
@@ -129,7 +134,7 @@ aq:hasMunicipalityCode a owl:DatatypeProperty ;
 
 aq:hasValue a owl:DatatypeProperty ;
     rdfs:label "has value"@en ;
-    rdfs:comment "Measured value. The unit is not stated in the source data."@en ;
+    rdfs:comment "Measured value. Its unit is the unit of the pollutant (aq:hasUnit)."@en ;
     rdfs:domain aq:Measurement ;
     rdfs:range xsd:decimal .
 
@@ -141,12 +146,12 @@ aq:hasDate a owl:DatatypeProperty ;
 
 aq:hasHour a owl:DatatypeProperty ;
     rdfs:label "has hour"@en ;
-    rdfs:comment "Hour column of the source data, from 1 to 24."@en ;
+    rdfs:comment "Hour column of the source data, from 1 to 24, in local time of Madrid."@en ;
     rdfs:domain aq:Measurement ;
     rdfs:range xsd:integer .
 
 aq:hasValidityFlag a owl:DatatypeProperty ;
     rdfs:label "has validity flag"@en ;
-    rdfs:comment "Flag of the source data for the value (V, N or M). Its meaning is not documented in the files we use."@en ;
+    rdfs:comment "Validation code of the source data for the value (V, N or M). The official documentation calls it validation code but does not define each letter."@en ;
     rdfs:domain aq:Measurement ;
     rdfs:range xsd:string .

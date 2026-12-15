@@ -141,5 +141,18 @@
     "repeat": false,
     "repeatCount": 10,
     "description": "Text transform on cells in column BTX using expression grel:if(value == \"X\", \"true\", \"false\")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ESTACION",
+    "expression": "grel:value.replace(\".\", \" \").replace(\"á\", \"a\").replace(\"é\", \"e\").replace(\"í\", \"i\").replace(\"ó\", \"o\").replace(\"ú\", \"u\").replace(\"ñ\", \"n\").replace(\"Á\", \"A\").replace(\"É\", \"E\").toTitlecase().replace(\" \", \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "STATION_ID",
+    "columnInsertIndex": 3,
+    "description": "Create column STATION_ID at index 3 based on column ESTACION using expression grel:value.replace(\".\", \" \").replace(\"á\", \"a\").replace(\"é\", \"e\").replace(\"í\", \"i\").replace(\"ó\", \"o\").replace(\"ú\", \"u\").replace(\"ñ\", \"n\").replace(\"Á\", \"A\").replace(\"É\", \"E\").toTitlecase().replace(\" \", \"\")"
   }
 ]

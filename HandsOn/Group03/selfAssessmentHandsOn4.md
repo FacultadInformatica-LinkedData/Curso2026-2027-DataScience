@@ -48,3 +48,7 @@ We wrote here everything that is not the same as in the previous hands-on, so th
 - Labels of the measurements. The sample of Hands-on 2 did not give a label to the measurements. We added one (for example "Measurement 28079004 6 2026-09-30 H01") because the slides ask for a label in every individual. Their URIs follow the same pattern as in "analysis.html".
 - Columns that we do not use, as in Hands-on 2: the street fields (COD_VIA, VIA_CLASE, VIA_PAR, VIA_NOMBRE), CODIGO_CORTO and the type name NOM_TIPO.
 - More files in the csv directory. Besides the "-updated" files of Hands-on 3 there are now the sample file and three small files that we made for the mappings: "pollutants.csv" (code and name of the pollutants we could match), "station-types.csv" and "estaciones-contaminantes.csv" (one row for each pollutant marked as true in the stations file, because the mapping cannot filter rows).
+
+## Note (December 2026)
+
+Some files of this hands-on were changed after the feedback of the professor. The changes and the new figures are in "correctionsHO_evaluation_1.md".

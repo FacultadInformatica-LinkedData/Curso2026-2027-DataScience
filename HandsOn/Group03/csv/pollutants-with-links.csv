@@ -1,8 +1,13 @@
-NAME,LABEL,CODE,WIKIDATA,DBPEDIA
-SO2,SO2,1,http://www.wikidata.org/entity/Q5282,http://dbpedia.org/resource/Sulfur_dioxide
-CO,CO,6,http://www.wikidata.org/entity/Q2025,
-PM2.5,PM2.5,9,http://www.wikidata.org/entity/Q48035814,
-PM10,PM10,10,http://www.wikidata.org/entity/Q48035511,
-O3,O3,14,http://www.wikidata.org/entity/Q36933,http://dbpedia.org/resource/Ozone
-NO2,NO2,,http://www.wikidata.org/entity/Q207895,
-BTX,BTX,,,
+NAME,LABEL,ENTITY,CODE,UNIT,WIKIDATA,DBPEDIA
+SO2,Sulfur dioxide (SO2),sulfur dioxide,1,µg/m3,http://www.wikidata.org/entity/Q5282,http://dbpedia.org/resource/Sulfur_dioxide
+CO,Carbon monoxide (CO),carbon monoxide,6,mg/m3,http://www.wikidata.org/entity/Q2025,http://dbpedia.org/resource/Carbon_monoxide
+NO,Nitrogen monoxide (NO),nitric oxide,7,µg/m3,http://www.wikidata.org/entity/Q207843,http://dbpedia.org/resource/Nitric_oxide
+NO2,Nitrogen dioxide (NO2),nitrogen dioxide,8,µg/m3,http://www.wikidata.org/entity/Q207895,http://dbpedia.org/resource/Nitrogen_dioxide
+PM2.5,Particles smaller than 2.5 µm (PM2.5),PM 2.5,9,µg/m3,http://www.wikidata.org/entity/Q48035814,
+PM10,Particles smaller than 10 µm (PM10),PM10 (including PM 2.5),10,µg/m3,http://www.wikidata.org/entity/Q48035511,
+NOx,Nitrogen oxides (NOx),NOx,12,µg/m3,http://www.wikidata.org/entity/Q20962970,http://dbpedia.org/resource/NOx
+O3,Ozone (O3),ozone,14,µg/m3,http://www.wikidata.org/entity/Q36933,http://dbpedia.org/resource/Ozone
+TOL,Toluene (TOL),toluene,20,µg/m3,http://www.wikidata.org/entity/Q15779,http://dbpedia.org/resource/Toluene
+BEN,Benzene (BEN),benzene,30,µg/m3,http://www.wikidata.org/entity/Q2270,http://dbpedia.org/resource/Benzene
+EBE,Ethylbenzene (EBE),ethylbenzene,35,µg/m3,http://www.wikidata.org/entity/Q409184,http://dbpedia.org/resource/Ethylbenzene
+BTX,"Benzene, toluene and xylenes (BTX)","Benzene, toluene and xylenes",,,,

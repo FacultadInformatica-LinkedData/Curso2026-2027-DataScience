@@ -39,3 +39,7 @@
 - The meaning of the magnitude codes 7, 8 and 12 and the meaning of the flags (V, N, M) of the hourly dataset are not confirmed by the files; `analysis.html` explains what we could and could not confirm, and the sample instantiation only uses magnitude 6 (CO), which the data confirm.
 - The linking candidates are described in `analysis.html` (section 4) in terms of entities, following the feedback of Hands-on 1. Linking is not part of this assignment.
 - The group leader prepared the deliverables and the other members take part by reviewing them in the pull request.
+
+## Note (December 2026)
+
+Some files of this hands-on were changed after the feedback of the professor. The changes and the new figures are in "correctionsHO_evaluation_1.md".

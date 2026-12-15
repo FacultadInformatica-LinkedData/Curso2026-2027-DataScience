@@ -42,3 +42,7 @@
 - The links are in three new CSV files: "212629-0-estaciones-control-aire-with-links.csv" (the stations file of Hands-on 3 plus the columns MUNICIPIO_WIKIDATA, MUNICIPIO_DBPEDIA and MUNICIPIO_GEONAMES), "pollutants-with-links.csv" (the helper file of Hands-on 4 plus the columns WIKIDATA and DBPEDIA) and the sample of the hourly data with the new column. The "-updated" files and the helper files of the other hands-on are not changed.
 - The ontology and "analysis.html" are not changed. The links use owl:sameAs, which is not defined in our ontology.
 - The sample of the hourly data is still the same three days and five magnitudes of Hands-on 4, with the same limits.
+
+## Note (December 2026)
+
+Some files of this hands-on were changed after the feedback of the professor. The changes and the new figures are in "correctionsHO_evaluation_1.md".

@@ -1,3 +1,4 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 @prefix rr: <http://www.w3.org/ns/r2rml#>.
 @prefix rml: <http://semweb.mmlab.be/ns/rml#>.
 @prefix ql: <http://semweb.mmlab.be/ns/ql#>.
@@ -14,7 +15,7 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}";
+    rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}";
     rr:class aq:Station
   ];
   rr:predicateObjectMap [
@@ -46,35 +47,29 @@
     rr:objectMap [ rml:reference "LONGITUD"; rr:datatype xsd:decimal ]
   ];
   rr:predicateObjectMap [
-    rr:predicate aq:hasStationType;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/StationType/{COD_TIPO}"; rr:termType rr:IRI ]
+    rr:predicate rdf:type;
+    rr:objectMap [
+      rr:parentTriplesMap <#StationClass>;
+      rr:joinCondition [ rr:child "COD_TIPO"; rr:parent "COD_TIPO" ]
+    ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:locatedInMunicipality;
-    rr:objectMap [ rr:constant <http://airquality.group03.example.org/resource/Municipality/28079>; rr:termType rr:IRI ]
+    rr:objectMap [ rr:constant <http://airquality.group03.example.org/resource/Municipality/Madrid>; rr:termType rr:IRI ]
   ].
 
-# Station types
+# Station classes (subclasses of aq:Station, one for each type code)
 
-<#StationType> a rr:TriplesMap;
+<#StationClass> a rr:TriplesMap;
   rml:logicalSource [
     rml:source "csv/station-types.csv" ;
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/StationType/{COD_TIPO}";
-    rr:class aq:StationType
-  ];
-  rr:predicateObjectMap [
-    rr:predicate rdfs:label;
-    rr:objectMap [ rml:reference "LABEL" ]
-  ];
-  rr:predicateObjectMap [
-    rr:predicate aq:hasTypeCode;
-    rr:objectMap [ rml:reference "COD_TIPO"; rr:datatype xsd:string ]
+    rr:template "http://airquality.group03.example.org/ontology/airquality#{CLASS}"
   ].
 
-# Municipality (all the stations are in Madrid, 28079)
+# Municipality (all the stations are in Madrid, code 28079)
 
 <#Municipality> a rr:TriplesMap;
   rml:logicalSource [
@@ -82,7 +77,7 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:constant <http://airquality.group03.example.org/resource/Municipality/28079>;
+    rr:constant <http://airquality.group03.example.org/resource/Municipality/Madrid>;
     rr:class aq:Municipality
   ];
   rr:predicateObjectMap [
@@ -112,6 +107,10 @@
   rr:predicateObjectMap [
     rr:predicate aq:hasMagnitudeCode;
     rr:objectMap [ rml:reference "CODE"; rr:datatype xsd:integer ]
+  ];
+  rr:predicateObjectMap [
+    rr:predicate aq:hasUnit;
+    rr:objectMap [ rml:reference "UNIT"; rr:datatype xsd:string ]
   ].
 
 # Pollutants measured by each station
@@ -122,7 +121,7 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"
+    rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuresPollutant;
@@ -137,16 +136,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H01";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H01";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H01"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H01"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -178,16 +177,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H02";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H02";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H02"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H02"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -219,16 +218,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H03";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H03";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H03"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H03"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -260,16 +259,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H04";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H04";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H04"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H04"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -301,16 +300,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H05";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H05";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H05"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H05"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -342,16 +341,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H06";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H06";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H06"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H06"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -383,16 +382,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H07";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H07";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H07"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H07"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -424,16 +423,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H08";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H08";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H08"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H08"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -465,16 +464,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H09";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H09";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H09"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H09"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -506,16 +505,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H10";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H10";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H10"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H10"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -547,16 +546,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H11";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H11";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H11"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H11"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -588,16 +587,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H12";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H12";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H12"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H12"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -629,16 +628,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H13";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H13";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H13"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H13"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -670,16 +669,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H14";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H14";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H14"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H14"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -711,16 +710,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H15";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H15";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H15"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H15"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -752,16 +751,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H16";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H16";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H16"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H16"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -793,16 +792,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H17";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H17";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H17"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H17"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -834,16 +833,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H18";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H18";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H18"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H18"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -875,16 +874,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H19";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H19";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H19"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H19"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -916,16 +915,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H20";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H20";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H20"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H20"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -957,16 +956,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H21";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H21";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H21"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H21"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -998,16 +997,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H22";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H22";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H22"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H22"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -1039,16 +1038,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H23";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H23";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H23"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H23"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;
@@ -1080,16 +1079,16 @@
     rml:referenceFormulation ql:CSV
   ];
   rr:subjectMap [
-    rr:template "http://airquality.group03.example.org/resource/Measurement/{CODIGO}-{MAGNITUD}-{FECHA}-H24";
+    rr:template "http://airquality.group03.example.org/resource/Measurement/{STATION_ID}-{POLLUTANT}-{FECHA}-H24";
     rr:class aq:Measurement
   ];
   rr:predicateObjectMap [
     rr:predicate rdfs:label;
-    rr:objectMap [ rr:template "Measurement {CODIGO} {MAGNITUD} {FECHA} H24"; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "Measurement {STATION_ID} {POLLUTANT} {FECHA} H24"; rr:termType rr:Literal ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:measuredAtStation;
-    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{CODIGO}"; rr:termType rr:IRI ]
+    rr:objectMap [ rr:template "http://airquality.group03.example.org/resource/Station/{STATION_ID}"; rr:termType rr:IRI ]
   ];
   rr:predicateObjectMap [
     rr:predicate aq:ofPollutant;

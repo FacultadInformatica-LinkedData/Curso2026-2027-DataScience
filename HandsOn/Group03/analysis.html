@@ -32,6 +32,10 @@
   The figures in section 1 were computed by us over the files that are in the <code>csv/</code> directory. When something could not be confirmed
   with the data or with the documentation of the portal, we say so.
 </div>
+<div class="note">
+  Updated in December 2026 after the feedback of the professor (<code>HO_evaluation_1.md</code>): the station type is now a hierarchy of classes, and the URIs of the individuals use names instead of codes.
+  We also found the official documentation of the portal (&ldquo;Int&eacute;rprete de ficheros de datos horarios, diarios y tiempo real&rdquo;, file <code>201200-17-calidad-aire-horario.pdf</code>), which confirms the magnitude codes and gives the units. The changes are explained in <code>correctionsHO_evaluation_1.md</code>.
+</div>
 
 <h2>1. Analysis of the data sets</h2>
 
@@ -53,11 +57,11 @@
 <h4>Schema</h4>
 <table>
   <tr><th>Column(s)</th><th>Content and example</th><th>Use in the ontology</th></tr>
-  <tr><td><code>CODIGO</code>, <code>CODIGO_CORTO</code></td><td>Station code, <code>28079004</code> / <code>4</code></td><td><code>aq:hasStationCode</code>; part of the station URI</td></tr>
-  <tr><td><code>ESTACION</code></td><td>Name, <em>Plaza de Espa&ntilde;a</em></td><td><code>rdfs:label</code></td></tr>
+  <tr><td><code>CODIGO</code>, <code>CODIGO_CORTO</code></td><td>Station code, <code>28079004</code> / <code>4</code></td><td><code>aq:hasStationCode</code></td></tr>
+  <tr><td><code>ESTACION</code></td><td>Name, <em>Plaza de Espa&ntilde;a</em></td><td><code>rdfs:label</code>; without accents, spaces or dots it is the identifier of the station URI (<code>PlazaDeEspana</code>)</td></tr>
   <tr><td><code>DIRECCION</code></td><td>Free-text address</td><td><code>aq:hasAddress</code></td></tr>
   <tr><td><code>ALTITUD</code></td><td>Integer, metres</td><td><code>aq:hasAltitude</code></td></tr>
-  <tr><td><code>COD_TIPO</code>, <code>NOM_TIPO</code></td><td>Type code and name, <code>UT</code> / <em>Urbana tr&aacute;fico</em></td><td>Class <code>aq:StationType</code>, <code>aq:hasStationType</code>, <code>aq:hasTypeCode</code></td></tr>
+  <tr><td><code>COD_TIPO</code>, <code>NOM_TIPO</code></td><td>Type code and name, <code>UT</code> / <em>Urbana tr&aacute;fico</em></td><td>Subclass of <code>aq:Station</code> given with <code>rdf:type</code>: <code>UT</code> is <code>aq:UrbanTrafficStation</code>, <code>UF</code> is <code>aq:UrbanBackgroundStation</code> and <code>S</code> is <code>aq:SuburbanStation</code></td></tr>
   <tr><td><code>NO2</code>, <code>SO2</code>, <code>CO</code>, <code>PM10</code>, <code>PM2_5</code>, <code>O3</code>, <code>BTX</code></td><td><code>X</code> or empty</td><td><code>aq:measuresPollutant</code> (one triple for every <code>X</code>)</td></tr>
   <tr><td><code>COD_VIA</code>, <code>VIA_CLASE</code>, <code>VIA_PAR</code>, <code>VIA_NOMBRE</code></td><td>Street code, class, particle and name</td><td>Not modelled in this version; the address is kept as text</td></tr>
   <tr><td><code>Fecha alta</code></td><td>Start date, <code>01/12/1998</code></td><td><code>aq:hasStartDate</code> (as <code>xsd:date</code>)</td></tr>
@@ -94,7 +98,7 @@
   <tr><td>30</td><td class="num">2,525</td><td class="num">0</td><td class="num">0.3</td><td class="num">9.7</td><td>4</td></tr>
   <tr><td>35</td><td class="num">2,525</td><td class="num">0</td><td class="num">0.2</td><td class="num">22.4</td><td>4</td></tr>
 </table>
-<p>The files do not state the measurement units, so we do not give units for the values.</p>
+<p>The CSV files do not state the measurement units. They are given in the official documentation of the portal (&ldquo;Int&eacute;rprete de ficheros de datos horarios, diarios y tiempo real&rdquo;, file <code>201200-17-calidad-aire-horario.pdf</code>): mg/m3 for code 6 (CO) and &micro;g/m3 for all the other codes of the file. In the ontology the unit is a property of the pollutant (<code>aq:hasUnit</code>).</p>
 
 <h4>Schema</h4>
 <table>
@@ -122,8 +126,9 @@
 </table>
 <p>
   From this comparison, the codes 6 (CO) and 14 (O3) are confirmed by the data, and codes 1, 9, 10 and the group 20/30/35 are consistent with SO2, PM2.5, PM10 and BTX.
-  The meaning of 7, 8 and 12 (NO, NO2 and NOx according to the usual coding of the Madrid network) comes from our general knowledge and
-  <strong>is not confirmed</strong> by the files. For this reason the sample instantiation only uses magnitude 6.
+  The data alone do not tell which of 7, 8 and 12 is NO2. All the codes are confirmed by the official documentation of the portal (&ldquo;Int&eacute;rprete de ficheros de datos horarios, diarios y tiempo real&rdquo;, file <code>201200-17-calidad-aire-horario.pdf</code>) (annex II):
+  1 SO2, 6 CO, 7 NO, 8 NO2, 9 PM2.5, 10 PM10, 12 NOx, 14 O3, 20 toluene, 30 benzene and 35 ethylbenzene. So code 8 is the NO2 of dataset A, and the BTX group of dataset A
+  is measured with the codes 20, 30 and 35 (the xylenes have other codes that are not in our file).
   The differences between the files (PM in stations 4, 54 and 60, SO2 in station 4) may be due to the files being updated on different dates.
 </p>
 
@@ -132,7 +137,7 @@
   <li>Three formats of coordinates in dataset A (degrees-minutes-seconds with two quoting styles, projected with decimal comma, decimal degrees). We use the decimal degrees.</li>
   <li>Dataset A: the station Juan Carlos I has no street class, particle or name (and its street code is <code>1111</code>); Plaza El&iacute;ptica has no street particle.</li>
   <li>Dataset B is in wide format: it must be reshaped to one observation per hour.</li>
-  <li>Flag <code>M</code> appears 3 times and its meaning is not documented in the files. The meaning of <code>V</code> and <code>N</code> is also not documented in the files (<code>V</code> is by far the most frequent). We keep the flag as it is, without interpreting it.</li>
+  <li>Flag <code>M</code> appears 3 times. The official documentation calls these letters the validation code and says that anomalous values are reviewed and cancelled during validation, but it does not define each letter (<code>V</code> is by far the most frequent). We keep the flag as it is, without interpreting it.</li>
   <li>The value 0 appears in every magnitude; we cannot tell from the data whether it is a measured zero or a missing value.</li>
 </ul>
 
@@ -158,10 +163,10 @@
 <ul>
   <li><strong>Domain:</strong> <code>http://airquality.group03.example.org/</code>. It is not the default domain of Protégé. It uses the reserved name <code>example.org</code> because the group does not own a domain, so these URIs are not dereferenceable.</li>
   <li><strong>Different paths:</strong> ontology resources (classes and properties) use the path <code>ontology/</code>; individuals use the path <code>resource/</code>.</li>
-  <li><strong>Hash URIs for ontology terms</strong> (<code>ontology/airquality#Station</code>) and <strong>slash URIs for individuals</strong> (<code>resource/Station/28079004</code>), following the guidelines of the course. The ontology is small and is always read as a whole, so hash URIs are suitable. Individuals, in particular the hourly measurements, are numerous and each one must have its own URI, so slash URIs are used.</li>
-  <li><strong>One path per class of individuals:</strong> <code>Station/</code>, <code>StationType/</code>, <code>Pollutant/</code>, <code>Municipality/</code> and <code>Measurement/</code>, so that two individuals of different classes can never have the same URI.</li>
+  <li><strong>Hash URIs for ontology terms</strong> (<code>ontology/airquality#Station</code>) and <strong>slash URIs for individuals</strong> (<code>resource/Station/PlazaDeEspana</code>), following the guidelines of the course. The ontology is small and is always read as a whole, so hash URIs are suitable. Individuals, in particular the hourly measurements, are numerous and each one must have its own URI, so slash URIs are used.</li>
+  <li><strong>One path per class of individuals:</strong> <code>Station/</code>, <code>Pollutant/</code>, <code>Municipality/</code> and <code>Measurement/</code>, so that two individuals of different classes can never have the same URI.</li>
   <li><strong>Property URIs independent of class URIs:</strong> properties are defined directly in the ontology namespace (<code>aq:hasAltitude</code>), not inside the URI of a class.</li>
-  <li><strong>Identifiers:</strong> taken from the data when the data have a stable one, so that anyone can build the URI from the source file.</li>
+  <li><strong>Identifiers:</strong> readable names built from the data, so that anyone can build the URI from the source file. The station name without accents, spaces or dots (column <code>STATION_ID</code>, made in OpenRefine), the short name of the pollutant and the name of the municipality. The official codes are kept as values of properties (<code>aq:hasStationCode</code>, <code>aq:hasMagnitudeCode</code>, <code>aq:hasMunicipalityCode</code>). The station types are classes of the ontology, not individuals.</li>
   <li><strong>Naming conventions:</strong> classes start with a capital letter and properties with a lower-case letter, both in camel case (<code>Station</code>, <code>hasStationCode</code>). All labels of the ontology are in English.</li>
 </ul>
 
@@ -170,18 +175,17 @@
   <tr><th>Resource</th><th>Pattern</th><th>Identifier</th><th>Example</th></tr>
   <tr><td>Ontology</td><td><code>http://airquality.group03.example.org/ontology/airquality</code></td><td>&ndash;</td><td>&ndash;</td></tr>
   <tr><td>Class or property</td><td><code>.../ontology/airquality#{term}</code></td><td>Term name</td><td><code>.../ontology/airquality#Station</code></td></tr>
-  <tr><td>Station</td><td><code>.../resource/Station/{CODIGO}</code></td><td>Station code of dataset A</td><td><code>.../resource/Station/28079004</code></td></tr>
-  <tr><td>Station type</td><td><code>.../resource/StationType/{COD_TIPO}</code></td><td><code>UT</code>, <code>UF</code>, <code>S</code></td><td><code>.../resource/StationType/UT</code></td></tr>
-  <tr><td>Pollutant</td><td><code>.../resource/Pollutant/{name}</code></td><td>Short name of the pollutant</td><td><code>.../resource/Pollutant/CO</code></td></tr>
-  <tr><td>Municipality</td><td><code>.../resource/Municipality/{province}{municipality}</code></td><td><code>28</code> + <code>079</code></td><td><code>.../resource/Municipality/28079</code></td></tr>
-  <tr><td>Measurement</td><td><code>.../resource/Measurement/{station}-{magnitude}-{yyyy-mm-dd}-H{hh}</code></td><td>Station, magnitude, day and hour (unique, see section 1.2)</td><td><code>.../resource/Measurement/28079004-6-2026-09-30-H01</code></td></tr>
+  <tr><td>Station</td><td><code>.../resource/Station/{STATION_ID}</code></td><td>Name of the station without accents, spaces or dots</td><td><code>.../resource/Station/PlazaDeEspana</code></td></tr>
+  <tr><td>Pollutant</td><td><code>.../resource/Pollutant/{name}</code></td><td>Short name of the pollutant in the official documentation</td><td><code>.../resource/Pollutant/CO</code></td></tr>
+  <tr><td>Municipality</td><td><code>.../resource/Municipality/{name}</code></td><td>Name of the municipality</td><td><code>.../resource/Municipality/Madrid</code></td></tr>
+  <tr><td>Measurement</td><td><code>.../resource/Measurement/{STATION_ID}-{pollutant}-{yyyy-mm-dd}-H{hh}</code></td><td>Station, magnitude, day and hour (unique, see section 1.2)</td><td><code>.../resource/Measurement/PlazaDeEspana-CO-2026-09-30-H01</code></td></tr>
 </table>
 
 <p>
   <strong>Note on pollutant identifiers.</strong> Dataset A names the pollutants (NO2, SO2, CO, PM10, PM2.5, O3, BTX) and dataset B identifies them only by magnitude code.
   For a code, the pollutant individual is the one whose name corresponds to that code (see section 1.3); for example code 6 corresponds to <code>Pollutant/CO</code>.
-  Codes 7, 8 and 12 will get their individuals when their meaning is confirmed. Codes 20, 30 and 35 appear in the same stations as BTX, which in dataset A is a single group,
-  so each of these codes will need its own individual once its meaning is confirmed; <code>Pollutant/BTX</code> is only used for the column of dataset A.
+  With the official documentation every code has its own individual (<code>Pollutant/NO</code>, <code>Pollutant/NO2</code>, <code>Pollutant/NOx</code>, <code>Pollutant/TOL</code>, <code>Pollutant/BEN</code>, <code>Pollutant/EBE</code>, and so on).
+  <code>Pollutant/BTX</code> is only used for the column of dataset A, because BTX is a group and not a single code.
 </p>
 
 <h3>3.3 Content negotiation</h3>
@@ -193,8 +197,9 @@
 
 <h2>4. Ontology and linking</h2>
 <p>
-  The ontology has 5 classes (<code>Station</code>, <code>StationType</code>, <code>Pollutant</code>, <code>Municipality</code>, <code>Measurement</code>),
-  5 object properties and 13 datatype properties; every property has one domain and one range. It does not mix languages in its labels.
+  The ontology has 7 classes (<code>Station</code>, its three subclasses <code>UrbanTrafficStation</code>, <code>UrbanBackgroundStation</code> and <code>SuburbanStation</code>,
+  <code>Pollutant</code>, <code>Municipality</code> and <code>Measurement</code>), 4 object properties and 13 datatype properties; every property has one domain and one range.
+  The type of a station is given by its class (<code>rdf:type</code>), as asked in the feedback of the professor. It does not mix languages in its labels.
 </p>
 <p>
   Following the feedback of Hands-on 1, the linking will be done between <strong>entities</strong>, not between values such as coordinates. The classes prepared for linking are:

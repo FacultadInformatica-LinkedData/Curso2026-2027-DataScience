@@ -1,4 +1,4 @@
-COD_TIPO,LABEL
-UT,Urban traffic
-UF,Urban background
-S,Suburban
+COD_TIPO,LABEL,CLASS
+UT,Urban traffic,UrbanTrafficStation
+UF,Urban background,UrbanBackgroundStation
+S,Suburban,SuburbanStation
