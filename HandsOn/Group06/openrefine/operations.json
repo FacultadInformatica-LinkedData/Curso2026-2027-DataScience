@@ -1635,5 +1635,164 @@
       }
     ],
     "description": "Editar celdas en masa en columna UBICACIÓN"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "COD_DIS",
+    "expression": "grel:row.index + 1",
+    "onError": "set-to-blank",
+    "newColumnName": "ID",
+    "columnInsertIndex": 1,
+    "description": "Crear la columna ID en el índice 1 basada en la columna COD_DIS usando la expresión grel:row.index + 1"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "OPERADOR",
+    "expression": "grel:value",
+    "onError": "set-to-blank",
+    "newColumnName": "OPERADOR_ID",
+    "columnInsertIndex": 11,
+    "description": "Crear la columna OPERADOR_ID en el índice 11 basada en la columna OPERADOR usando la expresión grel:value"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value.toLowercase()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Transforma el texto de las celdas en la columna OPERADOR_ID usando la expresión value.toLowercase()"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "cc la vaguada"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "la-vaguada"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "drive the city"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "drive-the-city"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "gic (circutor)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "gic-circutor"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "gic / cepsa"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "gic-cepsa"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "gic / galp"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "gic-galp"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "OPERADOR_ID",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "ute charg electra spain s.l.u y electra s.a."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ute-electra"
+      }
+    ],
+    "description": "Editar celdas en masa en columna OPERADOR_ID"
   }
 ]

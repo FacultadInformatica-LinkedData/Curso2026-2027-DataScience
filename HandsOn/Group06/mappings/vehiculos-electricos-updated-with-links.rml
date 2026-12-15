@@ -15,7 +15,7 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Distrito/{DISTRITO}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Distrito/{COD_DIS}" ;
         rr:termType rr:IRI ;
         rr:class ns:Distrito
     ] ;
@@ -45,7 +45,7 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Barrio/{BARRIO}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Barrio/{COD_DIS}-{COD_BAR}" ;
         rr:termType rr:IRI ;
         rr:class ns:Barrio
     ] ;
@@ -70,8 +70,8 @@
         rr:objectMap [
             rr:parentTriplesMap <#TriplesMapDistrito> ;
             rr:joinCondition [
-                rr:child "DISTRITO" ;
-                rr:parent "DISTRITO"
+                rr:child "COD_DIS" ;
+                rr:parent "COD_DIS"
             ]
         ]
     ] .
@@ -85,7 +85,7 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Operador/{OPERADOR}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Operador/{OPERADOR_ID}" ;
         rr:termType rr:IRI ;
         rr:class ns:Operador
     ] ;
@@ -111,7 +111,7 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Ubicacion/{UBICACIÓN}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Ubicacion/{ID}" ;
         rr:termType rr:IRI ;
         rr:class ns:Ubicacion
     ] ;
@@ -159,7 +159,7 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/PuntoRecarga/{UBICACIÓN}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/PuntoRecarga/{ID}" ;
         rr:termType rr:IRI ;
         rr:class ns:PuntoRecarga
     ] ;
@@ -180,8 +180,8 @@
         rr:objectMap [
             rr:parentTriplesMap <#TriplesMapUbicacion> ;
             rr:joinCondition [
-                rr:child "UBICACIÓN" ;
-                rr:parent "UBICACIÓN"
+                rr:child "ID" ;
+                rr:parent "ID"
             ]
         ]
     ] ;
@@ -190,8 +190,8 @@
         rr:objectMap [
             rr:parentTriplesMap <#TriplesMapOperador> ;
             rr:joinCondition [
-                rr:child "OPERADOR" ;
-                rr:parent "OPERADOR"
+                rr:child "OPERADOR_ID" ;
+                rr:parent "OPERADOR_ID"
             ]
         ]
     ] .
