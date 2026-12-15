@@ -1,7 +1,8 @@
 prefixes:
   mb: "http://bancos.madrid.linkeddata.es/ontology#"
-  dt: "http://data.bancos.madrid.linkeddata.es/"
+  dt: "http://bancos.madrid.linkeddata.es/resource/"
   xsd: "http://www.w3.org/2001/XMLSchema#"
+  rdfs: "http://www.w3.org/2000/01/rdf-schema#"
 
 mappings:
   bench:
@@ -10,32 +11,34 @@ mappings:
     s: dt:bench/$(ID)
     po:
       - [a, mb:Bench]
-      - [mb:benchId, $(ID)]
-      - [mb:internalCode, $(CODIGO_INTERNO)]
-      - [mb:status, $(ESTADO)]
-      - [mb:modelCode, $(MODELO)]
-      - [mb:contractCode, $(CONTRATO_COD)]
+      - [rdfs:label, "Banco $(ID)", es~lang]
+      - [mb:benchId, $(ID), xsd:string]
+      - [mb:internalCode, $(CODIGO_INTERNO), xsd:string]
+      - [mb:status, $(ESTADO), xsd:string]
+      - [mb:modelCode, $(MODELO), xsd:string]
+      - [mb:contractCode, $(CONTRATO_COD), xsd:string]
       - [mb:installationDate, $(FECHA_INSTALACION), xsd:date]
-      - [mb:coordinateSystem, $(SISTEMA_COORD)]
-      - [mb:gisX, $(COORD_GIS_X), xsd:double]
-      - [mb:gisY, $(COORD_GIS_Y), xsd:double]
-      - [mb:latitude, $(LATITUD), xsd:double]
-      - [mb:longitude, $(LONGITUD), xsd:double]
-      - [mb:streetNumber, $(NUM_VIA)]
-      - [mb:postalCode, $(COD_POSTAL)]
-      - [mb:auxiliaryAddress, $(DIRECCION_AUX)]
-      - [mb:ndpCode, $(NDP)]
-      - [mb:locatedInStreet, dt:street/$(TIPO_VIA)-$(NOM_VIA)~iri]
+      - [mb:coordinateSystem, $(SISTEMA_COORD), xsd:string]
+      - [mb:gisX, $(COORD_GIS_X), xsd:decimal]
+      - [mb:gisY, $(COORD_GIS_Y), xsd:decimal]
+      - [mb:latitude, $(LATITUD), xsd:decimal]
+      - [mb:longitude, $(LONGITUD), xsd:decimal]
+      - [mb:streetNumber, $(NUM_VIA), xsd:string]
+      - [mb:postalCode, $(COD_POSTAL), xsd:string]
+      - [mb:auxiliaryAddress, $(DIRECCION_AUX), xsd:string]
+      - [mb:ndpCode, $(NDP), xsd:string]
+      - [mb:locatedInStreet, dt:street/$(slug)~iri]
       - [mb:locatedInNeighborhood, dt:neighborhood/$(COD_BARRIO)~iri]
 
   street:
     sources:
       - [300095-0-mobiliario-bancos-updated.csv~csv]
-    s: dt:street/$(TIPO_VIA)-$(NOM_VIA)
+    s: dt:street/$(slug)
     po:
       - [a, mb:Street]
-      - [mb:streetType, $(TIPO_VIA)]
-      - [mb:streetName, $(NOM_VIA)]
+      - [rdfs:label, "$(TIPO_VIA) $(NOM_VIA)", es~lang]
+      - [mb:streetType, $(TIPO_VIA), xsd:string]
+      - [mb:streetName, $(NOM_VIA), xsd:string]
 
   neighborhood:
     sources:
@@ -43,8 +46,9 @@ mappings:
     s: dt:neighborhood/$(COD_BARRIO)
     po:
       - [a, mb:Neighborhood]
-      - [mb:neighborhoodCode, $(COD_BARRIO)]
-      - [mb:neighborhoodName, $(BARRIO)]
+      - [rdfs:label, $(BARRIO), es~lang]
+      - [mb:neighborhoodCode, $(COD_BARRIO), xsd:string]
+      - [mb:neighborhoodName, $(BARRIO), xsd:string]
       - [mb:belongsToDistrict, dt:district/$(COD_DISTRITO)~iri]
 
   district:
@@ -53,14 +57,16 @@ mappings:
     s: dt:district/$(COD_DISTRITO)
     po:
       - [a, mb:District]
-      - [mb:districtCode, $(COD_DISTRITO)]
-      - [mb:districtName, $(DISTRITO)]
-      - [mb:partOfCity, dt:city/Madrid~iri]
+      - [rdfs:label, $(DISTRITO), es~lang]
+      - [mb:districtCode, $(COD_DISTRITO), xsd:string]
+      - [mb:districtName, $(DISTRITO), xsd:string]
+      - [mb:partOfCity, dt:city/madrid~iri]
 
   city:
     sources:
       - [300095-0-mobiliario-bancos-updated.csv~csv]
-    s: dt:city/Madrid
+    s: dt:city/madrid
     po:
       - [a, mb:City]
-      - [mb:cityName, "Madrid"]
+      - [rdfs:label, "Madrid", es~lang]
+      - [mb:cityName, "Madrid", xsd:string]

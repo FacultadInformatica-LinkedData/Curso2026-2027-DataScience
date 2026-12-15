@@ -37,5 +37,18 @@
     "repeat": false,
     "repeatCount": 10,
     "description": "Transforma el texto de las celdas en la columna NOM_VIA usando la expresión grel:value.toUppercase()"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "NOM_VIA",
+    "expression": "grel:if(or(isBlank(cells[\"TIPO_VIA\"].value), isBlank(cells[\"NOM_VIA\"].value)), null, (cells[\"TIPO_VIA\"].value + \" \" + cells[\"NOM_VIA\"].value).toLowercase().replaceChars(\"áéíóúüñ\", \"aeiouun\").replace(/[^a-z0-9]+/, \"-\").replace(/^-+|-+$/, \"\"))",
+    "onError": "set-to-blank",
+    "newColumnName": "slug",
+    "columnInsertIndex": 14,
+    "description": "Create column slug at index 14 based on column NOM_VIA using expression grel:if(or(isBlank(cells[\"TIPO_VIA\"].value), isBlank(cells[\"NOM_VIA\"].value)), null, (cells[\"TIPO_VIA\"].value + \" \" + cells[\"NOM_VIA\"].value).toLowercase().replaceChars(\"áéíóúüñ\", \"aeiouun\").replace(/[^a-z0-9]+/, \"-\").replace(/^-+|-+$/, \"\"))"
   }
 ]
