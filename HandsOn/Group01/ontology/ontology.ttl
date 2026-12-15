@@ -1,7 +1,6 @@
-@prefix base: <http://madridservices.linkeddata.es/ontology/services#> .
 @prefix mod: <https://w3id.org/mod#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix prop: <http://madridservices.linkeddata.es/ontology/properties#> .
+@prefix prop: <http://madridservices.linkeddata.es/ontology/services#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema1: <http://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -31,7 +30,15 @@ prop:name a owl:DatatypeProperty ;
     rdfs:domain <http://madridservices.linkeddata.es/ontology/services#Service> ;
     rdfs:range xsd:string .
 
-base: a owl:Ontology ;
+prop:District a owl:Class ;
+    rdfs:label "District" .
+
+prop:inDistrict a owl:ObjectProperty ;
+    rdfs:label "in district" ;
+    rdfs:domain prop:Service ;
+    rdfs:range prop:District .
+    
+prop: a owl:Ontology ;
     mod:createdWith <https://chowlk.linkeddata.es/> .
 
 <http://madridservices.linkeddata.es/ontology/services#DrinkingFountain> a owl:Class ;

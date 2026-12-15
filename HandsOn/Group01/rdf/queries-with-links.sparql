@@ -3,7 +3,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX srv: <http://madridservices.linkeddata.es/ontology/services#>
-PREFIX prop: <http://madridservices.linkeddata.es/ontology/properties#>
+PREFIX prop: <http://madridservices.linkeddata.es/ontology/services#>
 PREFIX schema1: <http://schema.org/>
 PREFIX wd: <http://www.wikidata.org/entity/>
 
@@ -23,7 +23,7 @@ WHERE {
   ?d a srv:District ;
      rdfs:label ?distrito ;
      owl:sameAs ?distritoWikidata .
-  ?s prop:district ?d ;
+  ?s prop:inDistrict ?d ;
      a ?tipo .
 }
 GROUP BY ?distrito ?distritoWikidata ?tipo
@@ -36,7 +36,7 @@ WHERE {
      prop:name ?nombre ;
      prop:address ?direccion ;
      owl:sameAs ?bibliotecaWikidata ;
-     prop:district ?d .
+     prop:inDistrict ?d .
   ?d rdfs:label ?distrito ;
      owl:sameAs ?distritoWikidata .
 }
@@ -58,7 +58,7 @@ ORDER BY ?nombre
 SELECT ?tipo ?nombre ?direccion ?lat ?lon
 WHERE {
   ?d owl:sameAs wd:Q1763376 .
-  ?s prop:district ?d ;
+  ?s prop:inDistrict ?d ;
      a ?tipo ;
      prop:name ?nombre ;
      prop:address ?direccion ;
@@ -73,7 +73,7 @@ WHERE {
   VALUES ?tipo { srv:DrinkingFountain srv:PublicToilet }
   ?d owl:sameAs wd:Q2000929 .
   ?s a ?tipo ;
-     prop:district ?d ;
+     prop:inDistrict ?d ;
      prop:name ?nombre ;
      prop:address ?direccion ;
      prop:latitude ?lat ;
@@ -99,11 +99,11 @@ WHERE {
   ?b a srv:Library ;
      prop:name ?biblioteca ;
      owl:sameAs ?bibliotecaWikidata ;
-     prop:district ?d .
+     prop:inDistrict ?d .
   ?d rdfs:label ?distrito ;
      owl:sameAs ?distritoWikidata .
   ?aseo a srv:PublicToilet ;
-        prop:district ?d .
+        prop:inDistrict ?d .
 }
 GROUP BY ?biblioteca ?bibliotecaWikidata ?distrito
 ORDER BY DESC(?aseosEnElDistrito) ?biblioteca

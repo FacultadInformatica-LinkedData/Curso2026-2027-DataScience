@@ -1,586 +1,483 @@
-@prefix rr: <http://www.w3.org/ns/r2rml#> .
-@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
-@prefix map: <http://mapping.example.com/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
-@prefix v: <http://rdf.data-vocabulary.org/#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix schema1: <http://schema.org/> .
-@prefix srv: <http://madridservices.linkeddata.es/ontology/services#> .
-@prefix prop: <http://madridservices.linkeddata.es/ontology/properties#> .
-@prefix resFountain: <http://madridservices.linkeddata.es/resource/DrinkingFountain/> .
-@prefix resToilet: <http://madridservices.linkeddata.es/resource/PublicToilet/> .
-@prefix resLibrary: <http://madridservices.linkeddata.es/resource/Library/> .
-@prefix resSports: <http://madridservices.linkeddata.es/resource/SportsCenter/> .
-@prefix resDistrict: <http://madridservices.linkeddata.es/resource/District/> .
-@prefix resCity: <http://madridservices.linkeddata.es/resource/City/> .
-
-map:jc_000 rr:child "locatedIn" ;
-	rr:parent "locatedIn" .
-
-map:jc_001 rr:child "district" ;
-	rr:parent "district" .
-
-map:jc_002 rr:child "locatedIn" ;
-	rr:parent "locatedIn" .
-
-map:jc_003 rr:child "district" ;
-	rr:parent "district" .
-
-map:jc_004 rr:child "locatedIn" ;
-	rr:parent "locatedIn" .
-
-map:jc_005 rr:child "district" ;
-	rr:parent "district" .
-
-map:jc_006 rr:child "locatedIn" ;
-	rr:parent "locatedIn" .
-
-map:jc_007 rr:child "district" ;
-	rr:parent "district" .
-
-map:map_CityMap_000 rml:logicalSource map:source_005 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "CityMap" ;
-	rr:predicateObjectMap map:pom_035, map:pom_036, map:pom_037 ;
-	rr:subjectMap map:s_005 .
-
-map:map_DistrictMap_000 rml:logicalSource map:source_004 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "DistrictMap" ;
-	rr:predicateObjectMap map:pom_032, map:pom_033, map:pom_034 ;
-	rr:subjectMap map:s_004 .
-
-map:map_DrinkingFountainMap_000 rml:logicalSource map:source_000 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "DrinkingFountainMap" ;
-	rr:predicateObjectMap map:pom_000, map:pom_001, map:pom_002, map:pom_003, map:pom_004, map:pom_005, map:pom_006, map:pom_007 ;
-	rr:subjectMap map:s_000 .
-
-map:map_LibraryMap_000 rml:logicalSource map:source_002 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "LibraryMap" ;
-	rr:predicateObjectMap map:pom_016, map:pom_017, map:pom_018, map:pom_019, map:pom_020, map:pom_021, map:pom_022, map:pom_023, map:pom_024 ;
-	rr:subjectMap map:s_002 .
-
-map:map_PublicToiletMap_000 rml:logicalSource map:source_001 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "PublicToiletMap" ;
-	rr:predicateObjectMap map:pom_008, map:pom_009, map:pom_010, map:pom_011, map:pom_012, map:pom_013, map:pom_014, map:pom_015 ;
-	rr:subjectMap map:s_001 .
-
-map:map_SportsCenterMap_000 rml:logicalSource map:source_003 ;
-	rdf:type rr:TriplesMap ;
-	rdfs:label "SportsCenterMap" ;
-	rr:predicateObjectMap map:pom_025, map:pom_026, map:pom_027, map:pom_028, map:pom_029, map:pom_030, map:pom_031, map:pom_038, map:pom_039 ;
-	rr:subjectMap map:s_003 .
-
-map:om_000 rdf:type rr:ObjectMap ;
-	rr:constant srv:DrinkingFountain ;
-	rr:termType rr:IRI .
-
-map:om_001 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_002 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_003 rml:reference "address" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_004 rml:reference "latitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_005 rml:reference "longitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_006 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_000 ;
-	rr:parentTriplesMap map:map_CityMap_000 .
-
-map:om_007 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_001 ;
-	rr:parentTriplesMap map:map_DistrictMap_000 .
-
-map:om_008 rdf:type rr:ObjectMap ;
-	rr:constant srv:PublicToilet ;
-	rr:termType rr:IRI .
-
-map:om_009 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_010 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_011 rml:reference "address" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_012 rml:reference "latitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_013 rml:reference "longitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_014 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_002 ;
-	rr:parentTriplesMap map:map_CityMap_000 .
-
-map:om_015 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_003 ;
-	rr:parentTriplesMap map:map_DistrictMap_000 .
-
-map:om_016 rdf:type rr:ObjectMap ;
-	rr:constant srv:Library ;
-	rr:termType rr:IRI .
-
-map:om_017 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_018 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_019 rml:reference "address" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_020 rml:reference "latitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_021 rml:reference "longitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_022 rml:reference "wikidata_name" ;
-	rdf:type rr:ObjectMap ;
-	rr:termType rr:IRI .
-
-map:om_023 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_004 ;
-	rr:parentTriplesMap map:map_CityMap_000 .
-
-map:om_024 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_005 ;
-	rr:parentTriplesMap map:map_DistrictMap_000 .
-
-map:om_025 rdf:type rr:ObjectMap ;
-	rr:constant srv:SportsCenter ;
-	rr:termType rr:IRI .
-
-map:om_026 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_027 rml:reference "name" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_028 rml:reference "address" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_029 rml:reference "latitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_030 rml:reference "longitude" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:float ;
-	rr:termType rr:Literal .
-
-map:om_031 rml:reference "wikidata_name" ;
-	rdf:type rr:ObjectMap ;
-	rr:termType rr:IRI .
-
-map:om_032 rdf:type rr:ObjectMap ;
-	rr:constant srv:District ;
-	rr:termType rr:IRI .
-
-map:om_033 rml:reference "district" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_034 rml:reference "wikidata_district" ;
-	rdf:type rr:ObjectMap ;
-	rr:termType rr:IRI .
-
-map:om_035 rdf:type rr:ObjectMap ;
-	rr:constant schema1:City ;
-	rr:termType rr:IRI .
-
-map:om_036 rml:reference "locatedIn" ;
-	rdf:type rr:ObjectMap ;
-	rr:datatype xsd:string ;
-	rr:termType rr:Literal .
-
-map:om_037 rml:reference "wikidata_city" ;
-	rdf:type rr:ObjectMap ;
-	rr:termType rr:IRI .
-
-map:om_038 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_006 ;
-	rr:parentTriplesMap map:map_CityMap_000 .
-
-map:om_039 rdf:type rr:ObjectMap ;
-	rr:joinCondition map:jc_007 ;
-	rr:parentTriplesMap map:map_DistrictMap_000 .
-
-map:pm_000 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_001 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_002 rdf:type rr:PredicateMap ;
-	rr:constant prop:name .
-
-map:pm_003 rdf:type rr:PredicateMap ;
-	rr:constant prop:address .
-
-map:pm_004 rdf:type rr:PredicateMap ;
-	rr:constant prop:latitude .
-
-map:pm_005 rdf:type rr:PredicateMap ;
-	rr:constant prop:longitude .
-
-map:pm_006 rdf:type rr:PredicateMap ;
-	rr:constant prop:locatedIn .
-
-map:pm_007 rdf:type rr:PredicateMap ;
-	rr:constant prop:district .
-
-map:pm_008 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_009 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_010 rdf:type rr:PredicateMap ;
-	rr:constant prop:name .
-
-map:pm_011 rdf:type rr:PredicateMap ;
-	rr:constant prop:address .
-
-map:pm_012 rdf:type rr:PredicateMap ;
-	rr:constant prop:latitude .
-
-map:pm_013 rdf:type rr:PredicateMap ;
-	rr:constant prop:longitude .
-
-map:pm_014 rdf:type rr:PredicateMap ;
-	rr:constant prop:locatedIn .
-
-map:pm_015 rdf:type rr:PredicateMap ;
-	rr:constant prop:district .
-
-map:pm_016 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_017 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_018 rdf:type rr:PredicateMap ;
-	rr:constant prop:name .
-
-map:pm_019 rdf:type rr:PredicateMap ;
-	rr:constant prop:address .
-
-map:pm_020 rdf:type rr:PredicateMap ;
-	rr:constant prop:latitude .
-
-map:pm_021 rdf:type rr:PredicateMap ;
-	rr:constant prop:longitude .
-
-map:pm_022 rdf:type rr:PredicateMap ;
-	rr:constant owl:sameAs .
-
-map:pm_023 rdf:type rr:PredicateMap ;
-	rr:constant prop:locatedIn .
-
-map:pm_024 rdf:type rr:PredicateMap ;
-	rr:constant prop:district .
-
-map:pm_025 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_026 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_027 rdf:type rr:PredicateMap ;
-	rr:constant prop:name .
-
-map:pm_028 rdf:type rr:PredicateMap ;
-	rr:constant prop:address .
-
-map:pm_029 rdf:type rr:PredicateMap ;
-	rr:constant prop:latitude .
-
-map:pm_030 rdf:type rr:PredicateMap ;
-	rr:constant prop:longitude .
-
-map:pm_031 rdf:type rr:PredicateMap ;
-	rr:constant owl:sameAs .
-
-map:pm_032 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_033 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_034 rdf:type rr:PredicateMap ;
-	rr:constant owl:sameAs .
-
-map:pm_035 rdf:type rr:PredicateMap ;
-	rr:constant rdf:type .
-
-map:pm_036 rdf:type rr:PredicateMap ;
-	rr:constant rdfs:label .
-
-map:pm_037 rdf:type rr:PredicateMap ;
-	rr:constant owl:sameAs .
-
-map:pm_038 rdf:type rr:PredicateMap ;
-	rr:constant prop:locatedIn .
-
-map:pm_039 rdf:type rr:PredicateMap ;
-	rr:constant prop:district .
-
-map:pom_000 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_000 ;
-	rr:predicateMap map:pm_000 .
-
-map:pom_001 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_001 ;
-	rr:predicateMap map:pm_001 .
-
-map:pom_002 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_002 ;
-	rr:predicateMap map:pm_002 .
-
-map:pom_003 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_003 ;
-	rr:predicateMap map:pm_003 .
-
-map:pom_004 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_004 ;
-	rr:predicateMap map:pm_004 .
-
-map:pom_005 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_005 ;
-	rr:predicateMap map:pm_005 .
-
-map:pom_006 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_006 ;
-	rr:predicateMap map:pm_006 .
-
-map:pom_007 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_007 ;
-	rr:predicateMap map:pm_007 .
-
-map:pom_008 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_008 ;
-	rr:predicateMap map:pm_008 .
-
-map:pom_009 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_009 ;
-	rr:predicateMap map:pm_009 .
-
-map:pom_010 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_010 ;
-	rr:predicateMap map:pm_010 .
-
-map:pom_011 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_011 ;
-	rr:predicateMap map:pm_011 .
-
-map:pom_012 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_012 ;
-	rr:predicateMap map:pm_012 .
-
-map:pom_013 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_013 ;
-	rr:predicateMap map:pm_013 .
-
-map:pom_014 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_014 ;
-	rr:predicateMap map:pm_014 .
-
-map:pom_015 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_015 ;
-	rr:predicateMap map:pm_015 .
-
-map:pom_016 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_016 ;
-	rr:predicateMap map:pm_016 .
-
-map:pom_017 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_017 ;
-	rr:predicateMap map:pm_017 .
-
-map:pom_018 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_018 ;
-	rr:predicateMap map:pm_018 .
-
-map:pom_019 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_019 ;
-	rr:predicateMap map:pm_019 .
-
-map:pom_020 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_020 ;
-	rr:predicateMap map:pm_020 .
-
-map:pom_021 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_021 ;
-	rr:predicateMap map:pm_021 .
-
-map:pom_022 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_022 ;
-	rr:predicateMap map:pm_022 .
-
-map:pom_023 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_023 ;
-	rr:predicateMap map:pm_023 .
-
-map:pom_024 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_024 ;
-	rr:predicateMap map:pm_024 .
-
-map:pom_025 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_025 ;
-	rr:predicateMap map:pm_025 .
-
-map:pom_026 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_026 ;
-	rr:predicateMap map:pm_026 .
-
-map:pom_027 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_027 ;
-	rr:predicateMap map:pm_027 .
-
-map:pom_028 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_028 ;
-	rr:predicateMap map:pm_028 .
-
-map:pom_029 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_029 ;
-	rr:predicateMap map:pm_029 .
-
-map:pom_030 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_030 ;
-	rr:predicateMap map:pm_030 .
-
-map:pom_031 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_031 ;
-	rr:predicateMap map:pm_031 .
-
-map:pom_032 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_032 ;
-	rr:predicateMap map:pm_032 .
-
-map:pom_033 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_033 ;
-	rr:predicateMap map:pm_033 .
-
-map:pom_034 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_034 ;
-	rr:predicateMap map:pm_034 .
-
-map:pom_035 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_035 ;
-	rr:predicateMap map:pm_035 .
-
-map:pom_036 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_036 ;
-	rr:predicateMap map:pm_036 .
-
-map:pom_037 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_037 ;
-	rr:predicateMap map:pm_037 .
-
-map:pom_038 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_038 ;
-	rr:predicateMap map:pm_038 .
-
-map:pom_039 rdf:type rr:PredicateObjectMap ;
-	rr:objectMap map:om_039 ;
-	rr:predicateMap map:pm_039 .
-
-map:rules_000 <http://rdfs.org/ns/void#exampleResource> map:map_CityMap_000, map:map_DistrictMap_000, map:map_DrinkingFountainMap_000, map:map_LibraryMap_000, map:map_PublicToiletMap_000, map:map_SportsCenterMap_000 ;
-	rdf:type <http://rdfs.org/ns/void#Dataset> .
-
-map:s_000 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/DrinkingFountain/{id}" .
-
-map:s_001 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/PublicToilet/{id}" .
-
-map:s_002 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/Library/{id}" .
-
-map:s_003 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/SportsCenter/{id}" .
-
-map:s_004 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/District/{district}" .
-
-map:s_005 rdf:type rr:SubjectMap ;
-	rr:template "http://madridservices.linkeddata.es/resource/City/{locatedIn}" .
-
-map:source_000 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/300051-26-fuentes-with-links.csv" ;
-	rdf:type rml:LogicalSource .
-
-map:source_001 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/300103-3-aseos-publicos-operativos-csv-with-links.csv" ;
-	rdf:type rml:LogicalSource .
-
-map:source_002 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/201747-1-bibliobuses-bibliotecas-csv-with-links.csv" ;
-	rdf:type rml:LogicalSource .
-
-map:source_003 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/200186-0-polideportivos-with-links.csv" ;
-	rdf:type rml:LogicalSource .
-
-map:source_004 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/300051-26-fuentes-with-links.csv" ;
-	rdf:type rml:LogicalSource .
-
-map:source_005 rml:referenceFormulation ql:CSV ;
-	rml:source "csv/200186-0-polideportivos-with-links.csv" ;
-	rdf:type rml:LogicalSource .
+@prefix rr: <http://www.w3.org/ns/r2rml#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix fnml: <http://semweb.mmlab.be/ns/fnml#>.
+@prefix fno: <https://w3id.org/function/ontology#>.
+@prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#>.
+@prefix void: <http://rdfs.org/ns/void#>.
+@prefix dc: <http://purl.org/dc/terms/>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix rml: <http://semweb.mmlab.be/ns/rml#>.
+@prefix ql: <http://semweb.mmlab.be/ns/ql#>.
+@prefix : <http://mapping.example.com/>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix schema1: <http://schema.org/>.
+@prefix srv: <http://madridservices.linkeddata.es/ontology/services#>.
+@prefix prop: <http://madridservices.linkeddata.es/ontology/services#>.
+@prefix resFountain: <http://madridservices.linkeddata.es/resource/DrinkingFountain/>.
+@prefix resToilet: <http://madridservices.linkeddata.es/resource/PublicToilet/>.
+@prefix resLibrary: <http://madridservices.linkeddata.es/resource/Library/>.
+@prefix resSports: <http://madridservices.linkeddata.es/resource/SportsCenter/>.
+@prefix resDistrict: <http://madridservices.linkeddata.es/resource/District/>.
+@prefix resCity: <http://madridservices.linkeddata.es/resource/City/>.
+
+:rules_000 a void:Dataset;
+    void:exampleResource :map_DrinkingFountainMap_000.
+:map_DrinkingFountainMap_000 rml:logicalSource :source_000.
+:source_000 a rml:LogicalSource;
+    rml:source "csv/300051-26-fuentes-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_DrinkingFountainMap_000 a rr:TriplesMap;
+    rdfs:label "DrinkingFountainMap".
+:s_000 a rr:SubjectMap.
+:map_DrinkingFountainMap_000 rr:subjectMap :s_000.
+:s_000 rr:template "http://madridservices.linkeddata.es/resource/DrinkingFountain/{slug}".
+:pom_000 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_000.
+:pm_000 a rr:PredicateMap.
+:pom_000 rr:predicateMap :pm_000.
+:pm_000 rr:constant rdf:type.
+:pom_000 rr:objectMap :om_000.
+:om_000 a rr:ObjectMap;
+    rr:constant prop:DrinkingFountain;
+    rr:termType rr:IRI.
+:pom_001 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_001.
+:pm_001 a rr:PredicateMap.
+:pom_001 rr:predicateMap :pm_001.
+:pm_001 rr:constant rdfs:label.
+:pom_001 rr:objectMap :om_001.
+:om_001 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_002 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_002.
+:pm_002 a rr:PredicateMap.
+:pom_002 rr:predicateMap :pm_002.
+:pm_002 rr:constant prop:name.
+:pom_002 rr:objectMap :om_002.
+:om_002 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_003 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_003.
+:pm_003 a rr:PredicateMap.
+:pom_003 rr:predicateMap :pm_003.
+:pm_003 rr:constant prop:address.
+:pom_003 rr:objectMap :om_003.
+:om_003 a rr:ObjectMap;
+    rml:reference "address";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_004 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_004.
+:pm_004 a rr:PredicateMap.
+:pom_004 rr:predicateMap :pm_004.
+:pm_004 rr:constant prop:latitude.
+:pom_004 rr:objectMap :om_004.
+:om_004 a rr:ObjectMap;
+    rml:reference "latitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_005 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_005.
+:pm_005 a rr:PredicateMap.
+:pom_005 rr:predicateMap :pm_005.
+:pm_005 rr:constant prop:longitude.
+:pom_005 rr:objectMap :om_005.
+:om_005 a rr:ObjectMap;
+    rml:reference "longitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_006 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_006.
+:pm_006 a rr:PredicateMap.
+:pom_006 rr:predicateMap :pm_006.
+:pm_006 rr:constant prop:locatedIn.
+:pom_007 a rr:PredicateObjectMap.
+:map_DrinkingFountainMap_000 rr:predicateObjectMap :pom_007.
+:pm_007 a rr:PredicateMap.
+:pom_007 rr:predicateMap :pm_007.
+:pm_007 rr:constant prop:inDistrict.
+:rules_000 void:exampleResource :map_PublicToiletMap_000.
+:map_PublicToiletMap_000 rml:logicalSource :source_001.
+:source_001 a rml:LogicalSource;
+    rml:source "csv/300103-3-aseos-publicos-operativos-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_PublicToiletMap_000 a rr:TriplesMap;
+    rdfs:label "PublicToiletMap".
+:s_001 a rr:SubjectMap.
+:map_PublicToiletMap_000 rr:subjectMap :s_001.
+:s_001 rr:template "http://madridservices.linkeddata.es/resource/PublicToilet/{slug}".
+:pom_008 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_008.
+:pm_008 a rr:PredicateMap.
+:pom_008 rr:predicateMap :pm_008.
+:pm_008 rr:constant rdf:type.
+:pom_008 rr:objectMap :om_006.
+:om_006 a rr:ObjectMap;
+    rr:constant prop:PublicToilet;
+    rr:termType rr:IRI.
+:pom_009 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_009.
+:pm_009 a rr:PredicateMap.
+:pom_009 rr:predicateMap :pm_009.
+:pm_009 rr:constant rdfs:label.
+:pom_009 rr:objectMap :om_007.
+:om_007 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_010 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_010.
+:pm_010 a rr:PredicateMap.
+:pom_010 rr:predicateMap :pm_010.
+:pm_010 rr:constant prop:name.
+:pom_010 rr:objectMap :om_008.
+:om_008 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_011 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_011.
+:pm_011 a rr:PredicateMap.
+:pom_011 rr:predicateMap :pm_011.
+:pm_011 rr:constant prop:address.
+:pom_011 rr:objectMap :om_009.
+:om_009 a rr:ObjectMap;
+    rml:reference "address";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_012 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_012.
+:pm_012 a rr:PredicateMap.
+:pom_012 rr:predicateMap :pm_012.
+:pm_012 rr:constant prop:latitude.
+:pom_012 rr:objectMap :om_010.
+:om_010 a rr:ObjectMap;
+    rml:reference "latitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_013 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_013.
+:pm_013 a rr:PredicateMap.
+:pom_013 rr:predicateMap :pm_013.
+:pm_013 rr:constant prop:longitude.
+:pom_013 rr:objectMap :om_011.
+:om_011 a rr:ObjectMap;
+    rml:reference "longitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_014 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_014.
+:pm_014 a rr:PredicateMap.
+:pom_014 rr:predicateMap :pm_014.
+:pm_014 rr:constant prop:locatedIn.
+:pom_015 a rr:PredicateObjectMap.
+:map_PublicToiletMap_000 rr:predicateObjectMap :pom_015.
+:pm_015 a rr:PredicateMap.
+:pom_015 rr:predicateMap :pm_015.
+:pm_015 rr:constant prop:inDistrict.
+:rules_000 void:exampleResource :map_LibraryMap_000.
+:map_LibraryMap_000 rml:logicalSource :source_002.
+:source_002 a rml:LogicalSource;
+    rml:source "csv/201747-1-bibliobuses-bibliotecas-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_LibraryMap_000 a rr:TriplesMap;
+    rdfs:label "LibraryMap".
+:s_002 a rr:SubjectMap.
+:map_LibraryMap_000 rr:subjectMap :s_002.
+:s_002 rr:template "http://madridservices.linkeddata.es/resource/Library/{slug}".
+:pom_016 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_016.
+:pm_016 a rr:PredicateMap.
+:pom_016 rr:predicateMap :pm_016.
+:pm_016 rr:constant rdf:type.
+:pom_016 rr:objectMap :om_012.
+:om_012 a rr:ObjectMap;
+    rr:constant prop:Library;
+    rr:termType rr:IRI.
+:pom_017 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_017.
+:pm_017 a rr:PredicateMap.
+:pom_017 rr:predicateMap :pm_017.
+:pm_017 rr:constant rdfs:label.
+:pom_017 rr:objectMap :om_013.
+:om_013 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_018 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_018.
+:pm_018 a rr:PredicateMap.
+:pom_018 rr:predicateMap :pm_018.
+:pm_018 rr:constant prop:name.
+:pom_018 rr:objectMap :om_014.
+:om_014 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_019 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_019.
+:pm_019 a rr:PredicateMap.
+:pom_019 rr:predicateMap :pm_019.
+:pm_019 rr:constant prop:address.
+:pom_019 rr:objectMap :om_015.
+:om_015 a rr:ObjectMap;
+    rml:reference "address";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_020 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_020.
+:pm_020 a rr:PredicateMap.
+:pom_020 rr:predicateMap :pm_020.
+:pm_020 rr:constant prop:latitude.
+:pom_020 rr:objectMap :om_016.
+:om_016 a rr:ObjectMap;
+    rml:reference "latitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_021 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_021.
+:pm_021 a rr:PredicateMap.
+:pom_021 rr:predicateMap :pm_021.
+:pm_021 rr:constant prop:longitude.
+:pom_021 rr:objectMap :om_017.
+:om_017 a rr:ObjectMap;
+    rml:reference "longitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_022 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_022.
+:pm_022 a rr:PredicateMap.
+:pom_022 rr:predicateMap :pm_022.
+:pm_022 rr:constant owl:sameAs.
+:pom_022 rr:objectMap :om_018.
+:om_018 a rr:ObjectMap;
+    rml:reference "wikidata_name";
+    rr:termType rr:IRI.
+:pom_023 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_023.
+:pm_023 a rr:PredicateMap.
+:pom_023 rr:predicateMap :pm_023.
+:pm_023 rr:constant prop:locatedIn.
+:pom_024 a rr:PredicateObjectMap.
+:map_LibraryMap_000 rr:predicateObjectMap :pom_024.
+:pm_024 a rr:PredicateMap.
+:pom_024 rr:predicateMap :pm_024.
+:pm_024 rr:constant prop:inDistrict.
+:rules_000 void:exampleResource :map_SportsCenterMap_000.
+:map_SportsCenterMap_000 rml:logicalSource :source_003.
+:source_003 a rml:LogicalSource;
+    rml:source "csv/200186-0-polideportivos-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_SportsCenterMap_000 a rr:TriplesMap;
+    rdfs:label "SportsCenterMap".
+:s_003 a rr:SubjectMap.
+:map_SportsCenterMap_000 rr:subjectMap :s_003.
+:s_003 rr:template "http://madridservices.linkeddata.es/resource/SportsCenter/{slug}".
+:pom_025 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_025.
+:pm_025 a rr:PredicateMap.
+:pom_025 rr:predicateMap :pm_025.
+:pm_025 rr:constant rdf:type.
+:pom_025 rr:objectMap :om_019.
+:om_019 a rr:ObjectMap;
+    rr:constant prop:SportsCenter;
+    rr:termType rr:IRI.
+:pom_026 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_026.
+:pm_026 a rr:PredicateMap.
+:pom_026 rr:predicateMap :pm_026.
+:pm_026 rr:constant rdfs:label.
+:pom_026 rr:objectMap :om_020.
+:om_020 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_027 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_027.
+:pm_027 a rr:PredicateMap.
+:pom_027 rr:predicateMap :pm_027.
+:pm_027 rr:constant prop:name.
+:pom_027 rr:objectMap :om_021.
+:om_021 a rr:ObjectMap;
+    rml:reference "name";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_028 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_028.
+:pm_028 a rr:PredicateMap.
+:pom_028 rr:predicateMap :pm_028.
+:pm_028 rr:constant prop:address.
+:pom_028 rr:objectMap :om_022.
+:om_022 a rr:ObjectMap;
+    rml:reference "address";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_029 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_029.
+:pm_029 a rr:PredicateMap.
+:pom_029 rr:predicateMap :pm_029.
+:pm_029 rr:constant prop:latitude.
+:pom_029 rr:objectMap :om_023.
+:om_023 a rr:ObjectMap;
+    rml:reference "latitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_030 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_030.
+:pm_030 a rr:PredicateMap.
+:pom_030 rr:predicateMap :pm_030.
+:pm_030 rr:constant prop:longitude.
+:pom_030 rr:objectMap :om_024.
+:om_024 a rr:ObjectMap;
+    rml:reference "longitude";
+    rr:termType rr:Literal;
+    rr:datatype xsd:float.
+:pom_031 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_031.
+:pm_031 a rr:PredicateMap.
+:pom_031 rr:predicateMap :pm_031.
+:pm_031 rr:constant owl:sameAs.
+:pom_031 rr:objectMap :om_025.
+:om_025 a rr:ObjectMap;
+    rml:reference "wikidata_name";
+    rr:termType rr:IRI.
+:pom_032 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_032.
+:pm_032 a rr:PredicateMap.
+:pom_032 rr:predicateMap :pm_032.
+:pm_032 rr:constant prop:locatedIn.
+:pom_033 a rr:PredicateObjectMap.
+:map_SportsCenterMap_000 rr:predicateObjectMap :pom_033.
+:pm_033 a rr:PredicateMap.
+:pom_033 rr:predicateMap :pm_033.
+:pm_033 rr:constant prop:inDistrict.
+:rules_000 void:exampleResource :map_DistrictMap_000.
+:map_DistrictMap_000 rml:logicalSource :source_004.
+:source_004 a rml:LogicalSource;
+    rml:source "csv/300051-26-fuentes-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_DistrictMap_000 a rr:TriplesMap;
+    rdfs:label "DistrictMap".
+:s_004 a rr:SubjectMap.
+:map_DistrictMap_000 rr:subjectMap :s_004.
+:s_004 rr:template "http://madridservices.linkeddata.es/resource/District/{district}".
+:pom_034 a rr:PredicateObjectMap.
+:map_DistrictMap_000 rr:predicateObjectMap :pom_034.
+:pm_034 a rr:PredicateMap.
+:pom_034 rr:predicateMap :pm_034.
+:pm_034 rr:constant rdf:type.
+:pom_034 rr:objectMap :om_026.
+:om_026 a rr:ObjectMap;
+    rr:constant prop:District;
+    rr:termType rr:IRI.
+:pom_035 a rr:PredicateObjectMap.
+:map_DistrictMap_000 rr:predicateObjectMap :pom_035.
+:pm_035 a rr:PredicateMap.
+:pom_035 rr:predicateMap :pm_035.
+:pm_035 rr:constant rdfs:label.
+:pom_035 rr:objectMap :om_027.
+:om_027 a rr:ObjectMap;
+    rml:reference "district";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_036 a rr:PredicateObjectMap.
+:map_DistrictMap_000 rr:predicateObjectMap :pom_036.
+:pm_036 a rr:PredicateMap.
+:pom_036 rr:predicateMap :pm_036.
+:pm_036 rr:constant owl:sameAs.
+:pom_036 rr:objectMap :om_028.
+:om_028 a rr:ObjectMap;
+    rml:reference "wikidata_district";
+    rr:termType rr:IRI.
+:rules_000 void:exampleResource :map_CityMap_000.
+:map_CityMap_000 rml:logicalSource :source_005.
+:source_005 a rml:LogicalSource;
+    rml:source "csv/200186-0-polideportivos-with-links.csv";
+    rml:referenceFormulation ql:CSV.
+:map_CityMap_000 a rr:TriplesMap;
+    rdfs:label "CityMap".
+:s_005 a rr:SubjectMap.
+:map_CityMap_000 rr:subjectMap :s_005.
+:s_005 rr:template "http://madridservices.linkeddata.es/resource/City/{locatedIn}".
+:pom_037 a rr:PredicateObjectMap.
+:map_CityMap_000 rr:predicateObjectMap :pom_037.
+:pm_037 a rr:PredicateMap.
+:pom_037 rr:predicateMap :pm_037.
+:pm_037 rr:constant rdf:type.
+:pom_037 rr:objectMap :om_029.
+:om_029 a rr:ObjectMap;
+    rr:constant schema1:City;
+    rr:termType rr:IRI.
+:pom_038 a rr:PredicateObjectMap.
+:map_CityMap_000 rr:predicateObjectMap :pom_038.
+:pm_038 a rr:PredicateMap.
+:pom_038 rr:predicateMap :pm_038.
+:pm_038 rr:constant rdfs:label.
+:pom_038 rr:objectMap :om_030.
+:om_030 a rr:ObjectMap;
+    rml:reference "locatedIn";
+    rr:termType rr:Literal;
+    rr:datatype xsd:string.
+:pom_039 a rr:PredicateObjectMap.
+:map_CityMap_000 rr:predicateObjectMap :pom_039.
+:pm_039 a rr:PredicateMap.
+:pom_039 rr:predicateMap :pm_039.
+:pm_039 rr:constant owl:sameAs.
+:pom_039 rr:objectMap :om_031.
+:om_031 a rr:ObjectMap;
+    rml:reference "wikidata_city";
+    rr:termType rr:IRI.
+:pom_006 rr:objectMap :om_032.
+:om_032 a rr:ObjectMap;
+    rr:parentTriplesMap :map_CityMap_000;
+    rr:joinCondition :jc_000.
+:jc_000 rr:child "locatedIn";
+    rr:parent "locatedIn".
+:pom_007 rr:objectMap :om_033.
+:om_033 a rr:ObjectMap;
+    rr:parentTriplesMap :map_DistrictMap_000;
+    rr:joinCondition :jc_001.
+:jc_001 rr:child "district";
+    rr:parent "district".
+:pom_014 rr:objectMap :om_034.
+:om_034 a rr:ObjectMap;
+    rr:parentTriplesMap :map_CityMap_000;
+    rr:joinCondition :jc_002.
+:jc_002 rr:child "locatedIn";
+    rr:parent "locatedIn".
+:pom_015 rr:objectMap :om_035.
+:om_035 a rr:ObjectMap;
+    rr:parentTriplesMap :map_DistrictMap_000;
+    rr:joinCondition :jc_003.
+:jc_003 rr:child "district";
+    rr:parent "district".
+:pom_023 rr:objectMap :om_036.
+:om_036 a rr:ObjectMap;
+    rr:parentTriplesMap :map_CityMap_000;
+    rr:joinCondition :jc_004.
+:jc_004 rr:child "locatedIn";
+    rr:parent "locatedIn".
+:pom_024 rr:objectMap :om_037.
+:om_037 a rr:ObjectMap;
+    rr:parentTriplesMap :map_DistrictMap_000;
+    rr:joinCondition :jc_005.
+:jc_005 rr:child "district";
+    rr:parent "district".
+:pom_032 rr:objectMap :om_038.
+:om_038 a rr:ObjectMap;
+    rr:parentTriplesMap :map_CityMap_000;
+    rr:joinCondition :jc_006.
+:jc_006 rr:child "locatedIn";
+    rr:parent "locatedIn".
+:pom_033 rr:objectMap :om_039.
+:om_039 a rr:ObjectMap;
+    rr:parentTriplesMap :map_DistrictMap_000;
+    rr:joinCondition :jc_007.
+:jc_007 rr:child "district";
+    rr:parent "district".
